@@ -227,10 +227,6 @@ Combat :: struct {
 	moveset:     []string,
 	drops:       []Ref,
 	runes:       int,
-	stats:       struct {
-		str, dex, int_stat, fai, arc, vig, mnd, end: int,
-		class:                                       string,
-	},
 }
 
 Quest :: struct {
@@ -927,7 +923,6 @@ main :: proc() {
 
 				combat_facet: Combat
 				combat_exists := "combat" in obj_variant_values
-
 				if combat_exists {
 					// Combat :: struct {
 					// 	hp:          int,
@@ -938,10 +933,6 @@ main :: proc() {
 					// 	moveset:     []string,
 					// 	drops:       []Ref,
 					// 	runes:       int,
-					// 	stats:       struct {
-					// 		str, dex, int_stat, fai, arc, vig, mnd, end: int,
-					// 		class:                                       string,
-					// 	},
 					// }
 					combat_obj, _ := unpack(obj_variant_values["combat"], json.Object)
 
@@ -1023,20 +1014,51 @@ main :: proc() {
 
 					drops: []Ref
 					drops = unpack_ref_array(combat_obj, "drops")
+
+					combat_facet = Combat {
+						hp,
+						poise,
+						resistances,
+						weaknesses[:],
+						phases,
+						moveset[:],
+						drops,
+						runes,
+					}
 				}
 
-			// variant = CharacterData {
-			// 	title,
-			// 	aka,
-			// 	role,
-			// 	race,
-			// 	affiliation,
-			// 	classification,
-			// 	voice,
-			// 	relations,
-			// 	combat_facet,
-			// 	quest_facet,
-			// }
+				quest_facet: Quest
+
+				quest_exists := "quest" in obj_variant_values
+
+				if quest_exists {
+					quest_obj, _ := unpack(obj_variant_values["quest"], json.Object)
+
+					questline_exists := "questline" in quest_obj
+					shop_exists := "shop" in quest_obj
+
+					if questline_exists {
+						quests: [dynamic]string
+						quests = unpack_string_array(quest_obj, "questline")
+					}
+
+					if shop_exists {
+						shop: []Ref
+						shop = unpack_ref_array(quest_obj, "shop")
+					}
+				}
+				variant = CharacterData {
+					title,
+					aka[:],
+					role,
+					race,
+					affiliation,
+					classification,
+					voice,
+					relations,
+					combat_facet,
+					quest_facet,
+				}
 			}
 
 

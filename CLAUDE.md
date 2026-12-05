@@ -112,11 +112,14 @@ but don't overdo it. He needs to learn how think low-level as well.
    `Maybe(Combat)` / `Maybe(Quest)` (§8.2 resolved: facet presence IS
    boss-ness/NPC-ness; nil `Ref` = loader bug → panic, nil Entity variant =
    legal lore page). Numeric types verified against wiki values per field
-   (f32 only where data is fractional). Search loop runs on hand-built
-   `Entity` literals; `Test` stub retired.
+   (f32 only where data is fractional). `Test` stub still declared at top
+   of `main.odin`, unused.
    Remaining debt: `relations` stubbed as `[]Ref` (needs the §7 cluster +
-   SpoilerTier), enum member lists partial (fill from real data), scratch
-   experiments still in `main`.
+   SpoilerTier — in the data it is an **object**: `tier` + arrays keyed by
+   relation kind: affiliation 161, allegiance 57, ancestors 45, relatives 33,
+   children 24, parents 22, successors 22, siblings 20, descendants 19,
+   predecessors 18, partners 16), enum member lists partial (fill from real
+   data), scratch experiments still in `main`.
    Also done en route (step 3 preview): exact match (`equal_fold`) + "did you
    mean" suggestions via hand-derived recursive Levenshtein (`my_levenshtein`,
    oracle-tested against `strings.levenshtein_distance`, threshold < 4,
@@ -134,16 +137,42 @@ but don't overdo it. He needs to learn how think low-level as well.
    vitality/poise. Email removed from UA (privacy plugin blocks it hardcoded).
    (b) Odin side: load + parse into the model — in progress. ← **currently here**
    Done: `app/helpers.odin` (`unpack :: proc(json.Value, $T) -> (T, bool)` —
-   Bill's first parapoly proc; `unpack_string_array`, `unpack_ref_array`);
-   Armor arm (slot via `reflect.enum_from_name`, weight, defense loop);
-   Weapon arm (class with space/hyphen→underscore via `strings`, attack,
-   guard, scaling w/ "-"→None, requirements); Item + Character arms ← next.
-   Bill's declared next pass: fix Float-vs-Integer asserts against the new
-   data contract (several currently discard `ok` with `_`, so failures
-   silently zero the fields — attack stats are all 0 until fixed), and decide
-   ResistanceType's slash/strike/pierce (declared int, data is float).
-   Then: 66 null variants stay nil (legal lore pages), Entity assembly +
-   §7a two-pass id→handle resolve (`required_items` holds kebab-case ids).
+   Bill's first parapoly proc; `unpack_string_array`, `unpack_ref_array`,
+   plus `unpack_string` / `unpack_int` / `unpack_f32` key-lookup wrappers
+   added for the Character arm); **all five variant arms written** in the
+   `switch variant_kind`: Armor (slot via `reflect.enum_from_name`, weight,
+   defense loop, resistance loop, has_altered, passive_effects); Location;
+   Weapon (class, attack_type, weight, attack, guard, scaling w/ "-"→None,
+   requirements, skill, passive_effects); Item (category enum, effect,
+   fp_cost, slots_used, spell_reqs, weight, required_items, buy/sell price);
+   Character (title/role/race/affiliation/voice via `unpack_string`, aka,
+   relations via `unpack_ref_array`, `Combat` facet — hp/poise/phases/runes,
+   15-field `Resistances` via a `switch key`, weaknesses, moveset, drops —
+   and a `Quest` facet block for questline/shop, then the `CharacterData`
+   literal). `Combat.stats` sub-struct dropped (not in data).
+   Build status (2026-12-05): **compiles clean**; **run exits on the first
+   Character** — `unpack` hits `relations`, which is a JSON object (see §7
+   debt under step 1), not an array. Nothing downstream has executed yet.
+   Correction to earlier note: `unpack` calls `os.exit(1)` on a type
+   mismatch, so a wrong assert is a **hard stop**, not a silent zero —
+   discarding `ok` with `_` doesn't change that.
+   Bill's declared next pass, still pending: reconcile asserts with the
+   data contract (verified 2026-12-05 against entities.json):
+   - Integer in data: weapon `attack.*`, weapon `requirements.*`, item
+     `fp_cost` / `slots_used` / `spell_reqs.*` / prices, armor resistance
+     `immunity`/`robustness`/`focus`/`vitality`/`poise`, all `combat.*`
+     numerics incl. `combat.resistances.*` (one outlier: 1 of 133 `hp`
+     values is a Float).
+   - Float in data: all `weight`, armor `defense.*`, armor resistance
+     `slash`/`strike`/`pierce`, weapon `guard.*`.
+   - Decide `ResistanceType`'s slash/strike/pierce (declared int, data
+     is float).
+   Then: 66 null variants stay nil (legal lore pages; the loop currently
+   `continue`s past them, dropping the entity), Entity assembly (the
+   `Entity` literal + `append(&entities, …)` is written but commented out,
+   so `entities` stays empty and the search loop over it is commented out
+   too), then §7a two-pass id→handle resolve (`required_items`, `found_at`,
+   `drops`, `shop`, `relations.*` hold kebab-case ids).
 3. Matching — resolve a query string to an entity (exact first, fuzzy later).
 4. Rendering — print a formatted card, spoiler-gated, ANSI color by type.
 5. CLI plumbing — args, flags, exit codes.
@@ -152,5 +181,9 @@ but don't overdo it. He needs to learn how think low-level as well.
 
 - `odin version` → `dev-2026-07`. Installed via `sudo pacman -S odin`.
 - Build: `odin run .` (compile + run), `odin build .` (compile only).
+  Odin sources are in `app/`, so build from there (`#load` path is
+  `../data/entities.json`).
 - Project lives at `~/Documents/Projects/elden-ring-cli`.
 - Host: CachyOS (Arch-based), fish shell. Python tooling uses `uv`, not pip/pipx.
+- Also worked on from a Mac: `~/Documents/Projects/elden-ring-cli-all`,
+  `odin version` → `dev-2026-09`, zsh. Same repo.
