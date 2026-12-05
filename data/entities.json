@@ -536,12 +536,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -1209,12 +1209,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 56,
-        "magic": 33,
-        "fire": 27,
-        "lightning": 27,
-        "holy": 27,
-        "boost": 39
+        "physical": 56.0,
+        "magic": 33.0,
+        "fire": 27.0,
+        "lightning": 27.0,
+        "holy": 27.0,
+        "boost": 39.0
       },
       "scaling": {
         "str": "D",
@@ -1761,12 +1761,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 66,
-        "fire": 42,
-        "lightning": 23,
-        "holy": 47,
-        "boost": 56
+        "physical": 100.0,
+        "magic": 66.0,
+        "fire": 42.0,
+        "lightning": 23.0,
+        "holy": 47.0,
+        "boost": 56.0
       },
       "scaling": {
         "str": "D",
@@ -1828,12 +1828,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 23,
-        "magic": 14,
-        "fire": 14,
-        "lightning": 14,
-        "holy": 14,
-        "boost": 14
+        "physical": 23.0,
+        "magic": 14.0,
+        "fire": 14.0,
+        "lightning": 14.0,
+        "holy": 14.0,
+        "boost": 14.0
       },
       "scaling": {
         "str": "E",
@@ -1997,7 +1997,7 @@
       "kind": "Character",
       "title": "Alexander, Warrior Jar",
       "aka": [
-        "Iron Fist Alexander (鉄拳のアレキサンダー, Tekken no Arekisandā)"
+        "Iron Fist Alexander"
       ],
       "race": "Living Jar",
       "voice": "Kevin Howarth",
@@ -3545,7 +3545,7 @@
         "fire": 49.0,
         "lightning": 49.0,
         "holy": 49.0,
-        "boost": 55
+        "boost": 55.0
       },
       "scaling": {
         "str": "D",
@@ -3910,12 +3910,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 47,
-        "fire": 42,
-        "lightning": 57,
-        "holy": 57,
-        "boost": 59
+        "physical": 100.0,
+        "magic": 47.0,
+        "fire": 42.0,
+        "lightning": 57.0,
+        "holy": 57.0,
+        "boost": 59.0
       },
       "scaling": {
         "str": "D",
@@ -4033,7 +4033,7 @@
       "kind": "Weapon",
       "weapon_class": "Thrusting Sword",
       "attack_type": "Standard/Pierce",
-      "weight": 3,
+      "weight": 3.0,
       "attack": {
         "physical": 98,
         "magic": 0,
@@ -4043,12 +4043,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 47,
-        "magic": 31,
-        "fire": 31,
-        "lightning": 31,
-        "holy": 31,
-        "boost": 21
+        "physical": 47.0,
+        "magic": 31.0,
+        "fire": 31.0,
+        "lightning": 31.0,
+        "holy": 31.0,
+        "boost": 21.0
       },
       "scaling": {
         "str": "D",
@@ -4094,7 +4094,7 @@
       "kind": "Weapon",
       "weapon_class": "Colossal Weapon",
       "attack_type": "Strike",
-      "weight": 22,
+      "weight": 22.0,
       "attack": {
         "physical": 131,
         "magic": 0,
@@ -4109,7 +4109,7 @@
         "fire": 59.0,
         "lightning": 43.0,
         "holy": 41.0,
-        "boost": 53
+        "boost": 53.0
       },
       "scaling": {
         "str": "C",
@@ -4590,7 +4590,7 @@
     "variant": {
       "kind": "Armor",
       "slot": "Chest",
-      "weight": 24,
+      "weight": 24.0,
       "defense": {
         "physical": 18.7,
         "magic": 13.3,
@@ -9594,12 +9594,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -9843,7 +9843,7 @@
       "kind": "Weapon",
       "weapon_class": "Colossal Weapon",
       "attack_type": "Standard",
-      "weight": 18,
+      "weight": 18.0,
       "attack": {
         "physical": 165,
         "magic": 0,
@@ -9853,12 +9853,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 60,
-        "magic": 45,
-        "fire": 45,
-        "lightning": 45,
-        "holy": 45,
-        "boost": 40
+        "physical": 60.0,
+        "magic": 45.0,
+        "fire": 45.0,
+        "lightning": 45.0,
+        "holy": 45.0,
+        "boost": 40.0
       },
       "scaling": {
         "str": "D",
@@ -9908,7 +9908,7 @@
       "kind": "Weapon",
       "weapon_class": "Greataxe",
       "attack_type": "Standard",
-      "weight": 11,
+      "weight": 11.0,
       "attack": {
         "physical": 142,
         "magic": 0,
@@ -9918,12 +9918,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 50,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 35,
-        "holy": 35,
-        "boost": 35
+        "physical": 50.0,
+        "magic": 35.0,
+        "fire": 35.0,
+        "lightning": 35.0,
+        "holy": 35.0,
+        "boost": 35.0
       },
       "scaling": {
         "str": "D",
@@ -10125,12 +10125,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "D",
@@ -10241,7 +10241,7 @@
         "fire": 30.0,
         "lightning": 30.0,
         "holy": 30.0,
-        "boost": 15
+        "boost": 15.0
       },
       "scaling": {
         "str": "D",
@@ -10597,12 +10597,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 48,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 36,
-        "boost": 30
+        "physical": 48.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 36.0,
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -10995,12 +10995,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 68,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 36,
-        "boost": 44
+        "physical": 68.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 36.0,
+        "boost": 44.0
       },
       "scaling": {
         "str": "D",
@@ -11043,7 +11043,7 @@
       "kind": "Weapon",
       "weapon_class": "Halberd",
       "attack_type": "Standard/Pierce",
-      "weight": 8,
+      "weight": 8.0,
       "attack": {
         "physical": 125,
         "magic": 0,
@@ -11053,12 +11053,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 50,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 35,
-        "holy": 35,
-        "boost": 35
+        "physical": 50.0,
+        "magic": 35.0,
+        "fire": 35.0,
+        "lightning": 35.0,
+        "holy": 35.0,
+        "boost": 35.0
       },
       "scaling": {
         "str": "D",
@@ -11096,7 +11096,7 @@
       "kind": "Weapon",
       "weapon_class": "Medium Shield",
       "attack_type": "Strike",
-      "weight": 6,
+      "weight": 6.0,
       "attack": {
         "physical": 81,
         "magic": 0,
@@ -11106,12 +11106,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 49,
-        "fire": 57,
-        "lightning": 31,
-        "holy": 48,
-        "boost": 60
+        "physical": 100.0,
+        "magic": 49.0,
+        "fire": 57.0,
+        "lightning": 31.0,
+        "holy": 48.0,
+        "boost": 60.0
       },
       "scaling": {
         "str": "D",
@@ -11160,12 +11160,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 42,
-        "magic": 31,
-        "fire": 31,
-        "lightning": 31,
-        "holy": 45,
-        "boost": 37
+        "physical": 42.0,
+        "magic": 31.0,
+        "fire": 31.0,
+        "lightning": 31.0,
+        "holy": 45.0,
+        "boost": 37.0
       },
       "scaling": {
         "str": "E",
@@ -11318,12 +11318,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 32,
-        "magic": 48,
-        "fire": 24,
-        "lightning": 24,
-        "holy": 24,
-        "boost": 20
+        "physical": 32.0,
+        "magic": 48.0,
+        "fire": 24.0,
+        "lightning": 24.0,
+        "holy": 24.0,
+        "boost": 20.0
       },
       "scaling": {
         "str": "E",
@@ -11377,7 +11377,7 @@
         "fire": 35.0,
         "lightning": 35.0,
         "holy": 35.0,
-        "boost": 42
+        "boost": 42.0
       },
       "scaling": {
         "str": "D",
@@ -11433,7 +11433,7 @@
         "fire": 31.0,
         "lightning": 31.0,
         "holy": 31.0,
-        "boost": 31
+        "boost": 31.0
       },
       "scaling": {
         "str": "D",
@@ -11490,7 +11490,7 @@
         "fire": 36.0,
         "lightning": 36.0,
         "holy": 36.0,
-        "boost": 44
+        "boost": 44.0
       },
       "scaling": {
         "str": "C",
@@ -12373,7 +12373,7 @@
         "fire": 20.0,
         "lightning": 20.0,
         "holy": 20.0,
-        "boost": 20
+        "boost": 20.0
       },
       "scaling": {
         "str": "D",
@@ -12423,12 +12423,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 50,
-        "fire": 43,
-        "lightning": 32,
-        "holy": 42,
-        "boost": 54
+        "physical": 100.0,
+        "magic": 50.0,
+        "fire": 43.0,
+        "lightning": 32.0,
+        "holy": 42.0,
+        "boost": 54.0
       },
       "scaling": {
         "str": "D",
@@ -12569,12 +12569,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 23,
-        "magic": 17,
-        "fire": 28,
-        "lightning": 17,
-        "holy": 17,
-        "boost": 19
+        "physical": 23.0,
+        "magic": 17.0,
+        "fire": 28.0,
+        "lightning": 17.0,
+        "holy": 17.0,
+        "boost": 19.0
       },
       "scaling": {
         "str": "C",
@@ -12623,12 +12623,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 62,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 45,
-        "boost": 42
+        "physical": 62.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 45.0,
+        "boost": 42.0
       },
       "scaling": {
         "str": "D",
@@ -12740,12 +12740,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 81,
-        "magic": 43,
-        "fire": 43,
-        "lightning": 43,
-        "holy": 43,
-        "boost": 52
+        "physical": 81.0,
+        "magic": 43.0,
+        "fire": 43.0,
+        "lightning": 43.0,
+        "holy": 43.0,
+        "boost": 52.0
       },
       "scaling": {
         "str": "C",
@@ -12794,12 +12794,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 44,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 27
+        "physical": 44.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 27.0
       },
       "scaling": {
         "str": "C",
@@ -12848,12 +12848,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 98,
-        "magic": 30,
-        "fire": 55,
-        "lightning": 60,
-        "holy": 55,
-        "boost": 53
+        "physical": 98.0,
+        "magic": 30.0,
+        "fire": 55.0,
+        "lightning": 60.0,
+        "holy": 55.0,
+        "boost": 53.0
       },
       "scaling": {
         "str": "E",
@@ -13993,12 +13993,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 26,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 42,
-        "boost": 15
+        "physical": 26.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 42.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -14725,7 +14725,7 @@
       "kind": "Weapon",
       "weapon_class": "Medium Shield",
       "attack_type": "Strike",
-      "weight": 3,
+      "weight": 3.0,
       "attack": {
         "physical": 75,
         "magic": 0,
@@ -14735,12 +14735,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 93,
-        "magic": 45,
-        "fire": 31,
-        "lightning": 46,
-        "holy": 47,
-        "boost": 46
+        "physical": 93.0,
+        "magic": 45.0,
+        "fire": 31.0,
+        "lightning": 46.0,
+        "holy": 47.0,
+        "boost": 46.0
       },
       "scaling": {
         "str": "D",
@@ -14848,12 +14848,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 72,
-        "magic": 38,
-        "fire": 38,
-        "lightning": 38,
-        "holy": 45,
-        "boost": 47
+        "physical": 72.0,
+        "magic": 38.0,
+        "fire": 38.0,
+        "lightning": 38.0,
+        "holy": 45.0,
+        "boost": 47.0
       },
       "scaling": {
         "str": "C",
@@ -14903,12 +14903,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 61,
-        "fire": 59,
-        "lightning": 55,
-        "holy": 84,
-        "boost": 69
+        "physical": 100.0,
+        "magic": 61.0,
+        "fire": 59.0,
+        "lightning": 55.0,
+        "holy": 84.0,
+        "boost": 69.0
       },
       "scaling": {
         "str": "D",
@@ -14963,7 +14963,7 @@
         "fire": 31.0,
         "lightning": 31.0,
         "holy": 31.0,
-        "boost": 31
+        "boost": 31.0
       },
       "scaling": {
         "str": "D",
@@ -15511,12 +15511,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 31,
-        "magic": 18,
-        "fire": 18,
-        "lightning": 18,
-        "holy": 30,
-        "boost": 15
+        "physical": 31.0,
+        "magic": 18.0,
+        "fire": 18.0,
+        "lightning": 18.0,
+        "holy": 30.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "D",
@@ -15919,12 +15919,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 56,
-        "magic": 39,
-        "fire": 54,
-        "lightning": 39,
-        "holy": 39,
-        "boost": 42
+        "physical": 56.0,
+        "magic": 39.0,
+        "fire": 54.0,
+        "lightning": 39.0,
+        "holy": 39.0,
+        "boost": 42.0
       },
       "requirements": {
         "str": 22,
@@ -16513,7 +16513,7 @@
       "kind": "Weapon",
       "weapon_class": "Colossal Weapon",
       "attack_type": "Strike",
-      "weight": 20,
+      "weight": 20.0,
       "attack": {
         "physical": 147,
         "magic": 0,
@@ -16523,12 +16523,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 76,
-        "magic": 46,
-        "fire": 46,
-        "lightning": 46,
-        "holy": 46,
-        "boost": 51
+        "physical": 76.0,
+        "magic": 46.0,
+        "fire": 46.0,
+        "lightning": 46.0,
+        "holy": 46.0,
+        "boost": 51.0
       },
       "requirements": {
         "str": 28,
@@ -16572,12 +16572,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 42,
-        "magic": 26,
-        "fire": 26,
-        "lightning": 26,
-        "holy": 26,
-        "boost": 31
+        "physical": 42.0,
+        "magic": 26.0,
+        "fire": 26.0,
+        "lightning": 26.0,
+        "holy": 26.0,
+        "boost": 31.0
       },
       "requirements": {
         "str": 14,
@@ -16613,7 +16613,7 @@
       "kind": "Weapon",
       "weapon_class": "Great Spear",
       "attack_type": "Standard/Pierce",
-      "weight": 8,
+      "weight": 8.0,
       "attack": {
         "physical": 115,
         "magic": 0,
@@ -16623,12 +16623,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 40,
-        "magic": 25,
-        "fire": 25,
-        "lightning": 25,
-        "holy": 25,
-        "boost": 30
+        "physical": 40.0,
+        "magic": 25.0,
+        "fire": 25.0,
+        "lightning": 25.0,
+        "holy": 25.0,
+        "boost": 30.0
       },
       "scaling": {
         "str": "E",
@@ -16741,12 +16741,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 38,
-        "magic": 22,
-        "fire": 22,
-        "lightning": 22,
-        "holy": 22,
-        "boost": 22
+        "physical": 38.0,
+        "magic": 22.0,
+        "fire": 22.0,
+        "lightning": 22.0,
+        "holy": 22.0,
+        "boost": 22.0
       },
       "scaling": {
         "str": "D",
@@ -17158,7 +17158,7 @@
         "fire": 36.0,
         "lightning": 36.0,
         "holy": 36.0,
-        "boost": 44
+        "boost": 44.0
       },
       "scaling": {
         "str": "D",
@@ -17393,12 +17393,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 36,
-        "magic": 21,
-        "fire": 21,
-        "lightning": 21,
-        "holy": 21,
-        "boost": 15
+        "physical": 36.0,
+        "magic": 21.0,
+        "fire": 21.0,
+        "lightning": 21.0,
+        "holy": 21.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "C",
@@ -17662,12 +17662,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 57,
-        "magic": 40,
-        "fire": 40,
-        "lightning": 40,
-        "holy": 40,
-        "boost": 34
+        "physical": 57.0,
+        "magic": 40.0,
+        "fire": 40.0,
+        "lightning": 40.0,
+        "holy": 40.0,
+        "boost": 34.0
       },
       "scaling": {
         "str": "E",
@@ -17836,12 +17836,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 43,
-        "fire": 42,
-        "lightning": 32,
-        "holy": 50,
-        "boost": 53
+        "physical": 100.0,
+        "magic": 43.0,
+        "fire": 42.0,
+        "lightning": 32.0,
+        "holy": 50.0,
+        "boost": 53.0
       },
       "scaling": {
         "str": "D",
@@ -18054,12 +18054,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 47,
-        "fire": 53,
-        "lightning": 35,
-        "holy": 45,
-        "boost": 58
+        "physical": 100.0,
+        "magic": 47.0,
+        "fire": 53.0,
+        "lightning": 35.0,
+        "holy": 45.0,
+        "boost": 58.0
       },
       "scaling": {
         "str": "D",
@@ -18327,7 +18327,7 @@
       "kind": "Weapon",
       "weapon_class": "Small Shield",
       "attack_type": "Strike",
-      "weight": 2,
+      "weight": 2.0,
       "attack": {
         "physical": 72,
         "magic": 0,
@@ -18337,12 +18337,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 85,
-        "magic": 45,
-        "fire": 35,
-        "lightning": 22,
-        "holy": 42,
-        "boost": 49
+        "physical": 85.0,
+        "magic": 45.0,
+        "fire": 35.0,
+        "lightning": 22.0,
+        "holy": 42.0,
+        "boost": 49.0
       },
       "scaling": {
         "str": "E",
@@ -18441,7 +18441,7 @@
       "kind": "Character",
       "title": "Demi-Human Boc",
       "aka": [
-        "Boc the Seamster (お針子のボック)"
+        "Boc the Seamster"
       ],
       "role": "Seamster",
       "race": "Demi-human",
@@ -18760,12 +18760,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 60,
-        "magic": 31,
-        "fire": 31,
-        "lightning": 47,
-        "holy": 31,
-        "boost": 40
+        "physical": 60.0,
+        "magic": 31.0,
+        "fire": 31.0,
+        "lightning": 47.0,
+        "holy": 31.0,
+        "boost": 40.0
       },
       "scaling": {
         "str": "D",
@@ -19303,7 +19303,7 @@
         "fire": 31.0,
         "lightning": 31.0,
         "holy": 31.0,
-        "boost": 37
+        "boost": 37.0
       },
       "scaling": {
         "str": "C",
@@ -19718,7 +19718,7 @@
         "fire": 59.0,
         "lightning": 39.0,
         "holy": 54.0,
-        "boost": 61
+        "boost": 61.0
       },
       "scaling": {
         "str": "D",
@@ -20213,12 +20213,12 @@
         "critical": 0
       },
       "guard": {
-        "physical": 93,
-        "magic": 50,
-        "fire": 43,
-        "lightning": 50,
-        "holy": 50,
-        "boost": 58
+        "physical": 93.0,
+        "magic": 50.0,
+        "fire": 43.0,
+        "lightning": 50.0,
+        "holy": 50.0,
+        "boost": 58.0
       },
       "scaling": {
         "str": "D",
@@ -20514,12 +20514,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 74,
-        "magic": 40,
-        "fire": 40,
-        "lightning": 40,
-        "holy": 40,
-        "boost": 48
+        "physical": 74.0,
+        "magic": 40.0,
+        "fire": 40.0,
+        "lightning": 40.0,
+        "holy": 40.0,
+        "boost": 48.0
       },
       "scaling": {
         "str": "B",
@@ -20630,7 +20630,7 @@
         "fire": 31.0,
         "lightning": 31.0,
         "holy": 31.0,
-        "boost": 31
+        "boost": 31.0
       },
       "scaling": {
         "str": "D",
@@ -20711,7 +20711,7 @@
       "kind": "Character",
       "title": "Brother Corhyn",
       "aka": [
-        "Scribe Corhyn (記録者コリン)"
+        "Scribe Corhyn"
       ],
       "role": "NPC. Merchant",
       "race": "Human",
@@ -20811,12 +20811,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 74,
-        "magic": 30,
-        "fire": 30,
-        "lightning": 16,
-        "holy": 30,
-        "boost": 45
+        "physical": 74.0,
+        "magic": 30.0,
+        "fire": 30.0,
+        "lightning": 16.0,
+        "holy": 30.0,
+        "boost": 45.0
       },
       "scaling": {
         "str": "E",
@@ -21239,12 +21239,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 58,
-        "magic": 31,
-        "fire": 31,
-        "lightning": 31,
-        "holy": 31,
-        "boost": 37
+        "physical": 58.0,
+        "magic": 31.0,
+        "fire": 31.0,
+        "lightning": 31.0,
+        "holy": 31.0,
+        "boost": 37.0
       },
       "scaling": {
         "str": "E",
@@ -21539,12 +21539,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 35,
-        "magic": 20,
-        "fire": 20,
-        "lightning": 20,
-        "holy": 20,
-        "boost": 20
+        "physical": 35.0,
+        "magic": 20.0,
+        "fire": 20.0,
+        "lightning": 20.0,
+        "holy": 20.0,
+        "boost": 20.0
       },
       "scaling": {
         "str": "D",
@@ -21714,12 +21714,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 93,
-        "magic": 42,
-        "fire": 32,
-        "lightning": 50,
-        "holy": 43,
-        "boost": 49
+        "physical": 93.0,
+        "magic": 42.0,
+        "fire": 32.0,
+        "lightning": 50.0,
+        "holy": 43.0,
+        "boost": 49.0
       },
       "scaling": {
         "str": "D",
@@ -21779,12 +21779,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 41,
-        "magic": 27,
-        "fire": 27,
-        "lightning": 27,
-        "holy": 27,
-        "boost": 27
+        "physical": 41.0,
+        "magic": 27.0,
+        "fire": 27.0,
+        "lightning": 27.0,
+        "holy": 27.0,
+        "boost": 27.0
       },
       "scaling": {
         "str": "E",
@@ -22016,12 +22016,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 23,
-        "magic": 14,
-        "fire": 14,
-        "lightning": 14,
-        "holy": 14,
-        "boost": 15
+        "physical": 23.0,
+        "magic": 14.0,
+        "fire": 14.0,
+        "lightning": 14.0,
+        "holy": 14.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -22078,12 +22078,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -22440,12 +22440,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 71,
-        "fire": 28,
-        "lightning": 19,
-        "holy": 54,
-        "boost": 52
+        "physical": 100.0,
+        "magic": 71.0,
+        "fire": 28.0,
+        "lightning": 19.0,
+        "holy": 54.0,
+        "boost": 52.0
       },
       "scaling": {
         "str": "D",
@@ -22506,12 +22506,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 36,
-        "magic": 52,
-        "fire": 26,
-        "lightning": 26,
-        "holy": 26,
-        "boost": 31
+        "physical": 36.0,
+        "magic": 52.0,
+        "fire": 26.0,
+        "lightning": 26.0,
+        "holy": 26.0,
+        "boost": 31.0
       },
       "scaling": {
         "str": "D",
@@ -22649,12 +22649,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -22896,12 +22896,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 94,
-        "magic": 64,
-        "fire": 36,
-        "lightning": 34,
-        "holy": 35,
-        "boost": 64
+        "physical": 94.0,
+        "magic": 64.0,
+        "fire": 36.0,
+        "lightning": 34.0,
+        "holy": 35.0,
+        "boost": 64.0
       },
       "scaling": {
         "str": "D",
@@ -23667,12 +23667,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 47,
-        "magic": 31,
-        "fire": 31,
-        "lightning": 31,
-        "holy": 31,
-        "boost": 33
+        "physical": 47.0,
+        "magic": 31.0,
+        "fire": 31.0,
+        "lightning": 31.0,
+        "holy": 31.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -23726,12 +23726,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 40,
-        "magic": 25,
-        "fire": 25,
-        "lightning": 25,
-        "holy": 25,
-        "boost": 33
+        "physical": 40.0,
+        "magic": 25.0,
+        "fire": 25.0,
+        "lightning": 25.0,
+        "holy": 25.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "E",
@@ -23800,12 +23800,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 35,
-        "magic": 20,
-        "fire": 20,
-        "lightning": 20,
-        "holy": 20,
-        "boost": 15
+        "physical": 35.0,
+        "magic": 20.0,
+        "fire": 20.0,
+        "lightning": 20.0,
+        "holy": 20.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -23851,12 +23851,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 63,
-        "magic": 34,
-        "fire": 34,
-        "lightning": 34,
-        "holy": 34,
-        "boost": 40
+        "physical": 63.0,
+        "magic": 34.0,
+        "fire": 34.0,
+        "lightning": 34.0,
+        "holy": 34.0,
+        "boost": 40.0
       },
       "scaling": {
         "str": "18",
@@ -24607,12 +24607,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 43,
-        "magic": 28,
-        "fire": 28,
-        "lightning": 28,
-        "holy": 28,
-        "boost": 24
+        "physical": 43.0,
+        "magic": 28.0,
+        "fire": 28.0,
+        "lightning": 28.0,
+        "holy": 28.0,
+        "boost": 24.0
       },
       "scaling": {
         "str": "C",
@@ -25247,7 +25247,7 @@
       "kind": "Weapon",
       "weapon_class": "Perfume Bottle",
       "attack_type": "Standard",
-      "weight": 1,
+      "weight": 1.0,
       "attack": {
         "physical": 0,
         "magic": 105,
@@ -25257,12 +25257,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 20,
-        "magic": 65,
-        "fire": 31,
-        "lightning": 25,
-        "holy": 32,
-        "boost": 15
+        "physical": 20.0,
+        "magic": 65.0,
+        "fire": 31.0,
+        "lightning": 25.0,
+        "holy": 32.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "-",
@@ -25867,12 +25867,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 43,
-        "magic": 25,
-        "fire": 25,
-        "lightning": 25,
-        "holy": 25,
-        "boost": 18
+        "physical": 43.0,
+        "magic": 25.0,
+        "fire": 25.0,
+        "lightning": 25.0,
+        "holy": 25.0,
+        "boost": 18.0
       },
       "scaling": {
         "str": "D",
@@ -25912,7 +25912,7 @@
       "kind": "Weapon",
       "weapon_class": "Fist",
       "attack_type": "Slash/Pierce",
-      "weight": 0,
+      "weight": 0.0,
       "attack": {
         "physical": 0,
         "magic": 0,
@@ -25922,12 +25922,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 9,
-        "magic": 14,
-        "fire": 14,
-        "lightning": 14,
-        "holy": 61,
-        "boost": 19
+        "physical": 9.0,
+        "magic": 14.0,
+        "fire": 14.0,
+        "lightning": 14.0,
+        "holy": 61.0,
+        "boost": 19.0
       },
       "scaling": {
         "str": "-",
@@ -26246,12 +26246,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "D",
@@ -26293,7 +26293,7 @@
       "kind": "Weapon",
       "weapon_class": "Claw",
       "attack_type": "Slash/Pierce",
-      "weight": 3,
+      "weight": 3.0,
       "attack": {
         "physical": 79,
         "magic": 51,
@@ -26303,12 +26303,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 33,
-        "magic": 31,
-        "fire": 18,
-        "lightning": 18,
-        "holy": 18,
-        "boost": 21
+        "physical": 33.0,
+        "magic": 31.0,
+        "fire": 18.0,
+        "lightning": 18.0,
+        "holy": 18.0,
+        "boost": 21.0
       },
       "scaling": {
         "str": "-",
@@ -26367,12 +26367,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 49,
-        "magic": 38,
-        "fire": 25,
-        "lightning": 25,
-        "holy": 25,
-        "boost": 33
+        "physical": 49.0,
+        "magic": 38.0,
+        "fire": 25.0,
+        "lightning": 25.0,
+        "holy": 25.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -26446,7 +26446,7 @@
         "fire": 35.0,
         "lightning": 35.0,
         "holy": 35.0,
-        "boost": 42
+        "boost": 42.0
       },
       "scaling": {
         "str": "D",
@@ -26834,12 +26834,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 51,
-        "magic": 34,
-        "fire": 34,
-        "lightning": 34,
-        "holy": 34,
-        "boost": 23
+        "physical": 51.0,
+        "magic": 34.0,
+        "fire": 34.0,
+        "lightning": 34.0,
+        "holy": 34.0,
+        "boost": 23.0
       },
       "scaling": {
         "str": "D",
@@ -26889,12 +26889,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 49,
-        "magic": 25,
-        "fire": 25,
-        "lightning": 25,
-        "holy": 38,
-        "boost": 33
+        "physical": 49.0,
+        "magic": 25.0,
+        "fire": 25.0,
+        "lightning": 25.0,
+        "holy": 38.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -26989,7 +26989,7 @@
       "kind": "Weapon",
       "weapon_class": "Fist",
       "attack_type": "Slash/Pierce",
-      "weight": 3,
+      "weight": 3.0,
       "attack": {
         "physical": 80,
         "magic": 24,
@@ -26999,12 +26999,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 31,
-        "magic": 36,
-        "fire": 17,
-        "lightning": 17,
-        "holy": 17,
-        "boost": 21
+        "physical": 31.0,
+        "magic": 36.0,
+        "fire": 17.0,
+        "lightning": 17.0,
+        "holy": 17.0,
+        "boost": 21.0
       },
       "scaling": {
         "str": "E",
@@ -27136,7 +27136,7 @@
         "fire": 27.0,
         "lightning": 27.0,
         "holy": 27.0,
-        "boost": 27
+        "boost": 27.0
       },
       "scaling": {
         "str": "C",
@@ -27302,7 +27302,7 @@
         "fire": 22.0,
         "lightning": 22.0,
         "holy": 58.0,
-        "boost": 27
+        "boost": 27.0
       },
       "scaling": {
         "str": "-",
@@ -27351,12 +27351,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 78,
-        "magic": 38,
-        "fire": 29,
-        "lightning": 35,
-        "holy": 36,
-        "boost": 38
+        "physical": 78.0,
+        "magic": 38.0,
+        "fire": 29.0,
+        "lightning": 35.0,
+        "holy": 36.0,
+        "boost": 38.0
       },
       "scaling": {
         "str": "E",
@@ -27862,12 +27862,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 64,
-        "magic": 41,
-        "fire": 41,
-        "lightning": 41,
-        "holy": 41,
-        "boost": 49
+        "physical": 64.0,
+        "magic": 41.0,
+        "fire": 41.0,
+        "lightning": 41.0,
+        "holy": 41.0,
+        "boost": 49.0
       },
       "scaling": {
         "str": "D",
@@ -29385,12 +29385,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 71,
-        "magic": 37,
-        "fire": 51,
-        "lightning": 37,
-        "holy": 37,
-        "boost": 48
+        "physical": 71.0,
+        "magic": 37.0,
+        "fire": 51.0,
+        "lightning": 37.0,
+        "holy": 37.0,
+        "boost": 48.0
       },
       "scaling": {
         "str": "D",
@@ -29571,12 +29571,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 68,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 36,
-        "boost": 44
+        "physical": 68.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 36.0,
+        "boost": 44.0
       },
       "scaling": {
         "str": "D",
@@ -30103,12 +30103,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 52,
-        "magic": 32,
-        "fire": 32,
-        "lightning": 32,
-        "holy": 32,
-        "boost": 39
+        "physical": 52.0,
+        "magic": 32.0,
+        "fire": 32.0,
+        "lightning": 32.0,
+        "holy": 32.0,
+        "boost": 39.0
       },
       "scaling": {
         "str": "D",
@@ -30174,7 +30174,7 @@
       "kind": "Weapon",
       "weapon_class": "Greatshield",
       "attack_type": "Strike",
-      "weight": 16,
+      "weight": 16.0,
       "attack": {
         "physical": 111,
         "magic": 0,
@@ -30184,12 +30184,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 56,
-        "fire": 66,
-        "lightning": 53,
-        "holy": 66,
-        "boost": 67
+        "physical": 100.0,
+        "magic": 56.0,
+        "fire": 66.0,
+        "lightning": 53.0,
+        "holy": 66.0,
+        "boost": 67.0
       },
       "scaling": {
         "str": "D",
@@ -30616,12 +30616,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 51,
-        "fire": 50,
-        "lightning": 46,
-        "holy": 64,
-        "boost": 60
+        "physical": 100.0,
+        "magic": 51.0,
+        "fire": 50.0,
+        "lightning": 46.0,
+        "holy": 64.0,
+        "boost": 60.0
       },
       "scaling": {
         "str": "D",
@@ -31503,12 +31503,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 32,
-        "magic": 31,
-        "fire": 18,
-        "lightning": 18,
-        "holy": 18,
-        "boost": 15
+        "physical": 32.0,
+        "magic": 31.0,
+        "fire": 18.0,
+        "lightning": 18.0,
+        "holy": 18.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "D",
@@ -31590,12 +31590,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 48,
-        "magic": 33,
-        "fire": 26,
-        "lightning": 26,
-        "holy": 26,
-        "boost": 33
+        "physical": 48.0,
+        "magic": 33.0,
+        "fire": 26.0,
+        "lightning": 26.0,
+        "holy": 26.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "E",
@@ -31656,12 +31656,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 28,
-        "magic": 17,
-        "fire": 17,
-        "lightning": 17,
-        "holy": 17,
-        "boost": 17
+        "physical": 28.0,
+        "magic": 17.0,
+        "fire": 17.0,
+        "lightning": 17.0,
+        "holy": 17.0,
+        "boost": 17.0
       },
       "scaling": {
         "str": "D",
@@ -31724,12 +31724,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 44,
-        "magic": 44,
-        "fire": 30,
-        "lightning": 30,
-        "holy": 30,
-        "boost": 33
+        "physical": 44.0,
+        "magic": 44.0,
+        "fire": 30.0,
+        "lightning": 30.0,
+        "holy": 30.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -31909,7 +31909,7 @@
       "kind": "Weapon",
       "weapon_class": "Greatshield",
       "attack_type": "Strike",
-      "weight": 15,
+      "weight": 15.0,
       "attack": {
         "physical": 110,
         "magic": 0,
@@ -31919,12 +31919,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 70,
-        "fire": 56,
-        "lightning": 52,
-        "holy": 60,
-        "boost": 64
+        "physical": 100.0,
+        "magic": 70.0,
+        "fire": 56.0,
+        "lightning": 52.0,
+        "holy": 60.0,
+        "boost": 64.0
       },
       "scaling": {
         "str": "D",
@@ -32408,7 +32408,7 @@
         "fire": 39.0,
         "lightning": 39.0,
         "holy": 39.0,
-        "boost": 45
+        "boost": 45.0
       },
       "scaling": {
         "str": "E",
@@ -32522,12 +32522,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 45,
-        "magic": 30,
-        "fire": 30,
-        "lightning": 30,
-        "holy": 30,
-        "boost": 30
+        "physical": 45.0,
+        "magic": 30.0,
+        "fire": 30.0,
+        "lightning": 30.0,
+        "holy": 30.0,
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -32585,7 +32585,7 @@
         "fire": 36.0,
         "lightning": 36.0,
         "holy": 36.0,
-        "boost": 44
+        "boost": 44.0
       },
       "scaling": {
         "str": "D",
@@ -32891,7 +32891,7 @@
         "fire": 20.0,
         "lightning": 20.0,
         "holy": 20.0,
-        "boost": 15
+        "boost": 15.0
       },
       "scaling": {
         "str": "D",
@@ -33385,7 +33385,7 @@
         "fire": 29.0,
         "lightning": 29.0,
         "holy": 27.0,
-        "boost": 20
+        "boost": 20.0
       },
       "scaling": {
         "str": "-",
@@ -33429,7 +33429,7 @@
       "kind": "Weapon",
       "weapon_class": "Hand-to-Hand",
       "attack_type": "Strike",
-      "weight": 1,
+      "weight": 1.0,
       "attack": {
         "physical": 80,
         "magic": 0,
@@ -33439,12 +33439,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 35,
-        "magic": 20,
-        "fire": 20,
-        "lightning": 20,
-        "holy": 20,
-        "boost": 20
+        "physical": 35.0,
+        "magic": 20.0,
+        "fire": 20.0,
+        "lightning": 20.0,
+        "holy": 20.0,
+        "boost": 20.0
       },
       "scaling": {
         "str": "D",
@@ -33637,7 +33637,7 @@
         "fire": 31.0,
         "lightning": 31.0,
         "holy": 31.0,
-        "boost": 44
+        "boost": 44.0
       },
       "scaling": {
         "str": "D",
@@ -33802,7 +33802,7 @@
       "kind": "Weapon",
       "weapon_class": "Perfume Bottle",
       "attack_type": "Standard",
-      "weight": 1,
+      "weight": 1.0,
       "attack": {
         "physical": 105,
         "magic": 0,
@@ -33812,12 +33812,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 30,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 35,
-        "holy": 35,
-        "boost": 15
+        "physical": 30.0,
+        "magic": 35.0,
+        "fire": 35.0,
+        "lightning": 35.0,
+        "holy": 35.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "-",
@@ -34167,7 +34167,7 @@
         "fire": 32.0,
         "lightning": 46.0,
         "holy": 32.0,
-        "boost": 43
+        "boost": 43.0
       },
       "scaling": {
         "str": "D",
@@ -34221,7 +34221,7 @@
         "fire": 30.0,
         "lightning": 44.0,
         "holy": 30.0,
-        "boost": 33
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -34472,12 +34472,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 54,
-        "magic": 42,
-        "fire": 27,
-        "lightning": 27,
-        "holy": 27,
-        "boost": 36
+        "physical": 54.0,
+        "magic": 42.0,
+        "fire": 27.0,
+        "lightning": 27.0,
+        "holy": 27.0,
+        "boost": 36.0
       },
       "scaling": {
         "str": "E",
@@ -34538,12 +34538,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 60,
-        "magic": 39,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 39
+        "physical": 60.0,
+        "magic": 39.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 39.0
       },
       "scaling": {
         "str": "D",
@@ -34656,7 +34656,7 @@
     "variant": {
       "kind": "Armor",
       "slot": "Legs",
-      "weight": 2,
+      "weight": 2.0,
       "defense": {
         "physical": 1.5,
         "magic": 6.8,
@@ -35532,12 +35532,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "D",
@@ -36008,7 +36008,7 @@
       "kind": "Weapon",
       "weapon_class": "Colossal Weapon",
       "attack_type": "Strike",
-      "weight": 20,
+      "weight": 20.0,
       "attack": {
         "physical": 147,
         "magic": 0,
@@ -36023,7 +36023,7 @@
         "fire": 45.0,
         "lightning": 45.0,
         "holy": 51.0,
-        "boost": 51
+        "boost": 51.0
       },
       "scaling": {
         "str": "C",
@@ -36072,12 +36072,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 62,
-        "magic": 33,
-        "fire": 45,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 42
+        "physical": 62.0,
+        "magic": 33.0,
+        "fire": 45.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 42.0
       },
       "scaling": {
         "str": "D",
@@ -36253,12 +36253,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 28,
-        "magic": 17,
-        "fire": 17,
-        "lightning": 17,
-        "holy": 17,
-        "boost": 17
+        "physical": 28.0,
+        "magic": 17.0,
+        "fire": 17.0,
+        "lightning": 17.0,
+        "holy": 17.0,
+        "boost": 17.0
       },
       "scaling": {
         "str": "D",
@@ -36446,7 +36446,7 @@
         "fire": 35.0,
         "lightning": 35.0,
         "holy": 35.0,
-        "boost": 42
+        "boost": 42.0
       },
       "scaling": {
         "str": "D",
@@ -36492,7 +36492,7 @@
       "kind": "Weapon",
       "weapon_class": "Greatshield",
       "attack_type": "Strike",
-      "weight": 17,
+      "weight": 17.0,
       "attack": {
         "physical": 112,
         "magic": 0,
@@ -36502,12 +36502,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 65,
-        "fire": 63,
-        "lightning": 54,
-        "holy": 60,
-        "boost": 66
+        "physical": 100.0,
+        "magic": 65.0,
+        "fire": 63.0,
+        "lightning": 54.0,
+        "holy": 60.0,
+        "boost": 66.0
       },
       "scaling": {
         "str": "D",
@@ -37669,7 +37669,7 @@
       "kind": "Weapon",
       "weapon_class": "Sacred Seal",
       "attack_type": "Strike",
-      "weight": 0,
+      "weight": 0.0,
       "attack": {
         "physical": 25,
         "magic": 0,
@@ -37679,12 +37679,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "-",
@@ -37770,12 +37770,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 66,
-        "magic": 40,
-        "fire": 40,
-        "lightning": 52,
-        "holy": 40,
-        "boost": 47
+        "physical": 66.0,
+        "magic": 40.0,
+        "fire": 40.0,
+        "lightning": 52.0,
+        "holy": 40.0,
+        "boost": 47.0
       },
       "scaling": {
         "str": "D",
@@ -37831,12 +37831,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 52,
-        "magic": 37,
-        "fire": 37,
-        "lightning": 50,
-        "holy": 37,
-        "boost": 39
+        "physical": 52.0,
+        "magic": 37.0,
+        "fire": 37.0,
+        "lightning": 50.0,
+        "holy": 37.0,
+        "boost": 39.0
       },
       "scaling": {
         "str": "D",
@@ -37930,7 +37930,7 @@
         "fire": 32.0,
         "lightning": 32.0,
         "holy": 32.0,
-        "boost": 37
+        "boost": 37.0
       },
       "scaling": {
         "str": "D",
@@ -37989,7 +37989,7 @@
       "kind": "Weapon",
       "weapon_class": "Heavy Thrusting Sword",
       "attack_type": "Standard/Pierce",
-      "weight": 8,
+      "weight": 8.0,
       "attack": {
         "physical": 92,
         "magic": 0,
@@ -37999,12 +37999,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 46,
-        "magic": 32,
-        "fire": 32,
-        "lightning": 46,
-        "holy": 32,
-        "boost": 34
+        "physical": 46.0,
+        "magic": 32.0,
+        "fire": 32.0,
+        "lightning": 46.0,
+        "holy": 32.0,
+        "boost": 34.0
       },
       "scaling": {
         "str": "E",
@@ -38131,12 +38131,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 61,
-        "fire": 67,
-        "lightning": 55,
-        "holy": 64,
-        "boost": 69
+        "physical": 100.0,
+        "magic": 61.0,
+        "fire": 67.0,
+        "lightning": 55.0,
+        "holy": 64.0,
+        "boost": 69.0
       },
       "scaling": {
         "str": "D",
@@ -38421,12 +38421,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 52,
-        "fire": 52,
-        "lightning": 76,
-        "holy": 47,
-        "boost": 61
+        "physical": 100.0,
+        "magic": 52.0,
+        "fire": 52.0,
+        "lightning": 76.0,
+        "holy": 47.0,
+        "boost": 61.0
       },
       "scaling": {
         "str": "D",
@@ -38966,7 +38966,7 @@
         "fire": 25.0,
         "lightning": 50.0,
         "holy": 25.0,
-        "boost": 30
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -39940,7 +39940,7 @@
       "kind": "Weapon",
       "weapon_class": "Hand-to-Hand",
       "attack_type": "Strike",
-      "weight": 1,
+      "weight": 1.0,
       "attack": {
         "physical": 80,
         "magic": 0,
@@ -39950,12 +39950,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 35,
-        "magic": 20,
-        "fire": 20,
-        "lightning": 20,
-        "holy": 20,
-        "boost": 20
+        "physical": 35.0,
+        "magic": 20.0,
+        "fire": 20.0,
+        "lightning": 20.0,
+        "holy": 20.0,
+        "boost": 20.0
       },
       "scaling": {
         "str": "D",
@@ -40100,12 +40100,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -40169,12 +40169,12 @@
         "critical": 130
       },
       "guard": {
-        "physical": 100,
-        "magic": 20,
-        "fire": 20,
-        "lightning": 20,
-        "holy": 20,
-        "boost": 16
+        "physical": 100.0,
+        "magic": 20.0,
+        "fire": 20.0,
+        "lightning": 20.0,
+        "holy": 20.0,
+        "boost": 16.0
       },
       "scaling": {
         "str": "E",
@@ -40203,7 +40203,7 @@
       "kind": "Weapon",
       "weapon_class": "Thrusting Shield",
       "attack_type": "Standard/Pierce",
-      "weight": 9,
+      "weight": 9.0,
       "attack": {
         "physical": 125,
         "magic": 0,
@@ -40213,12 +40213,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 88,
-        "magic": 44,
-        "fire": 39,
-        "lightning": 55,
-        "holy": 53,
-        "boost": 58
+        "physical": 88.0,
+        "magic": 44.0,
+        "fire": 39.0,
+        "lightning": 55.0,
+        "holy": 53.0,
+        "boost": 58.0
       },
       "scaling": {
         "str": "D",
@@ -40270,12 +40270,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 78,
-        "magic": 47,
-        "fire": 47,
-        "lightning": 47,
-        "holy": 47,
-        "boost": 52
+        "physical": 78.0,
+        "magic": 47.0,
+        "fire": 47.0,
+        "lightning": 47.0,
+        "holy": 47.0,
+        "boost": 52.0
       },
       "scaling": {
         "str": "E",
@@ -40822,7 +40822,7 @@
       "kind": "Weapon",
       "weapon_class": "Greatshield",
       "attack_type": "Strike",
-      "weight": 15,
+      "weight": 15.0,
       "attack": {
         "physical": 110,
         "magic": 0,
@@ -40832,12 +40832,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 72,
-        "fire": 57,
-        "lightning": 51,
-        "holy": 59,
-        "boost": 67
+        "physical": 100.0,
+        "magic": 72.0,
+        "fire": 57.0,
+        "lightning": 51.0,
+        "holy": 59.0,
+        "boost": 67.0
       },
       "scaling": {
         "str": "D",
@@ -40889,12 +40889,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 44,
-        "fire": 44,
-        "lightning": 37,
-        "holy": 44,
-        "boost": 54
+        "physical": 100.0,
+        "magic": 44.0,
+        "fire": 44.0,
+        "lightning": 37.0,
+        "holy": 44.0,
+        "boost": 54.0
       },
       "scaling": {
         "str": "D",
@@ -40944,12 +40944,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 35,
-        "magic": 25,
-        "fire": 25,
-        "lightning": 25,
-        "holy": 50,
-        "boost": 25
+        "physical": 35.0,
+        "magic": 25.0,
+        "fire": 25.0,
+        "lightning": 25.0,
+        "holy": 50.0,
+        "boost": 25.0
       },
       "scaling": {
         "str": "E",
@@ -41311,7 +41311,7 @@
         "magic": 8.8,
         "fire": 11.4,
         "lightning": 7.1,
-        "holy": 8
+        "holy": 8.0
       },
       "resistance": {
         "slash": 11.4,
@@ -41469,7 +41469,7 @@
       "resistance": {
         "slash": 3.6,
         "strike": 3.4,
-        "pierce": 4,
+        "pierce": 4.0,
         "immunity": 11,
         "robustness": 20,
         "focus": 0,
@@ -41515,7 +41515,7 @@
         "magic": 4.5,
         "fire": 6.2,
         "lightning": 3.8,
-        "holy": 4
+        "holy": 4.0
       },
       "resistance": {
         "slash": 6.2,
@@ -42069,12 +42069,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 33,
-        "magic": 23,
-        "fire": 47,
-        "lightning": 23,
-        "holy": 23,
-        "boost": 28
+        "physical": 33.0,
+        "magic": 23.0,
+        "fire": 47.0,
+        "lightning": 23.0,
+        "holy": 23.0,
+        "boost": 28.0
       },
       "scaling": {
         "str": "E",
@@ -42577,12 +42577,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 70,
-        "magic": 43,
-        "fire": 43,
-        "lightning": 43,
-        "holy": 55,
-        "boost": 50
+        "physical": 70.0,
+        "magic": 43.0,
+        "fire": 43.0,
+        "lightning": 43.0,
+        "holy": 55.0,
+        "boost": 50.0
       },
       "scaling": {
         "str": "D",
@@ -42630,12 +42630,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 38,
-        "magic": 26,
-        "fire": 26,
-        "lightning": 26,
-        "holy": 38,
-        "boost": 28
+        "physical": 38.0,
+        "magic": 26.0,
+        "fire": 26.0,
+        "lightning": 26.0,
+        "holy": 38.0,
+        "boost": 28.0
       },
       "scaling": {
         "str": "D",
@@ -42688,7 +42688,7 @@
         "fire": 31.0,
         "lightning": 31.0,
         "holy": 42.0,
-        "boost": 39
+        "boost": 39.0
       },
       "scaling": {
         "str": "D",
@@ -42814,7 +42814,7 @@
         "fire": 21.0,
         "lightning": 21.0,
         "holy": 21.0,
-        "boost": 15
+        "boost": 15.0
       },
       "scaling": {
         "str": "D",
@@ -43107,12 +43107,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 66,
-        "fire": 49,
-        "lightning": 45,
-        "holy": 76,
-        "boost": 60
+        "physical": 100.0,
+        "magic": 66.0,
+        "fire": 49.0,
+        "lightning": 45.0,
+        "holy": 76.0,
+        "boost": 60.0
       },
       "scaling": {
         "str": "D",
@@ -43363,7 +43363,7 @@
       "kind": "Weapon",
       "weapon_class": "Sacred Seal",
       "attack_type": "Strike",
-      "weight": 0,
+      "weight": 0.0,
       "attack": {
         "physical": 25,
         "magic": 0,
@@ -43373,12 +43373,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "-",
@@ -43708,12 +43708,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 54,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 36,
-        "boost": 24
+        "physical": 54.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 36.0,
+        "boost": 24.0
       },
       "scaling": {
         "str": "E",
@@ -43907,7 +43907,7 @@
         "fire": 26.0,
         "lightning": 26.0,
         "holy": 59.0,
-        "boost": 32
+        "boost": 32.0
       },
       "scaling": {
         "str": "D",
@@ -44012,12 +44012,12 @@
         "critical": 115
       },
       "guard": {
-        "physical": 74,
-        "magic": 40,
-        "fire": 40,
-        "lightning": 40,
-        "holy": 40,
-        "boost": 48
+        "physical": 74.0,
+        "magic": 40.0,
+        "fire": 40.0,
+        "lightning": 40.0,
+        "holy": 40.0,
+        "boost": 48.0
       },
       "scaling": {
         "str": "C",
@@ -44545,7 +44545,7 @@
         "fire": 31.0,
         "lightning": 31.0,
         "holy": 31.0,
-        "boost": 26
+        "boost": 26.0
       },
       "scaling": {
         "str": "D",
@@ -44669,12 +44669,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 70,
-        "magic": 55,
-        "fire": 43,
-        "lightning": 43,
-        "holy": 43,
-        "boost": 50
+        "physical": 70.0,
+        "magic": 55.0,
+        "fire": 43.0,
+        "lightning": 43.0,
+        "holy": 43.0,
+        "boost": 50.0
       },
       "scaling": {
         "str": "D",
@@ -44800,12 +44800,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 37,
-        "magic": 36,
-        "fire": 26,
-        "lightning": 26,
-        "holy": 26,
-        "boost": 20
+        "physical": 37.0,
+        "magic": 36.0,
+        "fire": 26.0,
+        "lightning": 26.0,
+        "holy": 26.0,
+        "boost": 20.0
       },
       "scaling": {
         "str": "E",
@@ -44917,8 +44917,7 @@
       "kind": "Character",
       "title": "The Fell God",
       "aka": [
-        "Malformed one-eyed god",
-        "(単眼異形の神, Tangan igyō no kami)"
+        "Malformed one-eyed god"
       ],
       "classification": "God or Outer God"
     }
@@ -46211,7 +46210,7 @@
       "weight": 5.1,
       "defense": {
         "physical": 6.1,
-        "magic": 13,
+        "magic": 13.0,
         "fire": 12.8,
         "lightning": 12.6,
         "holy": 12.8
@@ -46428,12 +46427,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -46895,7 +46894,7 @@
       "kind": "Weapon",
       "weapon_class": "Greatshield",
       "attack_type": "Strike",
-      "weight": 29,
+      "weight": 29.0,
       "attack": {
         "physical": 139,
         "magic": 0,
@@ -46905,12 +46904,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 77,
-        "fire": 81,
-        "lightning": 79,
-        "holy": 75,
-        "boost": 77
+        "physical": 100.0,
+        "magic": 77.0,
+        "fire": 81.0,
+        "lightning": 79.0,
+        "holy": 75.0,
+        "boost": 77.0
       },
       "scaling": {
         "str": "D",
@@ -47695,7 +47694,7 @@
         "fire": 47.0,
         "lightning": 42.0,
         "holy": 42.0,
-        "boost": 47
+        "boost": 47.0
       },
       "scaling": {
         "str": "D",
@@ -47754,12 +47753,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -47822,7 +47821,7 @@
         "fire": 31.0,
         "lightning": 18.0,
         "holy": 18.0,
-        "boost": 15
+        "boost": 15.0
       },
       "scaling": {
         "str": "D",
@@ -48704,7 +48703,7 @@
       "kind": "Weapon",
       "weapon_class": "Perfume Bottle",
       "attack_type": "Standard",
-      "weight": 1,
+      "weight": 1.0,
       "attack": {
         "physical": 0,
         "magic": 0,
@@ -48714,12 +48713,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 21,
-        "magic": 29,
-        "fire": 65,
-        "lightning": 26,
-        "holy": 23,
-        "boost": 15
+        "physical": 21.0,
+        "magic": 29.0,
+        "fire": 65.0,
+        "lightning": 26.0,
+        "holy": 23.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "C",
@@ -48808,7 +48807,7 @@
         "fire": 24.0,
         "lightning": 24.0,
         "holy": 24.0,
-        "boost": 20
+        "boost": 20.0
       },
       "scaling": {
         "str": "D",
@@ -48859,12 +48858,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 65,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 35,
-        "holy": 35,
-        "boost": 42
+        "physical": 65.0,
+        "magic": 35.0,
+        "fire": 35.0,
+        "lightning": 35.0,
+        "holy": 35.0,
+        "boost": 42.0
       },
       "scaling": {
         "str": "D",
@@ -48956,12 +48955,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 94,
-        "magic": 43,
-        "fire": 32,
-        "lightning": 42,
-        "holy": 50,
-        "boost": 49
+        "physical": 94.0,
+        "magic": 43.0,
+        "fire": 32.0,
+        "lightning": 42.0,
+        "holy": 50.0,
+        "boost": 49.0
       },
       "scaling": {
         "str": "D",
@@ -49788,7 +49787,7 @@
         "fire": 33.0,
         "lightning": 33.0,
         "holy": 33.0,
-        "boost": 33
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -49837,12 +49836,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 42,
-        "magic": 31,
-        "fire": 31,
-        "lightning": 31,
-        "holy": 31,
-        "boost": 26
+        "physical": 42.0,
+        "magic": 31.0,
+        "fire": 31.0,
+        "lightning": 31.0,
+        "holy": 31.0,
+        "boost": 26.0
       },
       "scaling": {
         "str": "D",
@@ -50953,12 +50952,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 61,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 39
+        "physical": 61.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 39.0
       },
       "scaling": {
         "str": "D",
@@ -51009,12 +51008,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 40,
-        "magic": 27,
-        "fire": 27,
-        "lightning": 27,
-        "holy": 27,
-        "boost": 27
+        "physical": 40.0,
+        "magic": 27.0,
+        "fire": 27.0,
+        "lightning": 27.0,
+        "holy": 27.0,
+        "boost": 27.0
       },
       "scaling": {
         "str": "D",
@@ -51073,7 +51072,7 @@
         "fire": 30.0,
         "lightning": 30.0,
         "holy": 30.0,
-        "boost": 30
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -51921,7 +51920,7 @@
       "kind": "Weapon",
       "weapon_class": "Sacred Seal",
       "attack_type": "Strike",
-      "weight": 0,
+      "weight": 0.0,
       "attack": {
         "physical": 25,
         "magic": 0,
@@ -51931,12 +51930,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -52149,7 +52148,7 @@
       "kind": "Weapon",
       "weapon_class": "Perfume Bottle",
       "attack_type": "Standard",
-      "weight": 1,
+      "weight": 1.0,
       "attack": {
         "physical": 0,
         "magic": 0,
@@ -52159,12 +52158,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 23,
-        "magic": 30,
-        "fire": 60,
-        "lightning": 32,
-        "holy": 29,
-        "boost": 15
+        "physical": 23.0,
+        "magic": 30.0,
+        "fire": 60.0,
+        "lightning": 32.0,
+        "holy": 29.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -52297,7 +52296,7 @@
         "fire": 39.0,
         "lightning": 39.0,
         "holy": 39.0,
-        "boost": 48
+        "boost": 48.0
       },
       "scaling": {
         "str": "C",
@@ -52552,12 +52551,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 40,
-        "magic": 40,
-        "fire": 28,
-        "lightning": 28,
-        "holy": 28,
-        "boost": 20
+        "physical": 40.0,
+        "magic": 40.0,
+        "fire": 28.0,
+        "lightning": 28.0,
+        "holy": 28.0,
+        "boost": 20.0
       },
       "scaling": {
         "str": "E",
@@ -53523,12 +53522,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 49,
-        "magic": 27,
-        "fire": 27,
-        "lightning": 27,
-        "holy": 54,
-        "boost": 37
+        "physical": 49.0,
+        "magic": 27.0,
+        "fire": 27.0,
+        "lightning": 27.0,
+        "holy": 54.0,
+        "boost": 37.0
       },
       "scaling": {
         "str": "D",
@@ -53577,12 +53576,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 32,
-        "magic": 26,
-        "fire": 26,
-        "lightning": 26,
-        "holy": 59,
-        "boost": 32
+        "physical": 32.0,
+        "magic": 26.0,
+        "fire": 26.0,
+        "lightning": 26.0,
+        "holy": 59.0,
+        "boost": 32.0
       },
       "scaling": {
         "str": "C",
@@ -53622,7 +53621,7 @@
       "kind": "Weapon",
       "weapon_class": "Halberd",
       "attack_type": "Standard/Pierce",
-      "weight": 12,
+      "weight": 12.0,
       "attack": {
         "physical": 103,
         "magic": 0,
@@ -53632,12 +53631,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 48,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 72,
-        "boost": 50
+        "physical": 48.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 72.0,
+        "boost": 50.0
       },
       "scaling": {
         "str": "D",
@@ -53687,12 +53686,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 60,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 66,
-        "boost": 46
+        "physical": 60.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 66.0,
+        "boost": 46.0
       },
       "scaling": {
         "str": "D",
@@ -53742,12 +53741,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 58,
-        "magic": 31,
-        "fire": 31,
-        "lightning": 31,
-        "holy": 31,
-        "boost": 37
+        "physical": 58.0,
+        "magic": 31.0,
+        "fire": 31.0,
+        "lightning": 31.0,
+        "holy": 31.0,
+        "boost": 37.0
       },
       "scaling": {
         "str": "C",
@@ -53796,12 +53795,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 71,
-        "magic": 38,
-        "fire": 38,
-        "lightning": 38,
-        "holy": 38,
-        "boost": 46
+        "physical": 71.0,
+        "magic": 38.0,
+        "fire": 38.0,
+        "lightning": 38.0,
+        "holy": 38.0,
+        "boost": 46.0
       },
       "scaling": {
         "str": "C",
@@ -53841,7 +53840,7 @@
       "kind": "Weapon",
       "weapon_class": "Halberd",
       "attack_type": "Standard/Pierce",
-      "weight": 12,
+      "weight": 12.0,
       "attack": {
         "physical": 131,
         "magic": 0,
@@ -53851,12 +53850,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 60,
-        "magic": 42,
-        "fire": 42,
-        "lightning": 42,
-        "holy": 42,
-        "boost": 42
+        "physical": 60.0,
+        "magic": 42.0,
+        "fire": 42.0,
+        "lightning": 42.0,
+        "holy": 42.0,
+        "boost": 42.0
       },
       "scaling": {
         "str": "C",
@@ -53905,12 +53904,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 48,
-        "magic": 32,
-        "fire": 32,
-        "lightning": 32,
-        "holy": 32,
-        "boost": 32
+        "physical": 48.0,
+        "magic": 32.0,
+        "fire": 32.0,
+        "lightning": 32.0,
+        "holy": 32.0,
+        "boost": 32.0
       },
       "scaling": {
         "str": "C",
@@ -54213,11 +54212,11 @@
         "magic": 3.3,
         "fire": 3.6,
         "lightning": 3.3,
-        "holy": 3
+        "holy": 3.0
       },
       "resistance": {
         "slash": 4.6,
-        "strike": 4,
+        "strike": 4.0,
         "pierce": 4.4,
         "immunity": 20,
         "robustness": 21,
@@ -54281,7 +54280,7 @@
       "kind": "Weapon",
       "weapon_class": "Colossal Weapon",
       "attack_type": "Strike",
-      "weight": 15,
+      "weight": 15.0,
       "attack": {
         "physical": 133,
         "magic": 86,
@@ -54296,7 +54295,7 @@
         "fire": 38.0,
         "lightning": 38.0,
         "holy": 38.0,
-        "boost": 46
+        "boost": 46.0
       },
       "scaling": {
         "str": "C",
@@ -54356,12 +54355,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 23,
-        "magic": 14,
-        "fire": 14,
-        "lightning": 14,
-        "holy": 14,
-        "boost": 14
+        "physical": 23.0,
+        "magic": 14.0,
+        "fire": 14.0,
+        "lightning": 14.0,
+        "holy": 14.0,
+        "boost": 14.0
       },
       "scaling": {
         "str": "E",
@@ -54744,12 +54743,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 73,
-        "magic": 43,
-        "fire": 43,
-        "lightning": 43,
-        "holy": 43,
-        "boost": 48
+        "physical": 73.0,
+        "magic": 43.0,
+        "fire": 43.0,
+        "lightning": 43.0,
+        "holy": 43.0,
+        "boost": 48.0
       },
       "scaling": {
         "str": "D",
@@ -55242,12 +55241,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 21,
-        "magic": 42,
-        "fire": 13,
-        "lightning": 13,
-        "holy": 13,
-        "boost": 19
+        "physical": 21.0,
+        "magic": 42.0,
+        "fire": 13.0,
+        "lightning": 13.0,
+        "holy": 13.0,
+        "boost": 19.0
       },
       "scaling": {
         "str": "E",
@@ -55358,12 +55357,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 88,
-        "magic": 52,
-        "fire": 52,
-        "lightning": 52,
-        "holy": 52,
-        "boost": 58
+        "physical": 88.0,
+        "magic": 52.0,
+        "fire": 52.0,
+        "lightning": 52.0,
+        "holy": 52.0,
+        "boost": 58.0
       },
       "scaling": {
         "str": "C",
@@ -55492,12 +55491,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 24,
-        "magic": 12,
-        "fire": 26,
-        "lightning": 12,
-        "holy": 12,
-        "boost": 12
+        "physical": 24.0,
+        "magic": 12.0,
+        "fire": 26.0,
+        "lightning": 12.0,
+        "holy": 12.0,
+        "boost": 12.0
       },
       "scaling": {
         "str": "D",
@@ -55552,12 +55551,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -55788,12 +55787,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 60,
-        "fire": 66,
-        "lightning": 54,
-        "holy": 65,
-        "boost": 69
+        "physical": 100.0,
+        "magic": 60.0,
+        "fire": 66.0,
+        "lightning": 54.0,
+        "holy": 65.0,
+        "boost": 69.0
       },
       "scaling": {
         "str": "D",
@@ -55832,7 +55831,7 @@
       "kind": "Weapon",
       "weapon_class": "Small Shield",
       "attack_type": "Strike",
-      "weight": 3,
+      "weight": 3.0,
       "attack": {
         "physical": 74,
         "magic": 0,
@@ -55842,12 +55841,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 88,
-        "magic": 40,
-        "fire": 38,
-        "lightning": 17,
-        "holy": 51,
-        "boost": 51
+        "physical": 88.0,
+        "magic": 40.0,
+        "fire": 38.0,
+        "lightning": 17.0,
+        "holy": 51.0,
+        "boost": 51.0
       },
       "scaling": {
         "str": "E",
@@ -55895,7 +55894,7 @@
       "kind": "Character",
       "title": "Gladius, Beast of Night",
       "aka": [
-        "Tricephalos (三つ首の獣, Mittsu Kubi no Kemono)"
+        "Tricephalos"
       ],
       "race": "Wolf",
       "affiliation": "Night",
@@ -55946,12 +55945,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 60,
-        "magic": 38,
-        "fire": 38,
-        "lightning": 38,
-        "holy": 38,
-        "boost": 46
+        "physical": 60.0,
+        "magic": 38.0,
+        "fire": 38.0,
+        "lightning": 38.0,
+        "holy": 38.0,
+        "boost": 46.0
       },
       "scaling": {
         "str": "D",
@@ -56771,12 +56770,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 23,
-        "magic": 45,
-        "fire": 14,
-        "lightning": 14,
-        "holy": 14,
-        "boost": 15
+        "physical": 23.0,
+        "magic": 45.0,
+        "fire": 14.0,
+        "lightning": 14.0,
+        "holy": 14.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -57054,12 +57053,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -57754,7 +57753,7 @@
       "kind": "Character",
       "title": "Godfrey, First Elden Lord",
       "aka": [
-        "Hoarah Loux (ホーラ・ルー, Hōra Rū)",
+        "Hoarah Loux",
         "Lord of the Battlefield"
       ],
       "affiliation": "Golden Order (formerly)",
@@ -59056,12 +59055,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 47,
-        "magic": 31,
-        "fire": 31,
-        "lightning": 31,
-        "holy": 31,
-        "boost": 31
+        "physical": 47.0,
+        "magic": 31.0,
+        "fire": 31.0,
+        "lightning": 31.0,
+        "holy": 31.0,
+        "boost": 31.0
       },
       "scaling": {
         "str": "E",
@@ -59157,12 +59156,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 55,
-        "magic": 38,
-        "fire": 38,
-        "lightning": 38,
-        "holy": 38,
-        "boost": 33
+        "physical": 55.0,
+        "magic": 38.0,
+        "fire": 38.0,
+        "lightning": 38.0,
+        "holy": 38.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -59291,12 +59290,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 63,
-        "magic": 38,
-        "fire": 49,
-        "lightning": 38,
-        "holy": 38,
-        "boost": 45
+        "physical": 63.0,
+        "magic": 38.0,
+        "fire": 49.0,
+        "lightning": 38.0,
+        "holy": 38.0,
+        "boost": 45.0
       },
       "scaling": {
         "str": "D",
@@ -59351,12 +59350,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -59417,8 +59416,8 @@
       "kind": "Character",
       "title": "Godwyn the Golden",
       "aka": [
-        "Prince of Death (死王子, Shiōji)",
-        "First of the Dead (最初の死者, Saisho no Shisha)"
+        "Prince of Death",
+        "First of the Dead"
       ],
       "race": "Numen (Golden Lineage)",
       "affiliation": "Those Who Live in Death\nAncient Dragon Cult \nLichdragon Fortissax",
@@ -59668,7 +59667,7 @@
       "slot": "Legs",
       "weight": 4.4,
       "defense": {
-        "physical": 4,
+        "physical": 4.0,
         "magic": 7.6,
         "fire": 7.4,
         "lightning": 7.6,
@@ -59677,7 +59676,7 @@
       "resistance": {
         "slash": 3.8,
         "strike": 3.8,
-        "pierce": 3,
+        "pierce": 3.0,
         "immunity": 35,
         "robustness": 15,
         "vitality": 56
@@ -59796,12 +59795,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 55,
-        "fire": 55,
-        "lightning": 48,
-        "holy": 55,
-        "boost": 60
+        "physical": 100.0,
+        "magic": 55.0,
+        "fire": 55.0,
+        "lightning": 48.0,
+        "holy": 55.0,
+        "boost": 60.0
       },
       "scaling": {
         "str": "D",
@@ -59990,7 +59989,7 @@
         "fire": 15.0,
         "lightning": 15.0,
         "holy": 40.0,
-        "boost": 30
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -60105,7 +60104,7 @@
       "kind": "Weapon",
       "weapon_class": "Greatshield",
       "attack_type": "Strike",
-      "weight": 17,
+      "weight": 17.0,
       "attack": {
         "physical": 100,
         "magic": 0,
@@ -60115,12 +60114,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 57,
-        "fire": 60,
-        "lightning": 57,
-        "holy": 68,
-        "boost": 70
+        "physical": 100.0,
+        "magic": 57.0,
+        "fire": 60.0,
+        "lightning": 57.0,
+        "holy": 68.0,
+        "boost": 70.0
       },
       "scaling": {
         "str": "D",
@@ -60176,7 +60175,7 @@
         "fire": 41.0,
         "lightning": 41.0,
         "holy": 56.0,
-        "boost": 43
+        "boost": 43.0
       },
       "scaling": {
         "str": "D",
@@ -60433,12 +60432,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 44,
-        "fire": 43,
-        "lightning": 41,
-        "holy": 49,
-        "boost": 64
+        "physical": 100.0,
+        "magic": 44.0,
+        "fire": 43.0,
+        "lightning": 41.0,
+        "holy": 49.0,
+        "boost": 64.0
       },
       "scaling": {
         "str": "C",
@@ -60524,7 +60523,7 @@
       "kind": "Weapon",
       "weapon_class": "Greatsword",
       "attack_type": "Standard/Pierce",
-      "weight": 10,
+      "weight": 10.0,
       "attack": {
         "physical": 86,
         "magic": 0,
@@ -60534,12 +60533,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 55,
-        "magic": 30,
-        "fire": 30,
-        "lightning": 30,
-        "holy": 60,
-        "boost": 42
+        "physical": 55.0,
+        "magic": 30.0,
+        "fire": 30.0,
+        "lightning": 30.0,
+        "holy": 60.0,
+        "boost": 42.0
       },
       "scaling": {
         "str": "E",
@@ -60629,7 +60628,7 @@
       "kind": "Weapon",
       "weapon_class": "Sacred Seal",
       "attack_type": "Strike",
-      "weight": 0,
+      "weight": 0.0,
       "attack": {
         "physical": 24,
         "magic": 0,
@@ -60639,12 +60638,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "-",
@@ -61667,7 +61666,7 @@
       "kind": "Weapon",
       "weapon_class": "Fist",
       "attack_type": "Strike",
-      "weight": 6,
+      "weight": 6.0,
       "attack": {
         "physical": 110,
         "magic": 0,
@@ -61677,12 +61676,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 58,
-        "magic": 24,
-        "fire": 24,
-        "lightning": 24,
-        "holy": 24,
-        "boost": 36
+        "physical": 58.0,
+        "magic": 24.0,
+        "fire": 24.0,
+        "lightning": 24.0,
+        "holy": 24.0,
+        "boost": 36.0
       },
       "scaling": {
         "str": "C",
@@ -61820,12 +61819,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 75,
-        "magic": 45,
-        "fire": 45,
-        "lightning": 45,
-        "holy": 45,
-        "boost": 50
+        "physical": 75.0,
+        "magic": 45.0,
+        "fire": 45.0,
+        "lightning": 45.0,
+        "holy": 45.0,
+        "boost": 50.0
       },
       "scaling": {
         "str": "D",
@@ -62107,7 +62106,7 @@
         "fire": 48.0,
         "lightning": 48.0,
         "holy": 48.0,
-        "boost": 53
+        "boost": 53.0
       },
       "scaling": {
         "str": "C",
@@ -62159,12 +62158,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 27,
-        "magic": 18,
-        "fire": 44,
-        "lightning": 18,
-        "holy": 18,
-        "boost": 22
+        "physical": 27.0,
+        "magic": 18.0,
+        "fire": 44.0,
+        "lightning": 18.0,
+        "holy": 18.0,
+        "boost": 22.0
       },
       "scaling": {
         "str": "D",
@@ -62758,12 +62757,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 49,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 33
+        "physical": 49.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -63032,12 +63031,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -63420,12 +63419,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 71,
-        "magic": 42,
-        "fire": 42,
-        "lightning": 42,
-        "holy": 42,
-        "boost": 47
+        "physical": 71.0,
+        "magic": 42.0,
+        "fire": 42.0,
+        "lightning": 42.0,
+        "holy": 42.0,
+        "boost": 47.0
       },
       "scaling": {
         "str": "C",
@@ -63499,12 +63498,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 52,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 36,
-        "boost": 31
+        "physical": 52.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 36.0,
+        "boost": 31.0
       },
       "scaling": {
         "str": "D",
@@ -63843,7 +63842,7 @@
         "fire": 30.0,
         "lightning": 30.0,
         "holy": 30.0,
-        "boost": 35
+        "boost": 35.0
       },
       "scaling": {
         "str": "D",
@@ -63908,12 +63907,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 35,
-        "magic": 20,
-        "fire": 20,
-        "lightning": 20,
-        "holy": 20,
-        "boost": 15
+        "physical": 35.0,
+        "magic": 20.0,
+        "fire": 20.0,
+        "lightning": 20.0,
+        "holy": 20.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -63965,12 +63964,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 71,
-        "magic": 38,
-        "fire": 38,
-        "lightning": 38,
-        "holy": 38,
-        "boost": 46
+        "physical": 71.0,
+        "magic": 38.0,
+        "fire": 38.0,
+        "lightning": 38.0,
+        "holy": 38.0,
+        "boost": 46.0
       },
       "scaling": {
         "str": "C",
@@ -64024,12 +64023,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 63,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 45,
-        "boost": 42
+        "physical": 63.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 45.0,
+        "boost": 42.0
       },
       "scaling": {
         "str": "D",
@@ -64206,12 +64205,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 68,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 36,
-        "boost": 44
+        "physical": 68.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 36.0,
+        "boost": 44.0
       },
       "scaling": {
         "str": "D",
@@ -64263,12 +64262,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 94,
-        "magic": 44,
-        "fire": 39,
-        "lightning": 43,
-        "holy": 46,
-        "boost": 54
+        "physical": 94.0,
+        "magic": 44.0,
+        "fire": 39.0,
+        "lightning": 43.0,
+        "holy": 46.0,
+        "boost": 54.0
       },
       "scaling": {
         "str": "D",
@@ -64327,7 +64326,7 @@
         "fire": 37.0,
         "lightning": 37.0,
         "holy": 37.0,
-        "boost": 45
+        "boost": 45.0
       },
       "scaling": {
         "str": "D",
@@ -65100,12 +65099,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 65,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 35,
-        "holy": 35,
-        "boost": 42
+        "physical": 65.0,
+        "magic": 35.0,
+        "fire": 35.0,
+        "lightning": 35.0,
+        "holy": 35.0,
+        "boost": 42.0
       },
       "scaling": {
         "str": "D",
@@ -65263,7 +65262,7 @@
         "fire": 50.0,
         "lightning": 50.0,
         "holy": 50.0,
-        "boost": 56
+        "boost": 56.0
       },
       "scaling": {
         "str": "C",
@@ -65315,7 +65314,7 @@
         "fire": 3.0,
         "lightning": 31.0,
         "holy": 42.0,
-        "boost": 39
+        "boost": 39.0
       },
       "scaling": {
         "str": "D",
@@ -65375,7 +65374,7 @@
         "fire": 34.0,
         "lightning": 34.0,
         "holy": 34.0,
-        "boost": 52
+        "boost": 52.0
       },
       "scaling": {
         "str": "D",
@@ -65430,7 +65429,7 @@
         "fire": 47.0,
         "lightning": 42.0,
         "holy": 42.0,
-        "boost": 47
+        "boost": 47.0
       },
       "scaling": {
         "str": "D",
@@ -65484,7 +65483,7 @@
         "fire": 40.0,
         "lightning": 40.0,
         "holy": 40.0,
-        "boost": 53
+        "boost": 53.0
       },
       "scaling": {
         "str": "B",
@@ -65811,12 +65810,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 46,
-        "magic": 34,
-        "fire": 34,
-        "lightning": 34,
-        "holy": 34,
-        "boost": 28
+        "physical": 46.0,
+        "magic": 34.0,
+        "fire": 34.0,
+        "lightning": 34.0,
+        "holy": 34.0,
+        "boost": 28.0
       },
       "scaling": {
         "str": "D",
@@ -66148,7 +66147,7 @@
         "fire": 36.0,
         "lightning": 36.0,
         "holy": 36.0,
-        "boost": 44
+        "boost": 44.0
       },
       "scaling": {
         "str": "E",
@@ -66448,7 +66447,7 @@
         "fire": 35.0,
         "lightning": 35.0,
         "holy": 35.0,
-        "boost": 42
+        "boost": 42.0
       },
       "scaling": {
         "str": "D",
@@ -66731,12 +66730,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 61,
-        "fire": 67,
-        "lightning": 55,
-        "holy": 79,
-        "boost": 71
+        "physical": 100.0,
+        "magic": 61.0,
+        "fire": 67.0,
+        "lightning": 55.0,
+        "holy": 79.0,
+        "boost": 71.0
       },
       "scaling": {
         "str": "D",
@@ -67322,12 +67321,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 42,
-        "magic": 29,
-        "fire": 29,
-        "lightning": 29,
-        "holy": 42,
-        "boost": 31
+        "physical": 42.0,
+        "magic": 29.0,
+        "fire": 29.0,
+        "lightning": 29.0,
+        "holy": 42.0,
+        "boost": 31.0
       },
       "scaling": {
         "str": "D",
@@ -67390,12 +67389,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 51,
-        "magic": 34,
-        "fire": 34,
-        "lightning": 34,
-        "holy": 34,
-        "boost": 36
+        "physical": 51.0,
+        "magic": 34.0,
+        "fire": 34.0,
+        "lightning": 34.0,
+        "holy": 34.0,
+        "boost": 36.0
       },
       "scaling": {
         "str": "D",
@@ -67492,12 +67491,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 42,
-        "magic": 28,
-        "fire": 28,
-        "lightning": 28,
-        "holy": 28,
-        "boost": 28
+        "physical": 42.0,
+        "magic": 28.0,
+        "fire": 28.0,
+        "lightning": 28.0,
+        "holy": 28.0,
+        "boost": 28.0
       },
       "scaling": {
         "str": "D",
@@ -67591,7 +67590,7 @@
       "kind": "Weapon",
       "weapon_class": "Katana",
       "attack_type": "Slash, Pierce",
-      "weight": 7,
+      "weight": 7.0,
       "attack": {
         "physical": 117,
         "magic": 0,
@@ -67601,12 +67600,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 49,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 33
+        "physical": 49.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "E",
@@ -67713,12 +67712,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 95,
-        "magic": 44,
-        "fire": 32,
-        "lightning": 44,
-        "holy": 44,
-        "boost": 48
+        "physical": 95.0,
+        "magic": 44.0,
+        "fire": 32.0,
+        "lightning": 44.0,
+        "holy": 44.0,
+        "boost": 48.0
       },
       "scaling": {
         "str": "D",
@@ -67990,12 +67989,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 43,
-        "fire": 43,
-        "lightning": 27,
-        "holy": 43,
-        "boost": 52
+        "physical": 100.0,
+        "magic": 43.0,
+        "fire": 43.0,
+        "lightning": 27.0,
+        "holy": 43.0,
+        "boost": 52.0
       },
       "scaling": {
         "str": "D",
@@ -68626,12 +68625,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 66,
-        "magic": 60,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 46
+        "physical": 66.0,
+        "magic": 60.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 46.0
       },
       "scaling": {
         "str": "D",
@@ -68687,9 +68686,9 @@
       "kind": "Character",
       "title": "Heolstor the Nightlord",
       "aka": [
-        "Night Aspect (夜を象る者, Yoru o Katadorumono)",
-        "Primordial Nightlord (原初の夜の王, Gensho no Yoru no Ō)",
-        "The Shape of Night (夜の輪郭, Yoru no Rinkaku)"
+        "Night Aspect",
+        "Primordial Nightlord",
+        "The Shape of Night"
       ],
       "role": "Lord of Night",
       "race": "Human (Former)",
@@ -69891,7 +69890,7 @@
       },
       "resistance": {
         "slash": 4.1,
-        "strike": 6,
+        "strike": 6.0,
         "pierce": 2.6,
         "immunity": 38,
         "robustness": 21,
@@ -69929,7 +69928,7 @@
       "slot": "Legs",
       "weight": 2.5,
       "defense": {
-        "physical": 3,
+        "physical": 3.0,
         "magic": 7.3,
         "fire": 7.2,
         "lightning": 7.1,
@@ -70015,12 +70014,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 47,
-        "magic": 31,
-        "fire": 31,
-        "lightning": 31,
-        "holy": 31,
-        "boost": 31
+        "physical": 47.0,
+        "magic": 31.0,
+        "fire": 31.0,
+        "lightning": 31.0,
+        "holy": 31.0,
+        "boost": 31.0
       },
       "scaling": {
         "str": "D",
@@ -70635,7 +70634,7 @@
         "fire": 20.0,
         "lightning": 20.0,
         "holy": 20.0,
-        "boost": 20
+        "boost": 20.0
       },
       "scaling": {
         "str": "E",
@@ -70849,7 +70848,7 @@
         "fire": 39.0,
         "lightning": 39.0,
         "holy": 39.0,
-        "boost": 47
+        "boost": 47.0
       },
       "scaling": {
         "str": "D",
@@ -70905,7 +70904,7 @@
         "fire": 36.0,
         "lightning": 36.0,
         "holy": 36.0,
-        "boost": 30
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -71158,12 +71157,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 93,
-        "magic": 50,
-        "fire": 32,
-        "lightning": 43,
-        "holy": 42,
-        "boost": 49
+        "physical": 93.0,
+        "magic": 50.0,
+        "fire": 32.0,
+        "lightning": 43.0,
+        "holy": 42.0,
+        "boost": 49.0
       },
       "scaling": {
         "str": "D",
@@ -71208,7 +71207,7 @@
       "slot": "Chest",
       "weight": 11.8,
       "defense": {
-        "physical": 14,
+        "physical": 14.0,
         "magic": 10.9,
         "fire": 11.9,
         "lightning": 10.2,
@@ -71336,7 +71335,7 @@
       "slot": "Legs",
       "weight": 7.3,
       "defense": {
-        "physical": 8,
+        "physical": 8.0,
         "magic": 6.2,
         "fire": 6.8,
         "lightning": 5.8,
@@ -71375,13 +71374,13 @@
       "weight": 5.5,
       "defense": {
         "physical": 5.2,
-        "magic": 4,
+        "magic": 4.0,
         "fire": 4.4,
         "lightning": 3.8,
         "holy": 3.8
       },
       "resistance": {
-        "slash": 5,
+        "slash": 5.0,
         "strike": 4.4,
         "pierce": 4.8,
         "immunity": 18,
@@ -71426,12 +71425,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 28,
-        "magic": 17,
-        "fire": 17,
-        "lightning": 17,
-        "holy": 17,
-        "boost": 17
+        "physical": 28.0,
+        "magic": 17.0,
+        "fire": 17.0,
+        "lightning": 17.0,
+        "holy": 17.0,
+        "boost": 17.0
       },
       "scaling": {
         "str": "D",
@@ -71555,7 +71554,7 @@
       "kind": "Weapon",
       "weapon_class": "Small Shield",
       "attack_type": "Strike",
-      "weight": 3,
+      "weight": 3.0,
       "attack": {
         "physical": 74,
         "magic": 0,
@@ -71565,12 +71564,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 87,
-        "magic": 57,
-        "fire": 41,
-        "lightning": 18,
-        "holy": 35,
-        "boost": 51
+        "physical": 87.0,
+        "magic": 57.0,
+        "fire": 41.0,
+        "lightning": 18.0,
+        "holy": 35.0,
+        "boost": 51.0
       },
       "scaling": {
         "str": "E",
@@ -71623,12 +71622,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 40,
-        "magic": 27,
-        "fire": 27,
-        "lightning": 27,
-        "holy": 27,
-        "boost": 27
+        "physical": 40.0,
+        "magic": 27.0,
+        "fire": 27.0,
+        "lightning": 27.0,
+        "holy": 27.0,
+        "boost": 27.0
       },
       "scaling": {
         "str": "E",
@@ -71685,12 +71684,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 95,
-        "magic": 49,
-        "fire": 45,
-        "lightning": 51,
-        "holy": 48,
-        "boost": 59
+        "physical": 95.0,
+        "magic": 49.0,
+        "fire": 45.0,
+        "lightning": 51.0,
+        "holy": 48.0,
+        "boost": 59.0
       },
       "scaling": {
         "str": "D",
@@ -72970,12 +72969,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 56,
-        "magic": 28,
-        "fire": 43,
-        "lightning": 28,
-        "holy": 28,
-        "boost": 37
+        "physical": 56.0,
+        "magic": 28.0,
+        "fire": 43.0,
+        "lightning": 28.0,
+        "holy": 28.0,
+        "boost": 37.0
       },
       "scaling": {
         "str": "D",
@@ -73046,12 +73045,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 59,
-        "magic": 34,
-        "fire": 34,
-        "lightning": 34,
-        "holy": 52,
-        "boost": 44
+        "physical": 59.0,
+        "magic": 34.0,
+        "fire": 34.0,
+        "lightning": 34.0,
+        "holy": 52.0,
+        "boost": 44.0
       },
       "scaling": {
         "str": "D",
@@ -73135,7 +73134,7 @@
         "fire": 49.0,
         "lightning": 34.0,
         "holy": 49.0,
-        "boost": 53
+        "boost": 53.0
       },
       "scaling": {
         "str": "D",
@@ -73184,7 +73183,7 @@
       "kind": "Weapon",
       "weapon_class": "Greatshield",
       "attack_type": "Strike",
-      "weight": 16,
+      "weight": 16.0,
       "attack": {
         "physical": 111,
         "magic": 0,
@@ -73194,12 +73193,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 66,
-        "fire": 56,
-        "lightning": 54,
-        "holy": 66,
-        "boost": 65
+        "physical": 100.0,
+        "magic": 66.0,
+        "fire": 56.0,
+        "lightning": 54.0,
+        "holy": 66.0,
+        "boost": 65.0
       },
       "scaling": {
         "str": "D",
@@ -73517,12 +73516,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 38,
-        "magic": 22,
-        "fire": 22,
-        "lightning": 22,
-        "holy": 22,
-        "boost": 22
+        "physical": 38.0,
+        "magic": 22.0,
+        "fire": 22.0,
+        "lightning": 22.0,
+        "holy": 22.0,
+        "boost": 22.0
       },
       "scaling": {
         "str": "D",
@@ -73575,7 +73574,7 @@
         "fire": 34.0,
         "lightning": 34.0,
         "holy": 34.0,
-        "boost": 34
+        "boost": 34.0
       },
       "scaling": {
         "str": "C",
@@ -73672,12 +73671,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 73,
-        "magic": 39,
-        "fire": 39,
-        "lightning": 39,
-        "holy": 39,
-        "boost": 47
+        "physical": 73.0,
+        "magic": 39.0,
+        "fire": 39.0,
+        "lightning": 39.0,
+        "holy": 39.0,
+        "boost": 47.0
       },
       "scaling": {
         "str": "C",
@@ -73882,7 +73881,7 @@
       "kind": "Weapon",
       "weapon_class": "Small Shield",
       "attack_type": "Strike",
-      "weight": 3,
+      "weight": 3.0,
       "attack": {
         "physical": 74,
         "magic": 0,
@@ -73892,12 +73891,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 88,
-        "magic": 42,
-        "fire": 42,
-        "lightning": 18,
-        "holy": 42,
-        "boost": 51
+        "physical": 88.0,
+        "magic": 42.0,
+        "fire": 42.0,
+        "lightning": 18.0,
+        "holy": 42.0,
+        "boost": 51.0
       },
       "scaling": {
         "str": "E",
@@ -73952,12 +73951,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 42,
-        "magic": 26,
-        "fire": 26,
-        "lightning": 26,
-        "holy": 26,
-        "boost": 31
+        "physical": 42.0,
+        "magic": 26.0,
+        "fire": 26.0,
+        "lightning": 26.0,
+        "holy": 26.0,
+        "boost": 31.0
       },
       "scaling": {
         "str": "D",
@@ -74507,12 +74506,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 26,
-        "magic": 42,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 26.0,
+        "magic": 42.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -74791,7 +74790,7 @@
         "holy": 4.7
       },
       "resistance": {
-        "slash": 7,
+        "slash": 7.0,
         "strike": 3.4,
         "pierce": 6.8,
         "immunity": 24,
@@ -74904,12 +74903,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 49,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 36
+        "physical": 49.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 36.0
       },
       "scaling": {
         "str": "D",
@@ -74949,7 +74948,7 @@
       "kind": "Weapon",
       "weapon_class": "Greatshield",
       "attack_type": "Strike",
-      "weight": 8,
+      "weight": 8.0,
       "attack": {
         "physical": 123,
         "magic": 0,
@@ -74959,12 +74958,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 52,
-        "fire": 52,
-        "lightning": 40,
-        "holy": 48,
-        "boost": 52
+        "physical": 100.0,
+        "magic": 52.0,
+        "fire": 52.0,
+        "lightning": 40.0,
+        "holy": 48.0,
+        "boost": 52.0
       },
       "scaling": {
         "str": "D",
@@ -75547,12 +75546,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 36,
-        "magic": 21,
-        "fire": 21,
-        "lightning": 21,
-        "holy": 21,
-        "boost": 21
+        "physical": 36.0,
+        "magic": 21.0,
+        "fire": 21.0,
+        "lightning": 21.0,
+        "holy": 21.0,
+        "boost": 21.0
       },
       "scaling": {
         "str": "D",
@@ -75870,12 +75869,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 47,
-        "fire": 47,
-        "lightning": 33,
-        "holy": 47,
-        "boost": 56
+        "physical": 100.0,
+        "magic": 47.0,
+        "fire": 47.0,
+        "lightning": 33.0,
+        "holy": 47.0,
+        "boost": 56.0
       },
       "scaling": {
         "str": "D",
@@ -76003,8 +76002,7 @@
     "variant": {
       "kind": "Character",
       "aka": [
-        "Recusant Bernahl",
-        "(背律者ベルナール)"
+        "Recusant Bernahl"
       ],
       "race": "Human",
       "voice": "Fergus O'Donnell",
@@ -76315,12 +76313,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 68,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 36,
-        "boost": 44
+        "physical": 68.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 36.0,
+        "boost": 44.0
       },
       "scaling": {
         "str": "D",
@@ -76738,7 +76736,7 @@
       "kind": "Weapon",
       "weapon_class": "Torch",
       "attack_type": "Strike",
-      "weight": 2,
+      "weight": 2.0,
       "attack": {
         "physical": 71,
         "magic": 0,
@@ -76748,12 +76746,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 29,
-        "magic": 17,
-        "fire": 17,
-        "lightning": 17,
-        "holy": 17,
-        "boost": 20
+        "physical": 29.0,
+        "magic": 17.0,
+        "fire": 17.0,
+        "lightning": 17.0,
+        "holy": 17.0,
+        "boost": 20.0
       },
       "scaling": {
         "str": "B",
@@ -76802,12 +76800,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 57,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 36,
-        "boost": 44
+        "physical": 57.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 36.0,
+        "boost": 44.0
       },
       "scaling": {
         "str": "D",
@@ -77412,12 +77410,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 60,
-        "magic": 32,
-        "fire": 32,
-        "lightning": 32,
-        "holy": 32,
-        "boost": 38
+        "physical": 60.0,
+        "magic": 32.0,
+        "fire": 32.0,
+        "lightning": 32.0,
+        "holy": 32.0,
+        "boost": 38.0
       },
       "scaling": {
         "str": "C",
@@ -77474,7 +77472,7 @@
       "kind": "Weapon",
       "weapon_class": "Medium Shield",
       "attack_type": "Strike",
-      "weight": 3,
+      "weight": 3.0,
       "attack": {
         "physical": 75,
         "magic": 0,
@@ -77484,12 +77482,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 91,
-        "magic": 49,
-        "fire": 36,
-        "lightning": 45,
-        "holy": 45,
-        "boost": 49
+        "physical": 91.0,
+        "magic": 49.0,
+        "fire": 36.0,
+        "lightning": 45.0,
+        "holy": 45.0,
+        "boost": 49.0
       },
       "scaling": {
         "str": "D",
@@ -77899,12 +77897,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 30,
-        "magic": 55,
-        "fire": 25,
-        "lightning": 25,
-        "holy": 25,
-        "boost": 30
+        "physical": 30.0,
+        "magic": 55.0,
+        "fire": 25.0,
+        "lightning": 25.0,
+        "holy": 25.0,
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -78006,14 +78004,14 @@
       "slot": "Chest",
       "weight": 7.1,
       "defense": {
-        "physical": 8,
+        "physical": 8.0,
         "magic": 9.5,
         "fire": 9.5,
         "lightning": 10.2,
         "holy": 10.2
       },
       "resistance": {
-        "slash": 8,
+        "slash": 8.0,
         "strike": 9.5,
         "pierce": 8.8,
         "immunity": 60,
@@ -78053,7 +78051,7 @@
       "resistance": {
         "slash": 4.5,
         "strike": 5.4,
-        "pierce": 5,
+        "pierce": 5.0,
         "immunity": 37,
         "robustness": 22,
         "focus": 26,
@@ -78353,7 +78351,7 @@
         "fire": 32.0,
         "lightning": 30.0,
         "holy": 46.0,
-        "boost": 35
+        "boost": 35.0
       },
       "scaling": {
         "str": "E",
@@ -79423,7 +79421,7 @@
       "kind": "Weapon",
       "weapon_class": "Perfume Bottle",
       "attack_type": "Standard",
-      "weight": 1,
+      "weight": 1.0,
       "attack": {
         "physical": 0,
         "magic": 0,
@@ -79433,12 +79431,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 21,
-        "magic": 28,
-        "fire": 25,
-        "lightning": 65,
-        "holy": 28,
-        "boost": 15
+        "physical": 21.0,
+        "magic": 28.0,
+        "fire": 25.0,
+        "lightning": 65.0,
+        "holy": 28.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "-",
@@ -79856,7 +79854,7 @@
       "kind": "Character",
       "title": "Lightseeker Hyetta",
       "aka": [
-        "Finger Maiden Hyetta (巫女ハイータ, Miko Haīta)"
+        "Finger Maiden Hyetta"
       ],
       "role": "Finger Maiden",
       "voice": "Clare Corbett",
@@ -80742,7 +80740,7 @@
         "fire": 35.0,
         "lightning": 35.0,
         "holy": 35.0,
-        "boost": 43
+        "boost": 43.0
       },
       "scaling": {
         "str": "D",
@@ -80948,12 +80946,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 68,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 36,
-        "boost": 44
+        "physical": 68.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 36.0,
+        "boost": 44.0
       },
       "scaling": {
         "str": "D",
@@ -81020,7 +81018,7 @@
         "fire": 30.0,
         "lightning": 30.0,
         "holy": 30.0,
-        "boost": 30
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -81594,7 +81592,7 @@
         "fire": 35.0,
         "lightning": 35.0,
         "holy": 35.0,
-        "boost": 42
+        "boost": 42.0
       },
       "scaling": {
         "str": "D",
@@ -81642,12 +81640,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 94,
-        "magic": 51,
-        "fire": 44,
-        "lightning": 52,
-        "holy": 52,
-        "boost": 60
+        "physical": 94.0,
+        "magic": 51.0,
+        "fire": 44.0,
+        "lightning": 52.0,
+        "holy": 52.0,
+        "boost": 60.0
       },
       "scaling": {
         "str": "D",
@@ -81712,12 +81710,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 45,
-        "magic": 30,
-        "fire": 30,
-        "lightning": 30,
-        "holy": 30,
-        "boost": 30
+        "physical": 45.0,
+        "magic": 30.0,
+        "fire": 30.0,
+        "lightning": 30.0,
+        "holy": 30.0,
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -81882,12 +81880,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 57,
-        "magic": 49,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 36,
-        "boost": 46
+        "physical": 57.0,
+        "magic": 49.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 36.0,
+        "boost": 46.0
       },
       "scaling": {
         "str": "D",
@@ -82050,12 +82048,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 52,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 39
+        "physical": 52.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 39.0
       },
       "scaling": {
         "str": "D",
@@ -82280,12 +82278,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "D",
@@ -82474,12 +82472,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 45,
-        "magic": 30,
-        "fire": 30,
-        "lightning": 30,
-        "holy": 30,
-        "boost": 30
+        "physical": 45.0,
+        "magic": 30.0,
+        "fire": 30.0,
+        "lightning": 30.0,
+        "holy": 30.0,
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -82734,7 +82732,7 @@
       "kind": "Weapon",
       "weapon_class": "Fist",
       "attack_type": "Strike",
-      "weight": 1,
+      "weight": 1.0,
       "attack": {
         "physical": 53,
         "magic": 0,
@@ -82744,12 +82742,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 20,
-        "magic": 15,
-        "fire": 42,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 19
+        "physical": 20.0,
+        "magic": 15.0,
+        "fire": 42.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 19.0
       },
       "scaling": {
         "str": "D",
@@ -83130,12 +83128,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 44,
-        "magic": 30,
-        "fire": 44,
-        "lightning": 30,
-        "holy": 30,
-        "boost": 27
+        "physical": 44.0,
+        "magic": 30.0,
+        "fire": 44.0,
+        "lightning": 30.0,
+        "holy": 30.0,
+        "boost": 27.0
       },
       "scaling": {
         "str": "D",
@@ -83269,12 +83267,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 21,
-        "magic": 10,
-        "fire": 36,
-        "lightning": 10,
-        "holy": 10,
-        "boost": 15
+        "physical": 21.0,
+        "magic": 10.0,
+        "fire": 36.0,
+        "lightning": 10.0,
+        "holy": 10.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -83392,12 +83390,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 66,
-        "magic": 33,
-        "fire": 48,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 50
+        "physical": 66.0,
+        "magic": 33.0,
+        "fire": 48.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 50.0
       },
       "scaling": {
         "str": "C",
@@ -83537,7 +83535,7 @@
         "fire": 22.0,
         "lightning": 22.0,
         "holy": 22.0,
-        "boost": 16
+        "boost": 16.0
       },
       "scaling": {
         "str": "D",
@@ -83655,8 +83653,8 @@
       "kind": "Character",
       "title": "Malenia, Blade of Miquella",
       "aka": [
-        "Malenia the Severed (欠け身のマレニア)",
-        "Malenia, Goddess of Rot (腐敗の女神、マレニア)"
+        "Malenia the Severed",
+        "Malenia, Goddess of Rot"
       ],
       "role": "Blade of Miquella • Goddess of the Scarlet Rot",
       "race": "Numen",
@@ -84334,7 +84332,7 @@
         "holy": 12.8
       },
       "resistance": {
-        "slash": 14,
+        "slash": 14.0,
         "strike": 11.9,
         "pierce": 13.5,
         "immunity": 35,
@@ -84377,7 +84375,7 @@
         "holy": 12.8
       },
       "resistance": {
-        "slash": 14,
+        "slash": 14.0,
         "strike": 11.9,
         "pierce": 13.5,
         "immunity": 35,
@@ -84437,12 +84435,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 68,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 49,
-        "boost": 55
+        "physical": 68.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 49.0,
+        "boost": 55.0
       },
       "scaling": {
         "str": "D",
@@ -84534,7 +84532,7 @@
         "holy": 7.3
       },
       "resistance": {
-        "slash": 8,
+        "slash": 8.0,
         "strike": 6.8,
         "pierce": 7.7,
         "immunity": 22,
@@ -84830,7 +84828,7 @@
       "kind": "Weapon",
       "weapon_class": "Small Shield",
       "attack_type": "Strike",
-      "weight": 2,
+      "weight": 2.0,
       "attack": {
         "physical": 70,
         "magic": 0,
@@ -84840,12 +84838,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 85,
-        "magic": 35,
-        "fire": 48,
-        "lightning": 18,
-        "holy": 33,
-        "boost": 48
+        "physical": 85.0,
+        "magic": 35.0,
+        "fire": 48.0,
+        "lightning": 18.0,
+        "holy": 33.0,
+        "boost": 48.0
       },
       "scaling": {
         "str": "E",
@@ -84887,7 +84885,7 @@
       "kind": "Weapon",
       "weapon_class": "Greatshield",
       "attack_type": "Strike",
-      "weight": 16,
+      "weight": 16.0,
       "attack": {
         "physical": 111,
         "magic": 0,
@@ -84897,12 +84895,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 66,
-        "fire": 66,
-        "lightning": 51,
-        "holy": 56,
-        "boost": 67
+        "physical": 100.0,
+        "magic": 66.0,
+        "fire": 66.0,
+        "lightning": 51.0,
+        "holy": 56.0,
+        "boost": 67.0
       },
       "scaling": {
         "str": "D",
@@ -84952,12 +84950,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 44,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 27
+        "physical": 44.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 27.0
       },
       "scaling": {
         "str": "D",
@@ -85887,12 +85885,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 68,
-        "magic": 49,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 36,
-        "boost": 46
+        "physical": 68.0,
+        "magic": 49.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 36.0,
+        "boost": 46.0
       },
       "scaling": {
         "str": "C",
@@ -86257,7 +86255,7 @@
       "kind": "Weapon",
       "weapon_class": "Hammer",
       "attack_type": "Strike",
-      "weight": 6,
+      "weight": 6.0,
       "attack": {
         "physical": 101,
         "magic": 0,
@@ -86267,12 +86265,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 44,
-        "magic": 30,
-        "fire": 30,
-        "lightning": 30,
-        "holy": 44,
-        "boost": 33
+        "physical": 44.0,
+        "magic": 30.0,
+        "fire": 30.0,
+        "lightning": 30.0,
+        "holy": 44.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -86551,7 +86549,7 @@
       "kind": "Character",
       "title": "Maris, Fathom of Night",
       "aka": [
-        "Augur (兆し, Kizashi)",
+        "Augur",
         "Master of Bubbles"
       ],
       "race": "Star",
@@ -86623,12 +86621,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 90,
-        "magic": 49,
-        "fire": 36,
-        "lightning": 45,
-        "holy": 45,
-        "boost": 51
+        "physical": 90.0,
+        "magic": 49.0,
+        "fire": 36.0,
+        "lightning": 45.0,
+        "holy": 45.0,
+        "boost": 51.0
       },
       "scaling": {
         "str": "D",
@@ -86669,7 +86667,7 @@
       "kind": "Weapon",
       "weapon_class": "Medium Shield",
       "attack_type": "Strike",
-      "weight": 4,
+      "weight": 4.0,
       "attack": {
         "physical": 76,
         "magic": 0,
@@ -86679,12 +86677,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 92,
-        "magic": 52,
-        "fire": 27,
-        "lightning": 50,
-        "holy": 49,
-        "boost": 52
+        "physical": 92.0,
+        "magic": 52.0,
+        "fire": 27.0,
+        "lightning": 50.0,
+        "holy": 49.0,
+        "boost": 52.0
       },
       "scaling": {
         "str": "D",
@@ -86819,12 +86817,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 22,
-        "magic": 14,
-        "fire": 14,
-        "lightning": 14,
-        "holy": 14,
-        "boost": 13
+        "physical": 22.0,
+        "magic": 14.0,
+        "fire": 14.0,
+        "lightning": 14.0,
+        "holy": 14.0,
+        "boost": 13.0
       },
       "scaling": {
         "str": "E",
@@ -87903,7 +87901,7 @@
         "fire": 33.0,
         "lightning": 33.0,
         "holy": 33.0,
-        "boost": 33
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -87957,12 +87955,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 56,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 35,
-        "holy": 35,
-        "boost": 43
+        "physical": 56.0,
+        "magic": 35.0,
+        "fire": 35.0,
+        "lightning": 35.0,
+        "holy": 35.0,
+        "boost": 43.0
       },
       "scaling": {
         "str": "D",
@@ -88000,12 +87998,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 43,
-        "fire": 43,
-        "lightning": 43,
-        "holy": 43,
-        "boost": 59
+        "physical": 100.0,
+        "magic": 43.0,
+        "fire": 43.0,
+        "lightning": 43.0,
+        "holy": 43.0,
+        "boost": 59.0
       },
       "scaling": {
         "str": "D",
@@ -88059,9 +88057,7 @@
       "title": "Messmer the Impaler",
       "aka": [
         "The Impaler",
-        "(串刺し公)",
         "Base Serpent Messmer",
-        "(邪な蛇、メスメル)",
         "(while transformed)"
       ],
       "role": "Crusade",
@@ -88339,12 +88335,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 50,
-        "magic": 45,
-        "fire": 31,
-        "lightning": 31,
-        "holy": 31,
-        "boost": 33
+        "physical": 50.0,
+        "magic": 45.0,
+        "fire": 31.0,
+        "lightning": 31.0,
+        "holy": 31.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -88483,12 +88479,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 28,
-        "magic": 17,
-        "fire": 17,
-        "lightning": 17,
-        "holy": 17,
-        "boost": 17
+        "physical": 28.0,
+        "magic": 17.0,
+        "fire": 17.0,
+        "lightning": 17.0,
+        "holy": 17.0,
+        "boost": 17.0
       },
       "scaling": {
         "str": "D",
@@ -88783,7 +88779,7 @@
         "fire": 31.0,
         "lightning": 31.0,
         "holy": 31.0,
-        "boost": 36
+        "boost": 36.0
       },
       "scaling": {
         "str": "D",
@@ -89953,9 +89949,9 @@
       "kind": "Character",
       "title": "Miquella the Kind",
       "aka": [
-        "Miquella of the Haligtree (聖樹のミケラ)",
-        "The Unalloyed (無垢なる黄金)",
-        "Lord Miquella (ミケラ様)",
+        "Miquella of the Haligtree",
+        "The Unalloyed",
+        "Lord Miquella",
         "Kind Miquella",
         "Kindly Miquella",
         "Tender Miquella"
@@ -90205,12 +90201,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 40,
-        "magic": 28,
-        "fire": 28,
-        "lightning": 28,
-        "holy": 40,
-        "boost": 30
+        "physical": 40.0,
+        "magic": 28.0,
+        "fire": 28.0,
+        "lightning": 28.0,
+        "holy": 40.0,
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -90970,12 +90966,12 @@
         "critical": 140
       },
       "guard": {
-        "physical": 36,
-        "magic": 21,
-        "fire": 21,
-        "lightning": 21,
-        "holy": 21,
-        "boost": 15
+        "physical": 36.0,
+        "magic": 21.0,
+        "fire": 21.0,
+        "lightning": 21.0,
+        "holy": 21.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -91548,7 +91544,7 @@
       "kind": "Weapon",
       "weapon_class": "Great Spear",
       "attack_type": "Pierce",
-      "weight": 10,
+      "weight": 10.0,
       "attack": {
         "physical": 96,
         "magic": 0,
@@ -91558,12 +91554,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 55,
-        "magic": 38,
-        "fire": 38,
-        "lightning": 38,
-        "holy": 38,
-        "boost": 46
+        "physical": 55.0,
+        "magic": 38.0,
+        "fire": 38.0,
+        "lightning": 38.0,
+        "holy": 38.0,
+        "boost": 46.0
       },
       "scaling": {
         "str": "D",
@@ -91653,12 +91649,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 61,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 39
+        "physical": 61.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 39.0
       },
       "scaling": {
         "str": "D",
@@ -91706,12 +91702,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 49,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 33
+        "physical": 49.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "E",
@@ -92014,7 +92010,7 @@
         "fire": 43.0,
         "lightning": 43.0,
         "holy": 43.0,
-        "boost": 50
+        "boost": 50.0
       },
       "scaling": {
         "str": "D",
@@ -92068,12 +92064,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 31,
-        "magic": 57,
-        "fire": 26,
-        "lightning": 26,
-        "holy": 26,
-        "boost": 31
+        "physical": 31.0,
+        "magic": 57.0,
+        "fire": 26.0,
+        "lightning": 26.0,
+        "holy": 26.0,
+        "boost": 31.0
       },
       "scaling": {
         "str": "E",
@@ -92249,12 +92245,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 55,
-        "magic": 29,
-        "fire": 29,
-        "lightning": 29,
-        "holy": 29,
-        "boost": 35
+        "physical": 55.0,
+        "magic": 29.0,
+        "fire": 29.0,
+        "lightning": 29.0,
+        "holy": 29.0,
+        "boost": 35.0
       },
       "scaling": {
         "str": "E",
@@ -92592,7 +92588,7 @@
         "fire": 31.0,
         "lightning": 31.0,
         "holy": 31.0,
-        "boost": 31
+        "boost": 31.0
       },
       "scaling": {
         "str": "D",
@@ -93321,12 +93317,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 49,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 33
+        "physical": 49.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -93600,12 +93596,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 18,
-        "fire": 30,
-        "lightning": 18,
-        "holy": 18,
-        "boost": 20
+        "physical": 25.0,
+        "magic": 18.0,
+        "fire": 30.0,
+        "lightning": 18.0,
+        "holy": 18.0,
+        "boost": 20.0
       },
       "scaling": {
         "str": "E",
@@ -94848,7 +94844,7 @@
         "fire": 25.0,
         "lightning": 25.0,
         "holy": 25.0,
-        "boost": 21
+        "boost": 21.0
       },
       "scaling": {
         "str": "E",
@@ -94893,7 +94889,7 @@
       "kind": "Weapon",
       "weapon_class": "Halberd",
       "attack_type": "Standard/Pierce",
-      "weight": 12,
+      "weight": 12.0,
       "attack": {
         "physical": 129,
         "magic": 0,
@@ -94903,12 +94899,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 60,
-        "magic": 42,
-        "fire": 42,
-        "lightning": 42,
-        "holy": 42,
-        "boost": 50
+        "physical": 60.0,
+        "magic": 42.0,
+        "fire": 42.0,
+        "lightning": 42.0,
+        "holy": 42.0,
+        "boost": 50.0
       },
       "scaling": {
         "str": "C",
@@ -95010,12 +95006,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 49,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 22
+        "physical": 49.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 22.0
       },
       "scaling": {
         "str": "D",
@@ -95126,12 +95122,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 43,
-        "magic": 29,
-        "fire": 29,
-        "lightning": 29,
-        "holy": 29,
-        "boost": 30
+        "physical": 43.0,
+        "magic": 29.0,
+        "fire": 29.0,
+        "lightning": 29.0,
+        "holy": 29.0,
+        "boost": 30.0
       },
       "scaling": {
         "str": "E",
@@ -96966,12 +96962,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 51,
-        "magic": 34,
-        "fire": 34,
-        "lightning": 34,
-        "holy": 34,
-        "boost": 34
+        "physical": 51.0,
+        "magic": 34.0,
+        "fire": 34.0,
+        "lightning": 34.0,
+        "holy": 34.0,
+        "boost": 34.0
       },
       "scaling": {
         "str": "C",
@@ -97033,12 +97029,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 40,
-        "magic": 30,
-        "fire": 30,
-        "lightning": 30,
-        "holy": 30,
-        "boost": 25
+        "physical": 40.0,
+        "magic": 30.0,
+        "fire": 30.0,
+        "lightning": 30.0,
+        "holy": 30.0,
+        "boost": 25.0
       },
       "scaling": {
         "str": "E",
@@ -97690,12 +97686,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 42,
-        "magic": 28,
-        "fire": 28,
-        "lightning": 28,
-        "holy": 28,
-        "boost": 28
+        "physical": 42.0,
+        "magic": 28.0,
+        "fire": 28.0,
+        "lightning": 28.0,
+        "holy": 28.0,
+        "boost": 28.0
       },
       "scaling": {
         "str": "E",
@@ -97862,19 +97858,7 @@
     ],
     "variant": {
       "kind": "Character",
-      "title": "Okina",
-      "combat": {
-        "stats": {
-          "str": 14,
-          "dex": 14,
-          "int": 6,
-          "fai": 14,
-          "arc": 6,
-          "vig": 28,
-          "mnd": 8,
-          "end": 17
-        }
-      }
+      "title": "Okina"
     }
   },
   {
@@ -98514,7 +98498,7 @@
         "fire": 36.0,
         "lightning": 36.0,
         "holy": 36.0,
-        "boost": 44
+        "boost": 44.0
       },
       "scaling": {
         "str": "D",
@@ -98973,12 +98957,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 57,
-        "fire": 69,
-        "lightning": 59,
-        "holy": 63,
-        "boost": 67
+        "physical": 100.0,
+        "magic": 57.0,
+        "fire": 69.0,
+        "lightning": 59.0,
+        "holy": 63.0,
+        "boost": 67.0
       },
       "scaling": {
         "str": "D",
@@ -99136,12 +99120,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 57,
-        "magic": 42,
-        "fire": 29,
-        "lightning": 29,
-        "holy": 29,
-        "boost": 44
+        "physical": 57.0,
+        "magic": 42.0,
+        "fire": 29.0,
+        "lightning": 29.0,
+        "holy": 29.0,
+        "boost": 44.0
       },
       "scaling": {
         "str": "D",
@@ -99439,7 +99423,7 @@
         "fire": 37.0,
         "lightning": 37.0,
         "holy": 50.0,
-        "boost": 47
+        "boost": 47.0
       },
       "scaling": {
         "str": "C",
@@ -99530,12 +99514,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 42,
-        "magic": 28,
-        "fire": 28,
-        "lightning": 28,
-        "holy": 28,
-        "boost": 28
+        "physical": 42.0,
+        "magic": 28.0,
+        "fire": 28.0,
+        "lightning": 28.0,
+        "holy": 28.0,
+        "boost": 28.0
       },
       "scaling": {
         "str": "E",
@@ -99880,7 +99864,7 @@
         "fire": 20.0,
         "lightning": 20.0,
         "holy": 20.0,
-        "boost": 15
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -99937,12 +99921,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 48,
-        "magic": 30,
-        "fire": 30,
-        "lightning": 30,
-        "holy": 30,
-        "boost": 36
+        "physical": 48.0,
+        "magic": 30.0,
+        "fire": 30.0,
+        "lightning": 30.0,
+        "holy": 30.0,
+        "boost": 36.0
       },
       "scaling": {
         "str": "D",
@@ -99981,7 +99965,7 @@
       "kind": "Weapon",
       "weapon_class": "Fist",
       "attack_type": "Standard/Pierce",
-      "weight": 4,
+      "weight": 4.0,
       "attack": {
         "physical": 104,
         "magic": 0,
@@ -99991,12 +99975,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 45,
-        "magic": 26,
-        "fire": 26,
-        "lightning": 26,
-        "holy": 26,
-        "boost": 26
+        "physical": 45.0,
+        "magic": 26.0,
+        "fire": 26.0,
+        "lightning": 26.0,
+        "holy": 26.0,
+        "boost": 26.0
       },
       "scaling": {
         "str": "D",
@@ -100831,12 +100815,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 78,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 16,
-        "holy": 33,
-        "boost": 45
+        "physical": 78.0,
+        "magic": 35.0,
+        "fire": 35.0,
+        "lightning": 16.0,
+        "holy": 33.0,
+        "boost": 45.0
       },
       "scaling": {
         "str": "E",
@@ -101123,7 +101107,7 @@
       "kind": "Weapon",
       "weapon_class": "Halberd",
       "attack_type": "Standard/Pierce",
-      "weight": 7,
+      "weight": 7.0,
       "attack": {
         "physical": 120,
         "magic": 0,
@@ -101133,12 +101117,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 47,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 33
+        "physical": 47.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -101383,7 +101367,7 @@
         "fire": 36.0,
         "lightning": 36.0,
         "holy": 36.0,
-        "boost": 44
+        "boost": 44.0
       },
       "scaling": {
         "str": "D",
@@ -101552,12 +101536,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 53,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 39
+        "physical": 53.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 39.0
       },
       "scaling": {
         "str": "D",
@@ -101641,12 +101625,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 82,
-        "magic": 46,
-        "fire": 23,
-        "lightning": 38,
-        "holy": 46,
-        "boost": 50
+        "physical": 82.0,
+        "magic": 46.0,
+        "fire": 23.0,
+        "lightning": 38.0,
+        "holy": 46.0,
+        "boost": 50.0
       },
       "scaling": {
         "str": "E",
@@ -102156,7 +102140,7 @@
       "kind": "Weapon",
       "weapon_class": "Fist",
       "attack_type": "Strike",
-      "weight": 1,
+      "weight": 1.0,
       "attack": {
         "physical": 76,
         "magic": 0,
@@ -102166,12 +102150,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 33,
-        "magic": 19,
-        "fire": 19,
-        "lightning": 19,
-        "holy": 19,
-        "boost": 19
+        "physical": 33.0,
+        "magic": 19.0,
+        "fire": 19.0,
+        "lightning": 19.0,
+        "holy": 19.0,
+        "boost": 19.0
       },
       "scaling": {
         "str": "E",
@@ -102251,12 +102235,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 60,
-        "magic": 38,
-        "fire": 38,
-        "lightning": 38,
-        "holy": 38,
-        "boost": 46
+        "physical": 60.0,
+        "magic": 38.0,
+        "fire": 38.0,
+        "lightning": 38.0,
+        "holy": 38.0,
+        "boost": 46.0
       },
       "scaling": {
         "str": "E",
@@ -102965,12 +102949,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 82,
-        "magic": 49,
-        "fire": 49,
-        "lightning": 49,
-        "holy": 49,
-        "boost": 55
+        "physical": 82.0,
+        "magic": 49.0,
+        "fire": 49.0,
+        "lightning": 49.0,
+        "holy": 49.0,
+        "boost": 55.0
       },
       "scaling": {
         "str": "C",
@@ -103289,12 +103273,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -104110,7 +104094,7 @@
         "fire": 38.0,
         "lightning": 38.0,
         "holy": 38.0,
-        "boost": 46
+        "boost": 46.0
       },
       "scaling": {
         "str": "D",
@@ -104308,7 +104292,7 @@
         "fire": 45.0,
         "lightning": 34.0,
         "holy": 34.0,
-        "boost": 33
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -106073,7 +106057,7 @@
         "physical": 7.7,
         "magic": 5.8,
         "fire": 6.5,
-        "lightning": 4,
+        "lightning": 4.0,
         "holy": 5.4
       },
       "resistance": {
@@ -106117,7 +106101,7 @@
       "defense": {
         "physical": 4.8,
         "magic": 3.6,
-        "fire": 4,
+        "fire": 4.0,
         "lightning": 2.5,
         "holy": 3.4
       },
@@ -106170,12 +106154,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 52,
-        "fire": 52,
-        "lightning": 52,
-        "holy": 52,
-        "boost": 48
+        "physical": 100.0,
+        "magic": 52.0,
+        "fire": 52.0,
+        "lightning": 52.0,
+        "holy": 52.0,
+        "boost": 48.0
       },
       "scaling": {
         "str": "S"
@@ -106706,7 +106690,7 @@
         "fire": 24.0,
         "lightning": 24.0,
         "holy": 24.0,
-        "boost": 35
+        "boost": 35.0
       },
       "scaling": {
         "str": "E",
@@ -107160,7 +107144,7 @@
         "fire": 30.0,
         "lightning": 30.0,
         "holy": 30.0,
-        "boost": 20
+        "boost": 20.0
       },
       "scaling": {
         "str": "E",
@@ -107264,12 +107248,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 33,
-        "magic": 19,
-        "fire": 19,
-        "lightning": 19,
-        "holy": 19,
-        "boost": 19
+        "physical": 33.0,
+        "magic": 19.0,
+        "fire": 19.0,
+        "lightning": 19.0,
+        "holy": 19.0,
+        "boost": 19.0
       },
       "scaling": {
         "str": "E",
@@ -107905,7 +107889,7 @@
       "kind": "Weapon",
       "weapon_class": "Beast Claw",
       "attack_type": "Slash",
-      "weight": 4,
+      "weight": 4.0,
       "attack": {
         "physical": 104,
         "magic": 0,
@@ -107915,12 +107899,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 38,
-        "magic": 22,
-        "fire": 22,
-        "lightning": 22,
-        "holy": 22,
-        "boost": 22
+        "physical": 38.0,
+        "magic": 22.0,
+        "fire": 22.0,
+        "lightning": 22.0,
+        "holy": 22.0,
+        "boost": 22.0
       },
       "scaling": {
         "str": "C",
@@ -108019,12 +108003,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 42,
-        "fire": 50,
-        "lightning": 32,
-        "holy": 43,
-        "boost": 53
+        "physical": 100.0,
+        "magic": 42.0,
+        "fire": 50.0,
+        "lightning": 32.0,
+        "holy": 43.0,
+        "boost": 53.0
       },
       "scaling": {
         "str": "D",
@@ -108236,12 +108220,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 81,
-        "magic": 32,
-        "fire": 42,
-        "lightning": 37,
-        "holy": 37,
-        "boost": 47
+        "physical": 81.0,
+        "magic": 32.0,
+        "fire": 42.0,
+        "lightning": 37.0,
+        "holy": 37.0,
+        "boost": 47.0
       },
       "scaling": {
         "str": "E",
@@ -108543,7 +108527,7 @@
       "kind": "Weapon",
       "weapon_class": "Greatshield",
       "attack_type": "Strike",
-      "weight": 14,
+      "weight": 14.0,
       "attack": {
         "physical": 108,
         "magic": 0,
@@ -108553,12 +108537,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 54,
-        "fire": 70,
-        "lightning": 53,
-        "holy": 52,
-        "boost": 65
+        "physical": 100.0,
+        "magic": 54.0,
+        "fire": 70.0,
+        "lightning": 53.0,
+        "holy": 52.0,
+        "boost": 65.0
       },
       "scaling": {
         "str": "D",
@@ -108897,7 +108881,7 @@
         "fire": 22.0,
         "lightning": 22.0,
         "holy": 22.0,
-        "boost": 16
+        "boost": 16.0
       },
       "scaling": {
         "str": "E",
@@ -109104,7 +109088,7 @@
         "fire": 31.0,
         "lightning": 31.0,
         "holy": 31.0,
-        "boost": 33
+        "boost": 33.0
       },
       "scaling": {
         "str": "E",
@@ -109323,7 +109307,7 @@
         "fire": 29.0,
         "lightning": 47.0,
         "holy": 26.0,
-        "boost": 35
+        "boost": 35.0
       },
       "scaling": {
         "str": "D",
@@ -110945,12 +110929,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 74,
-        "magic": 29,
-        "fire": 24,
-        "lightning": 34,
-        "holy": 34,
-        "boost": 46
+        "physical": 74.0,
+        "magic": 29.0,
+        "fire": 24.0,
+        "lightning": 34.0,
+        "holy": 34.0,
+        "boost": 46.0
       },
       "scaling": {
         "str": "E",
@@ -110992,7 +110976,7 @@
       "kind": "Weapon",
       "weapon_class": "Small Shield",
       "attack_type": "Strike",
-      "weight": 2,
+      "weight": 2.0,
       "attack": {
         "physical": 70,
         "magic": 0,
@@ -111002,12 +110986,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 85,
-        "magic": 33,
-        "fire": 37,
-        "lightning": 18,
-        "holy": 37,
-        "boost": 47
+        "physical": 85.0,
+        "magic": 33.0,
+        "fire": 37.0,
+        "lightning": 18.0,
+        "holy": 37.0,
+        "boost": 47.0
       },
       "scaling": {
         "str": "E",
@@ -111173,12 +111157,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 38,
-        "magic": 26,
-        "fire": 26,
-        "lightning": 26,
-        "holy": 26,
-        "boost": 28
+        "physical": 38.0,
+        "magic": 26.0,
+        "fire": 26.0,
+        "lightning": 26.0,
+        "holy": 26.0,
+        "boost": 28.0
       },
       "scaling": {
         "str": "D",
@@ -111296,12 +111280,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 47,
-        "magic": 31,
-        "fire": 31,
-        "lightning": 31,
-        "holy": 31,
-        "boost": 31
+        "physical": 47.0,
+        "magic": 31.0,
+        "fire": 31.0,
+        "lightning": 31.0,
+        "holy": 31.0,
+        "boost": 31.0
       },
       "scaling": {
         "str": "-",
@@ -111369,12 +111353,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 56,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 35,
-        "holy": 35,
-        "boost": 43
+        "physical": 56.0,
+        "magic": 35.0,
+        "fire": 35.0,
+        "lightning": 35.0,
+        "holy": 35.0,
+        "boost": 43.0
       },
       "scaling": {
         "str": "-",
@@ -111557,12 +111541,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 36,
-        "magic": 26,
-        "fire": 52,
-        "lightning": 26,
-        "holy": 26,
-        "boost": 31
+        "physical": 36.0,
+        "magic": 26.0,
+        "fire": 52.0,
+        "lightning": 26.0,
+        "holy": 26.0,
+        "boost": 31.0
       },
       "scaling": {
         "str": "E",
@@ -111605,7 +111589,7 @@
       "kind": "Weapon",
       "weapon_class": "Small Shield",
       "attack_type": "Strike",
-      "weight": 2,
+      "weight": 2.0,
       "attack": {
         "physical": 72,
         "magic": 0,
@@ -111615,12 +111599,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 86,
-        "magic": 43,
-        "fire": 31,
-        "lightning": 24,
-        "holy": 45,
-        "boost": 49
+        "physical": 86.0,
+        "magic": 43.0,
+        "fire": 31.0,
+        "lightning": 24.0,
+        "holy": 45.0,
+        "boost": 49.0
       },
       "scaling": {
         "str": "E",
@@ -111896,7 +111880,7 @@
       "kind": "Character",
       "title": "Roderika",
       "aka": [
-        "Heartbroken Maiden (心折れた娘, Kokoro-Oreta Musume)",
+        "Heartbroken Maiden",
         "Roderika, Spirit Tuner"
       ],
       "role": "Spirit Tuner",
@@ -112012,12 +111996,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 49,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 23
+        "physical": 49.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 23.0
       },
       "scaling": {
         "str": "E",
@@ -112749,12 +112733,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 44,
-        "magic": 44,
-        "fire": 30,
-        "lightning": 30,
-        "holy": 30,
-        "boost": 33
+        "physical": 44.0,
+        "magic": 44.0,
+        "fire": 30.0,
+        "lightning": 30.0,
+        "holy": 30.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -113001,12 +112985,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 68,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 36,
-        "boost": 44
+        "physical": 68.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 36.0,
+        "boost": 44.0
       },
       "scaling": {
         "str": "C",
@@ -113138,12 +113122,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 48,
-        "magic": 33,
-        "fire": 26,
-        "lightning": 26,
-        "holy": 26,
-        "boost": 33
+        "physical": 48.0,
+        "magic": 33.0,
+        "fire": 26.0,
+        "lightning": 26.0,
+        "holy": 26.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "E",
@@ -113207,12 +113191,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 28,
-        "magic": 17,
-        "fire": 17,
-        "lightning": 17,
-        "holy": 17,
-        "boost": 17
+        "physical": 28.0,
+        "magic": 17.0,
+        "fire": 17.0,
+        "lightning": 17.0,
+        "holy": 17.0,
+        "boost": 17.0
       },
       "scaling": {
         "str": "D",
@@ -113275,12 +113259,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 48,
-        "magic": 38,
-        "fire": 31,
-        "lightning": 31,
-        "holy": 31,
-        "boost": 33
+        "physical": 48.0,
+        "magic": 38.0,
+        "fire": 31.0,
+        "lightning": 31.0,
+        "holy": 31.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -113496,12 +113480,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 78,
-        "magic": 47,
-        "fire": 47,
-        "lightning": 47,
-        "holy": 47,
-        "boost": 52
+        "physical": 78.0,
+        "magic": 47.0,
+        "fire": 47.0,
+        "lightning": 47.0,
+        "holy": 47.0,
+        "boost": 52.0
       },
       "scaling": {
         "str": "E",
@@ -113558,12 +113542,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 75,
-        "magic": 45,
-        "fire": 45,
-        "lightning": 45,
-        "holy": 45,
-        "boost": 50
+        "physical": 75.0,
+        "magic": 45.0,
+        "fire": 45.0,
+        "lightning": 45.0,
+        "holy": 45.0,
+        "boost": 50.0
       },
       "scaling": {
         "str": "D",
@@ -113646,7 +113630,7 @@
       "kind": "Weapon",
       "weapon_class": "Medium Shield",
       "attack_type": "Strike",
-      "weight": 4,
+      "weight": 4.0,
       "attack": {
         "physical": 76,
         "magic": 0,
@@ -113656,12 +113640,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 94,
-        "magic": 50,
-        "fire": 37,
-        "lightning": 43,
-        "holy": 50,
-        "boost": 51
+        "physical": 94.0,
+        "magic": 50.0,
+        "fire": 37.0,
+        "lightning": 43.0,
+        "holy": 50.0,
+        "boost": 51.0
       },
       "scaling": {
         "str": "D",
@@ -113981,7 +113965,7 @@
         "fire": 44.0,
         "lightning": 44.0,
         "holy": 44.0,
-        "boost": 52
+        "boost": 52.0
       },
       "scaling": {
         "str": "D",
@@ -114804,7 +114788,7 @@
         "fire": 50.0,
         "lightning": 50.0,
         "holy": 50.0,
-        "boost": 56
+        "boost": 56.0
       },
       "scaling": {
         "str": "B",
@@ -115215,7 +115199,7 @@
         "fire": 36.0,
         "lightning": 36.0,
         "holy": 36.0,
-        "boost": 44
+        "boost": 44.0
       },
       "scaling": {
         "str": "C",
@@ -115434,9 +115418,7 @@
       "kind": "Character",
       "aka": [
         "Praetor Rykard",
-        "(法務官ライカード)",
-        "The Serpent King",
-        "(蛇の王)"
+        "The Serpent King"
       ],
       "race": "Carian",
       "affiliation": "Recusants",
@@ -115849,7 +115831,7 @@
       "kind": "Weapon",
       "weapon_class": "Greatsword",
       "attack_type": "Standard/Pierce",
-      "weight": 11,
+      "weight": 11.0,
       "attack": {
         "physical": 118,
         "magic": 0,
@@ -115859,12 +115841,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 47,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 45,
-        "boost": 36
+        "physical": 47.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 45.0,
+        "boost": 36.0
       },
       "scaling": {
         "str": "E",
@@ -115977,12 +115959,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 49,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 33
+        "physical": 49.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "D",
@@ -117502,12 +117484,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 40,
-        "magic": 30,
-        "fire": 30,
-        "lightning": 30,
-        "holy": 30,
-        "boost": 25
+        "physical": 40.0,
+        "magic": 30.0,
+        "fire": 30.0,
+        "lightning": 30.0,
+        "holy": 30.0,
+        "boost": 25.0
       },
       "scaling": {
         "str": "D",
@@ -117565,12 +117547,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 36,
-        "magic": 36,
-        "fire": 25,
-        "lightning": 25,
-        "holy": 25,
-        "boost": 27
+        "physical": 36.0,
+        "magic": 36.0,
+        "fire": 25.0,
+        "lightning": 25.0,
+        "holy": 25.0,
+        "boost": 27.0
       },
       "scaling": {
         "str": "E",
@@ -117709,12 +117691,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 36,
-        "boost": 33
+        "physical": 100.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 36.0,
+        "boost": 33.0
       },
       "scaling": {
         "str": "E",
@@ -117761,7 +117743,7 @@
         "fire": 30.0,
         "lightning": 30.0,
         "holy": 30.0,
-        "boost": 25
+        "boost": 25.0
       },
       "scaling": {
         "str": "D",
@@ -117860,12 +117842,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 45,
-        "fire": 46,
-        "lightning": 33,
-        "holy": 50,
-        "boost": 57
+        "physical": 100.0,
+        "magic": 45.0,
+        "fire": 46.0,
+        "lightning": 33.0,
+        "holy": 50.0,
+        "boost": 57.0
       },
       "scaling": {
         "str": "D",
@@ -118005,12 +117987,12 @@
         "critical": 110
       },
       "guard": {
-        "physical": 38,
-        "magic": 22,
-        "fire": 22,
-        "lightning": 22,
-        "holy": 22,
-        "boost": 16
+        "physical": 38.0,
+        "magic": 22.0,
+        "fire": 22.0,
+        "lightning": 22.0,
+        "holy": 22.0,
+        "boost": 16.0
       },
       "scaling": {
         "str": "D",
@@ -118154,12 +118136,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 82,
-        "magic": 40,
-        "fire": 22,
-        "lightning": 37,
-        "holy": 45,
-        "boost": 47
+        "physical": 82.0,
+        "magic": 40.0,
+        "fire": 22.0,
+        "lightning": 37.0,
+        "holy": 45.0,
+        "boost": 47.0
       },
       "scaling": {
         "str": "E",
@@ -118219,12 +118201,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 45,
-        "magic": 30,
-        "fire": 30,
-        "lightning": 30,
-        "holy": 30,
-        "boost": 30
+        "physical": 45.0,
+        "magic": 30.0,
+        "fire": 30.0,
+        "lightning": 30.0,
+        "holy": 30.0,
+        "boost": 30.0
       },
       "scaling": {
         "str": "E",
@@ -119086,7 +119068,7 @@
       "kind": "Weapon",
       "weapon_class": "Torch",
       "attack_type": "Strike",
-      "weight": 5,
+      "weight": 5.0,
       "attack": {
         "physical": 56,
         "magic": 0,
@@ -119096,12 +119078,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 30,
-        "magic": 21,
-        "fire": 21,
-        "lightning": 21,
-        "holy": 36,
-        "boost": 22
+        "physical": 30.0,
+        "magic": 21.0,
+        "fire": 21.0,
+        "lightning": 21.0,
+        "holy": 36.0,
+        "boost": 22.0
       },
       "scaling": {
         "str": "D",
@@ -119287,7 +119269,7 @@
       "kind": "Weapon",
       "weapon_class": "Medium Shield",
       "attack_type": "Strike",
-      "weight": 6,
+      "weight": 6.0,
       "attack": {
         "physical": 82,
         "magic": 0,
@@ -119297,12 +119279,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 39,
-        "fire": 63,
-        "lightning": 39,
-        "holy": 38,
-        "boost": 60
+        "physical": 100.0,
+        "magic": 39.0,
+        "fire": 63.0,
+        "lightning": 39.0,
+        "holy": 38.0,
+        "boost": 60.0
       },
       "scaling": {
         "str": "D",
@@ -119366,7 +119348,7 @@
         "fire": 50.0,
         "lightning": 24.0,
         "holy": 25.0,
-        "boost": 21
+        "boost": 21.0
       },
       "scaling": {
         "str": "E",
@@ -119448,12 +119430,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 44,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 27
+        "physical": 44.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 27.0
       },
       "scaling": {
         "str": "D",
@@ -119513,7 +119495,7 @@
       "kind": "Weapon",
       "weapon_class": "Great Spear",
       "attack_type": "Pierce",
-      "weight": 12,
+      "weight": 12.0,
       "attack": {
         "physical": 111,
         "magic": 0,
@@ -119523,12 +119505,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 72,
-        "magic": 42,
-        "fire": 42,
-        "lightning": 42,
-        "holy": 42,
-        "boost": 50
+        "physical": 72.0,
+        "magic": 42.0,
+        "fire": 42.0,
+        "lightning": 42.0,
+        "holy": 42.0,
+        "boost": 50.0
       },
       "scaling": {
         "str": "B",
@@ -119604,7 +119586,7 @@
       "kind": "Weapon",
       "weapon_class": "Katana",
       "attack_type": "Slash / Pierce",
-      "weight": 6,
+      "weight": 6.0,
       "attack": {
         "physical": 120,
         "magic": 0,
@@ -119614,12 +119596,12 @@
         "critical": 0
       },
       "guard": {
-        "physical": 45,
-        "magic": 30,
-        "fire": 30,
-        "lightning": 30,
-        "holy": 30,
-        "boost": 30
+        "physical": 45.0,
+        "magic": 30.0,
+        "fire": 30.0,
+        "lightning": 30.0,
+        "holy": 30.0,
+        "boost": 30.0
       },
       "scaling": {
         "str": "E",
@@ -120430,7 +120412,7 @@
         "fire": 37.0,
         "lightning": 37.0,
         "holy": 64.0,
-        "boost": 46
+        "boost": 46.0
       },
       "scaling": {
         "str": "D",
@@ -120625,12 +120607,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 42,
-        "magic": 31,
-        "fire": 31,
-        "lightning": 31,
-        "holy": 31,
-        "boost": 26
+        "physical": 42.0,
+        "magic": 31.0,
+        "fire": 31.0,
+        "lightning": 31.0,
+        "holy": 31.0,
+        "boost": 26.0
       },
       "scaling": {
         "str": "D",
@@ -121025,12 +121007,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 74,
-        "magic": 70,
-        "fire": 45,
-        "lightning": 45,
-        "holy": 45,
-        "boost": 43
+        "physical": 74.0,
+        "magic": 70.0,
+        "fire": 45.0,
+        "lightning": 45.0,
+        "holy": 45.0,
+        "boost": 43.0
       },
       "scaling": {
         "str": "-",
@@ -121095,12 +121077,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 81,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 31,
-        "holy": 37,
-        "boost": 42
+        "physical": 81.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 31.0,
+        "holy": 37.0,
+        "boost": 42.0
       },
       "scaling": {
         "str": "D",
@@ -121219,12 +121201,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 40,
-        "magic": 25,
-        "fire": 25,
-        "lightning": 25,
-        "holy": 25,
-        "boost": 30
+        "physical": 40.0,
+        "magic": 25.0,
+        "fire": 25.0,
+        "lightning": 25.0,
+        "holy": 25.0,
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -121296,7 +121278,7 @@
         "fire": 28.0,
         "lightning": 28.0,
         "holy": 28.0,
-        "boost": 28
+        "boost": 28.0
       },
       "scaling": {
         "str": "D",
@@ -121395,7 +121377,7 @@
         "fire": 27.0,
         "lightning": 27.0,
         "holy": 27.0,
-        "boost": 22
+        "boost": 22.0
       },
       "scaling": {
         "str": "E",
@@ -121462,7 +121444,7 @@
       "kind": "Weapon",
       "weapon_class": "Great Spear",
       "attack_type": "Pierce",
-      "weight": 10,
+      "weight": 10.0,
       "attack": {
         "physical": 90,
         "magic": 0,
@@ -121472,12 +121454,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 51,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 55,
-        "boost": 46
+        "physical": 51.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 55.0,
+        "boost": 46.0
       },
       "scaling": {
         "str": "D",
@@ -121570,12 +121552,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 89,
-        "fire": 31,
-        "lightning": 19,
-        "holy": 27,
-        "boost": 49
+        "physical": 100.0,
+        "magic": 89.0,
+        "fire": 31.0,
+        "lightning": 19.0,
+        "holy": 27.0,
+        "boost": 49.0
       },
       "scaling": {
         "str": "D",
@@ -123316,7 +123298,7 @@
         "fire": 32.0,
         "lightning": 32.0,
         "holy": 32.0,
-        "boost": 32
+        "boost": 32.0
       },
       "scaling": {
         "str": "D",
@@ -123379,7 +123361,7 @@
         "fire": 30.0,
         "lightning": 30.0,
         "holy": 30.0,
-        "boost": 25
+        "boost": 25.0
       },
       "scaling": {
         "str": "D",
@@ -123443,7 +123425,7 @@
         "fire": 20.0,
         "lightning": 20.0,
         "holy": 20.0,
-        "boost": 15
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -123491,12 +123473,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 65,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 35,
-        "holy": 35,
-        "boost": 42
+        "physical": 65.0,
+        "magic": 35.0,
+        "fire": 35.0,
+        "lightning": 35.0,
+        "holy": 35.0,
+        "boost": 42.0
       },
       "scaling": {
         "str": "D",
@@ -123555,12 +123537,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 84,
-        "magic": 38,
-        "fire": 38,
-        "lightning": 38,
-        "holy": 38,
-        "boost": 47
+        "physical": 84.0,
+        "magic": 38.0,
+        "fire": 38.0,
+        "lightning": 38.0,
+        "holy": 38.0,
+        "boost": 47.0
       },
       "scaling": {
         "str": "D",
@@ -123613,12 +123595,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 38,
-        "magic": 23,
-        "fire": 23,
-        "lightning": 23,
-        "holy": 23,
-        "boost": 51
+        "physical": 38.0,
+        "magic": 23.0,
+        "fire": 23.0,
+        "lightning": 23.0,
+        "holy": 23.0,
+        "boost": 51.0
       },
       "scaling": {
         "str": "D",
@@ -123761,12 +123743,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 89,
-        "magic": 38,
-        "fire": 56,
-        "lightning": 14,
-        "holy": 38,
-        "boost": 51
+        "physical": 89.0,
+        "magic": 38.0,
+        "fire": 56.0,
+        "lightning": 14.0,
+        "holy": 38.0,
+        "boost": 51.0
       },
       "scaling": {
         "str": "E",
@@ -125174,12 +125156,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 42,
-        "magic": 26,
-        "fire": 26,
-        "lightning": 26,
-        "holy": 26,
-        "boost": 31
+        "physical": 42.0,
+        "magic": 26.0,
+        "fire": 26.0,
+        "lightning": 26.0,
+        "holy": 26.0,
+        "boost": 31.0
       },
       "scaling": {
         "str": "E",
@@ -125234,12 +125216,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 48,
-        "magic": 32,
-        "fire": 32,
-        "lightning": 64,
-        "holy": 32,
-        "boost": 45
+        "physical": 48.0,
+        "magic": 32.0,
+        "fire": 32.0,
+        "lightning": 64.0,
+        "holy": 32.0,
+        "boost": 45.0
       },
       "scaling": {
         "str": "E",
@@ -125636,7 +125618,7 @@
         "physical": 2.9,
         "magic": 7.3,
         "fire": 6.7,
-        "lightning": 7,
+        "lightning": 7.0,
         "holy": 7.3
       },
       "resistance": {
@@ -125935,12 +125917,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 35,
-        "magic": 20,
-        "fire": 20,
-        "lightning": 20,
-        "holy": 20,
-        "boost": 20
+        "physical": 35.0,
+        "magic": 20.0,
+        "fire": 20.0,
+        "lightning": 20.0,
+        "holy": 20.0,
+        "boost": 20.0
       },
       "scaling": {
         "str": "D",
@@ -125991,12 +125973,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 45,
-        "magic": 30,
-        "fire": 30,
-        "lightning": 30,
-        "holy": 30,
-        "boost": 30
+        "physical": 45.0,
+        "magic": 30.0,
+        "fire": 30.0,
+        "lightning": 30.0,
+        "holy": 30.0,
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -126071,12 +126053,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 93,
-        "magic": 50,
-        "fire": 43,
-        "lightning": 50,
-        "holy": 50,
-        "boost": 58
+        "physical": 93.0,
+        "magic": 50.0,
+        "fire": 43.0,
+        "lightning": 50.0,
+        "holy": 50.0,
+        "boost": 58.0
       },
       "scaling": {
         "str": "D",
@@ -126129,12 +126111,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 46,
-        "magic": 28,
-        "fire": 28,
-        "lightning": 28,
-        "holy": 28,
-        "boost": 34
+        "physical": 46.0,
+        "magic": 28.0,
+        "fire": 28.0,
+        "lightning": 28.0,
+        "holy": 28.0,
+        "boost": 34.0
       },
       "scaling": {
         "str": "D",
@@ -126226,7 +126208,7 @@
       "kind": "Weapon",
       "weapon_class": "Small Shield",
       "attack_type": "Strike",
-      "weight": 2,
+      "weight": 2.0,
       "attack": {
         "physical": 75,
         "magic": 0,
@@ -126236,12 +126218,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 75,
-        "magic": 35,
-        "fire": 39,
-        "lightning": 39,
-        "holy": 32,
-        "boost": 44
+        "physical": 75.0,
+        "magic": 35.0,
+        "fire": 39.0,
+        "lightning": 39.0,
+        "holy": 32.0,
+        "boost": 44.0
       },
       "scaling": {
         "str": "E",
@@ -126299,12 +126281,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -126417,12 +126399,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 47,
-        "magic": 38,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 39
+        "physical": 47.0,
+        "magic": 38.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 39.0
       },
       "scaling": {
         "str": "D",
@@ -126568,7 +126550,7 @@
         "fire": 26.0,
         "lightning": 26.0,
         "holy": 26.0,
-        "boost": 19
+        "boost": 19.0
       },
       "scaling": {
         "str": "E",
@@ -127136,7 +127118,7 @@
       "defense": {
         "physical": 0.9,
         "magic": 4.4,
-        "fire": 3,
+        "fire": 3.0,
         "lightning": 4.4,
         "holy": 4.4
       },
@@ -127268,7 +127250,7 @@
       "kind": "Weapon",
       "weapon_class": "Torch",
       "attack_type": "Strike",
-      "weight": 3,
+      "weight": 3.0,
       "attack": {
         "physical": 51,
         "magic": 0,
@@ -127278,12 +127260,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 15,
-        "fire": 40,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 20
+        "physical": 25.0,
+        "magic": 15.0,
+        "fire": 40.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 20.0
       },
       "scaling": {
         "str": "E",
@@ -127345,12 +127327,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 23,
-        "magic": 14,
-        "fire": 14,
-        "lightning": 14,
-        "holy": 14,
-        "boost": 14
+        "physical": 23.0,
+        "magic": 14.0,
+        "fire": 14.0,
+        "lightning": 14.0,
+        "holy": 14.0,
+        "boost": 14.0
       },
       "scaling": {
         "str": "E",
@@ -127407,12 +127389,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 73,
-        "magic": 45,
-        "fire": 45,
-        "lightning": 45,
-        "holy": 57,
-        "boost": 52
+        "physical": 73.0,
+        "magic": 45.0,
+        "fire": 45.0,
+        "lightning": 45.0,
+        "holy": 57.0,
+        "boost": 52.0
       },
       "scaling": {
         "str": "C",
@@ -127473,12 +127455,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 26,
-        "magic": 16,
-        "fire": 16,
-        "lightning": 16,
-        "holy": 16,
-        "boost": 15
+        "physical": 26.0,
+        "magic": 16.0,
+        "fire": 16.0,
+        "lightning": 16.0,
+        "holy": 16.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -127541,12 +127523,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 28,
-        "magic": 17,
-        "fire": 17,
-        "lightning": 17,
-        "holy": 17,
-        "boost": 17
+        "physical": 28.0,
+        "magic": 17.0,
+        "fire": 17.0,
+        "lightning": 17.0,
+        "holy": 17.0,
+        "boost": 17.0
       },
       "scaling": {
         "str": "D",
@@ -127712,12 +127694,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 41,
-        "magic": 23,
-        "fire": 23,
-        "lightning": 23,
-        "holy": 23,
-        "boost": 23
+        "physical": 41.0,
+        "magic": 23.0,
+        "fire": 23.0,
+        "lightning": 23.0,
+        "holy": 23.0,
+        "boost": 23.0
       },
       "scaling": {
         "str": "D",
@@ -127774,7 +127756,7 @@
         "fire": 24.0,
         "lightning": 24.0,
         "holy": 24.0,
-        "boost": 29
+        "boost": 29.0
       },
       "scaling": {
         "str": "E",
@@ -128101,12 +128083,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 65,
-        "magic": 47,
-        "fire": 34,
-        "lightning": 34,
-        "holy": 34,
-        "boost": 52
+        "physical": 65.0,
+        "magic": 47.0,
+        "fire": 34.0,
+        "lightning": 34.0,
+        "holy": 34.0,
+        "boost": 52.0
       },
       "scaling": {
         "str": "D",
@@ -128286,12 +128268,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 25,
-        "magic": 18,
-        "fire": 30,
-        "lightning": 18,
-        "holy": 18,
-        "boost": 19
+        "physical": 25.0,
+        "magic": 18.0,
+        "fire": 30.0,
+        "lightning": 18.0,
+        "holy": 18.0,
+        "boost": 19.0
       },
       "scaling": {
         "str": "D",
@@ -128447,12 +128429,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 52,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 35,
-        "holy": 35,
-        "boost": 36
+        "physical": 52.0,
+        "magic": 35.0,
+        "fire": 35.0,
+        "lightning": 35.0,
+        "holy": 35.0,
+        "boost": 36.0
       },
       "scaling": {
         "str": "C",
@@ -128676,12 +128658,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 54,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 32
+        "physical": 54.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 32.0
       },
       "scaling": {
         "str": "C",
@@ -129089,12 +129071,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 49,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 31
+        "physical": 49.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 31.0
       },
       "scaling": {
         "str": "D",
@@ -129969,12 +129951,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 92,
-        "magic": 44,
-        "fire": 27,
-        "lightning": 40,
-        "holy": 56,
-        "boost": 53
+        "physical": 92.0,
+        "magic": 44.0,
+        "fire": 27.0,
+        "lightning": 40.0,
+        "holy": 56.0,
+        "boost": 53.0
       },
       "scaling": {
         "str": "D",
@@ -130374,12 +130356,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 40,
+        "physical": 40.0,
         "magic": 25.0,
         "fire": 25.0,
         "lightning": 25.0,
-        "holy": 25,
-        "boost": 30
+        "holy": 25.0,
+        "boost": 30.0
       },
       "scaling": {
         "str": "-",
@@ -130462,7 +130444,7 @@
         "fire": 39.0,
         "lightning": 39.0,
         "holy": 39.0,
-        "boost": 42
+        "boost": 42.0
       },
       "scaling": {
         "str": "C",
@@ -130545,12 +130527,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 26,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 42,
-        "boost": 31
+        "physical": 26.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 42.0,
+        "boost": 31.0
       },
       "scaling": {
         "str": "D",
@@ -130612,12 +130594,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 26,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 42,
-        "boost": 31
+        "physical": 26.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 42.0,
+        "boost": 31.0
       },
       "scaling": {
         "str": "D",
@@ -130669,12 +130651,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 68,
-        "magic": 36,
-        "fire": 36,
-        "lightning": 36,
-        "holy": 36,
-        "boost": 44
+        "physical": 68.0,
+        "magic": 36.0,
+        "fire": 36.0,
+        "lightning": 36.0,
+        "holy": 36.0,
+        "boost": 44.0
       },
       "scaling": {
         "str": "D",
@@ -130730,7 +130712,7 @@
         "fire": 27.0,
         "lightning": 27.0,
         "holy": 27.0,
-        "boost": 30
+        "boost": 30.0
       },
       "scaling": {
         "str": "-",
@@ -130799,12 +130781,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 36,
-        "magic": 42,
-        "fire": 42,
-        "lightning": 26,
-        "holy": 26,
-        "boost": 31
+        "physical": 36.0,
+        "magic": 42.0,
+        "fire": 42.0,
+        "lightning": 26.0,
+        "holy": 26.0,
+        "boost": 31.0
       },
       "scaling": {
         "str": "E",
@@ -130870,12 +130852,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 39,
-        "magic": 33,
-        "fire": 27,
-        "lightning": 27,
-        "holy": 27,
-        "boost": 28
+        "physical": 39.0,
+        "magic": 33.0,
+        "fire": 27.0,
+        "lightning": 27.0,
+        "holy": 27.0,
+        "boost": 28.0
       },
       "scaling": {
         "str": "D",
@@ -132354,12 +132336,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 28,
-        "magic": 27,
-        "fire": 16,
-        "lightning": 16,
-        "holy": 16,
-        "boost": 18
+        "physical": 28.0,
+        "magic": 27.0,
+        "fire": 16.0,
+        "lightning": 16.0,
+        "holy": 16.0,
+        "boost": 18.0
       },
       "scaling": {
         "str": "E",
@@ -132561,12 +132543,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 26,
-        "magic": 15,
-        "fire": 15,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 15
+        "physical": 26.0,
+        "magic": 15.0,
+        "fire": 15.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -133122,12 +133104,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 21,
-        "magic": 16,
-        "fire": 16,
-        "lightning": 16,
-        "holy": 16,
-        "boost": 16
+        "physical": 21.0,
+        "magic": 16.0,
+        "fire": 16.0,
+        "lightning": 16.0,
+        "holy": 16.0,
+        "boost": 16.0
       },
       "scaling": {
         "str": "E",
@@ -133184,12 +133166,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 21,
-        "magic": 15,
-        "fire": 25,
-        "lightning": 15,
-        "holy": 15,
-        "boost": 19
+        "physical": 21.0,
+        "magic": 15.0,
+        "fire": 25.0,
+        "lightning": 15.0,
+        "holy": 15.0,
+        "boost": 19.0
       },
       "scaling": {
         "str": "D",
@@ -133243,12 +133225,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 48,
-        "magic": 26,
-        "fire": 33,
-        "lightning": 26,
-        "holy": 26,
-        "boost": 34
+        "physical": 48.0,
+        "magic": 26.0,
+        "fire": 33.0,
+        "lightning": 26.0,
+        "holy": 26.0,
+        "boost": 34.0
       },
       "scaling": {
         "str": "D",
@@ -133596,8 +133578,8 @@
       "kind": "Character",
       "title": "Traitorous Straghess",
       "aka": [
-        "Dreglord (瓦礫の王, Gareki no Ō)",
-        "Pure Impulse Straghess (衝動のストラゲス, Shōdō no Sutoragesu)"
+        "Dreglord",
+        "Pure Impulse Straghess"
       ],
       "race": "Undead",
       "affiliation": "Night (Former)",
@@ -134554,12 +134536,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 55,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 35,
-        "holy": 45,
-        "boost": 45
+        "physical": 55.0,
+        "magic": 35.0,
+        "fire": 35.0,
+        "lightning": 35.0,
+        "holy": 45.0,
+        "boost": 45.0
       },
       "scaling": {
         "str": "D",
@@ -134707,7 +134689,7 @@
         "fire": 43.0,
         "lightning": 43.0,
         "holy": 43.0,
-        "boost": 50
+        "boost": 50.0
       },
       "scaling": {
         "str": "D",
@@ -134762,7 +134744,7 @@
         "fire": 46.0,
         "lightning": 46.0,
         "holy": 46.0,
-        "boost": 51
+        "boost": 51.0
       },
       "scaling": {
         "str": "D",
@@ -134827,12 +134809,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 66,
-        "magic": 41,
-        "fire": 46,
-        "lightning": 41,
-        "holy": 41,
-        "boost": 46
+        "physical": 66.0,
+        "magic": 41.0,
+        "fire": 46.0,
+        "lightning": 41.0,
+        "holy": 41.0,
+        "boost": 46.0
       },
       "scaling": {
         "str": "C",
@@ -135044,12 +135026,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 49,
-        "fire": 50,
-        "lightning": 28,
-        "holy": 35,
-        "boost": 55
+        "physical": 100.0,
+        "magic": 49.0,
+        "fire": 50.0,
+        "lightning": 28.0,
+        "holy": 35.0,
+        "boost": 55.0
       },
       "scaling": {
         "str": "D",
@@ -135104,7 +135086,7 @@
         "fire": 30.0,
         "lightning": 30.0,
         "holy": 30.0,
-        "boost": 30
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -135395,12 +135377,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 47,
-        "magic": 31,
-        "fire": 31,
-        "lightning": 31,
-        "holy": 31,
-        "boost": 31
+        "physical": 47.0,
+        "magic": 31.0,
+        "fire": 31.0,
+        "lightning": 31.0,
+        "holy": 31.0,
+        "boost": 31.0
       },
       "scaling": {
         "str": "D",
@@ -135714,7 +135696,7 @@
         "fire": 30.0,
         "lightning": 30.0,
         "holy": 30.0,
-        "boost": 30
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -136014,7 +135996,7 @@
       "kind": "Weapon",
       "weapon_class": "Fist",
       "attack_type": "Strike",
-      "weight": 0,
+      "weight": 0.0,
       "attack": {
         "physical": 20,
         "magic": 0,
@@ -136063,12 +136045,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 30,
-        "fire": 30,
-        "lightning": 30,
-        "holy": 30,
-        "boost": 36
+        "physical": 100.0,
+        "magic": 30.0,
+        "fire": 30.0,
+        "lightning": 30.0,
+        "holy": 30.0,
+        "boost": 36.0
       },
       "scaling": {
         "str": "A",
@@ -136363,12 +136345,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 27,
-        "magic": 16,
-        "fire": 16,
-        "lightning": 16,
-        "holy": 16,
-        "boost": 15
+        "physical": 27.0,
+        "magic": 16.0,
+        "fire": 16.0,
+        "lightning": 16.0,
+        "holy": 16.0,
+        "boost": 15.0
       },
       "scaling": {
         "str": "E",
@@ -136837,12 +136819,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 38,
-        "magic": 25,
-        "fire": 25,
-        "lightning": 25,
-        "holy": 25,
-        "boost": 25
+        "physical": 38.0,
+        "magic": 25.0,
+        "fire": 25.0,
+        "lightning": 25.0,
+        "holy": 25.0,
+        "boost": 25.0
       },
       "scaling": {
         "str": "E",
@@ -136906,12 +136888,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 37,
-        "magic": 37,
-        "fire": 25,
-        "lightning": 25,
-        "holy": 25,
-        "boost": 27
+        "physical": 37.0,
+        "magic": 37.0,
+        "fire": 25.0,
+        "lightning": 25.0,
+        "holy": 25.0,
+        "boost": 27.0
       },
       "scaling": {
         "str": "E",
@@ -136964,12 +136946,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 36,
-        "magic": 21,
-        "fire": 21,
-        "lightning": 21,
-        "holy": 21,
-        "boost": 19
+        "physical": 36.0,
+        "magic": 21.0,
+        "fire": 21.0,
+        "lightning": 21.0,
+        "holy": 21.0,
+        "boost": 19.0
       },
       "scaling": {
         "str": "D",
@@ -137018,7 +137000,7 @@
       "defense": {
         "physical": 20.4,
         "magic": 13.5,
-        "fire": 13,
+        "fire": 13.0,
         "lightning": 14.5,
         "holy": 13.3
       },
@@ -137094,7 +137076,7 @@
       "kind": "Weapon",
       "weapon_class": "Greatshield",
       "attack_type": "Strike",
-      "weight": 28,
+      "weight": 28.0,
       "attack": {
         "physical": 194,
         "magic": 0,
@@ -137104,12 +137086,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 72,
-        "fire": 74,
-        "lightning": 67,
-        "holy": 68,
-        "boost": 82
+        "physical": 100.0,
+        "magic": 72.0,
+        "fire": 74.0,
+        "lightning": 67.0,
+        "holy": 68.0,
+        "boost": 82.0
       },
       "scaling": {
         "str": "D",
@@ -137386,12 +137368,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 30,
-        "magic": 20,
-        "fire": 20,
-        "lightning": 48,
-        "holy": 20,
-        "boost": 24
+        "physical": 30.0,
+        "magic": 20.0,
+        "fire": 20.0,
+        "lightning": 48.0,
+        "holy": 20.0,
+        "boost": 24.0
       },
       "scaling": {
         "str": "D",
@@ -137696,7 +137678,7 @@
       "kind": "Weapon",
       "weapon_class": "Greatshield",
       "attack_type": "Strike",
-      "weight": 24,
+      "weight": 24.0,
       "attack": {
         "physical": 186,
         "magic": 0,
@@ -137706,12 +137688,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 62,
-        "fire": 81,
-        "lightning": 65,
-        "holy": 62,
-        "boost": 75
+        "physical": 100.0,
+        "magic": 62.0,
+        "fire": 81.0,
+        "lightning": 65.0,
+        "holy": 62.0,
+        "boost": 75.0
       },
       "scaling": {
         "str": "D",
@@ -138285,12 +138267,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 55,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 35,
-        "holy": 35,
-        "boost": 42
+        "physical": 55.0,
+        "magic": 35.0,
+        "fire": 35.0,
+        "lightning": 35.0,
+        "holy": 35.0,
+        "boost": 42.0
       },
       "scaling": {
         "str": "D",
@@ -138341,12 +138323,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 55,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 35,
-        "holy": 35,
-        "boost": 42
+        "physical": 55.0,
+        "magic": 35.0,
+        "fire": 35.0,
+        "lightning": 35.0,
+        "holy": 35.0,
+        "boost": 42.0
       },
       "scaling": {
         "str": "E",
@@ -138545,7 +138527,7 @@
       "kind": "Weapon",
       "weapon_class": "Great Spear",
       "attack_type": "Pierce",
-      "weight": 8,
+      "weight": 8.0,
       "attack": {
         "physical": 103,
         "magic": 0,
@@ -138555,12 +138537,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 52,
-        "magic": 33,
-        "fire": 45,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 42
+        "physical": 52.0,
+        "magic": 33.0,
+        "fire": 45.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 42.0
       },
       "scaling": {
         "str": "E",
@@ -138670,12 +138652,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 42,
-        "magic": 24,
-        "fire": 24,
-        "lightning": 24,
-        "holy": 24,
-        "boost": 18
+        "physical": 42.0,
+        "magic": 24.0,
+        "fire": 24.0,
+        "lightning": 24.0,
+        "holy": 24.0,
+        "boost": 18.0
       },
       "scaling": {
         "str": "D",
@@ -139782,7 +139764,7 @@
       "slot": "Chest",
       "weight": 6.9,
       "defense": {
-        "physical": 7,
+        "physical": 7.0,
         "magic": 9.4,
         "fire": 10.1,
         "lightning": 10.8,
@@ -139791,7 +139773,7 @@
       "resistance": {
         "slash": 8.7,
         "strike": 7.9,
-        "pierce": 7,
+        "pierce": 7.0,
         "immunity": 53,
         "robustness": 37,
         "vitality": 48
@@ -139833,7 +139815,7 @@
       "resistance": {
         "slash": 8.7,
         "strike": 7.9,
-        "pierce": 7,
+        "pierce": 7.0,
         "immunity": 53,
         "robustness": 37,
         "vitality": 48
@@ -139922,12 +139904,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 42,
-        "magic": 28,
-        "fire": 28,
-        "lightning": 28,
-        "holy": 28,
-        "boost": 30
+        "physical": 42.0,
+        "magic": 28.0,
+        "fire": 28.0,
+        "lightning": 28.0,
+        "holy": 28.0,
+        "boost": 30.0
       },
       "scaling": {
         "str": "D",
@@ -140051,12 +140033,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 56,
-        "magic": 37,
-        "fire": 37,
-        "lightning": 37,
-        "holy": 37,
-        "boost": 43
+        "physical": 56.0,
+        "magic": 37.0,
+        "fire": 37.0,
+        "lightning": 37.0,
+        "holy": 37.0,
+        "boost": 43.0
       },
       "scaling": {
         "str": "C",
@@ -140108,12 +140090,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 40,
-        "magic": 27,
-        "fire": 27,
-        "lightning": 27,
-        "holy": 27,
-        "boost": 27
+        "physical": 40.0,
+        "magic": 27.0,
+        "fire": 27.0,
+        "lightning": 27.0,
+        "holy": 27.0,
+        "boost": 27.0
       },
       "scaling": {
         "str": "D",
@@ -140280,12 +140262,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 82,
-        "magic": 49,
-        "fire": 49,
-        "lightning": 49,
-        "holy": 49,
-        "boost": 55
+        "physical": 82.0,
+        "magic": 49.0,
+        "fire": 49.0,
+        "lightning": 49.0,
+        "holy": 49.0,
+        "boost": 55.0
       },
       "scaling": {
         "str": "C",
@@ -140324,7 +140306,7 @@
       "kind": "Weapon",
       "weapon_class": "Colossal Weapon",
       "attack_type": "Strike",
-      "weight": 19,
+      "weight": 19.0,
       "attack": {
         "physical": 165,
         "magic": 0,
@@ -140334,12 +140316,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 75,
-        "magic": 45,
-        "fire": 45,
-        "lightning": 45,
-        "holy": 45,
-        "boost": 50
+        "physical": 75.0,
+        "magic": 45.0,
+        "fire": 45.0,
+        "lightning": 45.0,
+        "holy": 45.0,
+        "boost": 50.0
       },
       "scaling": {
         "str": "D",
@@ -140646,7 +140628,7 @@
       "kind": "Weapon",
       "weapon_class": "Straight Sword",
       "attack_type": "Standard/Pierce",
-      "weight": 3,
+      "weight": 3.0,
       "attack": {
         "physical": 103,
         "magic": 0,
@@ -140656,12 +140638,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 43,
-        "magic": 29,
-        "fire": 29,
-        "lightning": 29,
-        "holy": 29,
-        "boost": 27
+        "physical": 43.0,
+        "magic": 29.0,
+        "fire": 29.0,
+        "lightning": 29.0,
+        "holy": 29.0,
+        "boost": 27.0
       },
       "scaling": {
         "str": "D",
@@ -141039,7 +141021,7 @@
         "fire": 15.0,
         "lightning": 15.0,
         "holy": 15.0,
-        "boost": 15
+        "boost": 15.0
       },
       "scaling": {
         "str": "D",
@@ -141540,12 +141522,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 28,
-        "magic": 52,
-        "fire": 23,
-        "lightning": 23,
-        "holy": 23,
-        "boost": 23
+        "physical": 28.0,
+        "magic": 52.0,
+        "fire": 23.0,
+        "lightning": 23.0,
+        "holy": 23.0,
+        "boost": 23.0
       },
       "scaling": {
         "str": "E",
@@ -141626,7 +141608,7 @@
       "kind": "Weapon",
       "weapon_class": "Greataxe",
       "attack_type": "Standard",
-      "weight": 11,
+      "weight": 11.0,
       "attack": {
         "physical": 130,
         "magic": 0,
@@ -141636,12 +141618,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 50,
-        "magic": 35,
-        "fire": 35,
-        "lightning": 35,
-        "holy": 35,
-        "boost": 35
+        "physical": 50.0,
+        "magic": 35.0,
+        "fire": 35.0,
+        "lightning": 35.0,
+        "holy": 35.0,
+        "boost": 35.0
       },
       "scaling": {
         "str": "D",
@@ -141705,12 +141687,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 30,
-        "magic": 25,
-        "fire": 25,
-        "lightning": 25,
-        "holy": 55,
-        "boost": 30
+        "physical": 30.0,
+        "magic": 25.0,
+        "fire": 25.0,
+        "lightning": 25.0,
+        "holy": 55.0,
+        "boost": 30.0
       },
       "scaling": {
         "str": "E",
@@ -142125,12 +142107,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 100,
-        "magic": 63,
-        "fire": 38,
-        "lightning": 42,
-        "holy": 40,
-        "boost": 59
+        "physical": 100.0,
+        "magic": 63.0,
+        "fire": 38.0,
+        "lightning": 42.0,
+        "holy": 40.0,
+        "boost": 59.0
       },
       "scaling": {
         "str": "D",
@@ -142179,12 +142161,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 91,
-        "magic": 49,
-        "fire": 41,
-        "lightning": 51,
-        "holy": 47,
-        "boost": 56
+        "physical": 91.0,
+        "magic": 49.0,
+        "fire": 41.0,
+        "lightning": 51.0,
+        "holy": 47.0,
+        "boost": 56.0
       },
       "scaling": {
         "str": "D",
@@ -142914,12 +142896,12 @@
         "critical": 100
       },
       "guard": {
-        "physical": 61,
-        "magic": 33,
-        "fire": 33,
-        "lightning": 33,
-        "holy": 33,
-        "boost": 39
+        "physical": 61.0,
+        "magic": 33.0,
+        "fire": 33.0,
+        "lightning": 33.0,
+        "holy": 33.0,
+        "boost": 39.0
       },
       "scaling": {
         "str": "D",
@@ -143138,7 +143120,7 @@
         "fire": 40.0,
         "lightning": 40.0,
         "holy": 40.0,
-        "boost": 45
+        "boost": 45.0
       },
       "scaling": {
         "str": "D",

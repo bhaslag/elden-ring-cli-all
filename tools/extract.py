@@ -405,10 +405,23 @@ RES_KEYS = ["standard", "slash", "strike", "pierce", "magic", "fire", "lightning
             "holy", "poison", "rot", "bleed", "frost", "sleep", "madness", "death"]
 STAT_KEYS = ["str", "dex", "int", "fai", "arc", "vig", "mnd", "end"]
 
+# A parenthetical holding any CJK character is wiki translation cruft
+# ("Iron Fist Alexander (鉄拳のアレキサンダー, Tekken no Arekisandā)");
+# English parentheticals like "(birth name)" are kept.
+CJK_PAREN = re.compile(r"\s*[(（][^)）]*[　-ヿ㐀-鿿豈-﫿][^)）]*[)）]")
+
+def aka_field(raw: str | None):
+    out = []
+    for p in list_field(raw) or []:
+        p = CJK_PAREN.sub("", p).strip()
+        if p and p not in out:
+            out.append(p)
+    return out or None
+
 def build_character(kv, sections, id_set, alias, wt=""):
     identity = prune({
         "title": clean_field(kv.get("title")),
-        "aka": list_field(kv.get("aka")),
+        "aka": aka_field(kv.get("aka")),
         "role": clean_field(kv.get("role")),
         "race": clean_field(kv.get("race")),
         "affiliation": clean_field(kv.get("affiliation")),
@@ -427,8 +440,9 @@ def build_character(kv, sections, id_set, alias, wt=""):
     relations = {"tier": "Lore", **rel} if rel else None
 
     # combat facet
+    # player-style stat blocks (STAT_KEYS) are not captured: exactly one wiki
+    # page (Okina) ever filled them in — not worth a schema field.
     resistances = prune({k: coerce_number(kv.get(f"res_{k}")) for k in RES_KEYS})
-    stats = prune({k: coerce_number(kv.get(k)) for k in STAT_KEYS})
     drops_raw = kv.get("drops", "")
     runes = None
     rm = re.search(r"([\d,]+)\s*Runes?", drops_raw, re.I)
@@ -449,7 +463,6 @@ def build_character(kv, sections, id_set, alias, wt=""):
         "moveset": moveset,
         "drops": refs_from(drops_raw, id_set, alias) or None,
         "runes": runes,
-        "stats": stats or None,
     })
     # quest facet
     questline = None
@@ -497,8 +510,21 @@ def build_location(kv, sections, id_set, alias, wt=""):
         "notable_loot": sec_refs("notable loot"),
     })
 
-def struct(kv, keys):
-    return prune({out: coerce_number(kv.get(src)) for out, src in keys})
+def coerce_float(raw: str):
+    """coerce_number, but whole values become floats so the JSON type is stable
+    across entities (a 7.0 weight next to a 6.5 one, never a bare 7)."""
+    v = coerce_number(raw)
+    return float(v) if v is not None else None
+
+def struct(kv, keys, float_keys=()):
+    """float_keys=True floats every field; a set floats just those fields."""
+    out = {}
+    for out_key, src in keys:
+        v = coerce_number(kv.get(src))
+        if v is not None and (float_keys is True or out_key in float_keys):
+            v = float(v)
+        out[out_key] = v
+    return prune(out)
 
 def scale_struct(kv, keys):
     return prune({out: clean_field(kv.get(src)) for out, src in keys})
@@ -514,13 +540,14 @@ def build_weapon(kv, sections, id_set, alias, wt=""):
         "kind": "Weapon",
         "weapon_class": canon_class(kv.get("type")),
         "attack_type": clean_field(kv.get("attack_type")),
-        "weight": coerce_number(kv.get("weight")),
+        "weight": coerce_float(kv.get("weight")),
         "attack": struct(kv, [("physical", "physical_power"), ("magic", "magic_power"),
                               ("fire", "fire_power"), ("lightning", "lightning_power"),
                               ("holy", "holy_power"), ("critical", "critical")]),
         "guard": struct(kv, [("physical", "physical_guarded"), ("magic", "magic_guarded"),
                              ("fire", "fire_guarded"), ("lightning", "lightning_guarded"),
-                             ("holy", "holy_guarded"), ("boost", "guard_boost")]),
+                             ("holy", "holy_guarded"), ("boost", "guard_boost")],
+                        float_keys=True),
         "scaling": scale_struct(kv, [("str", "str_scale"), ("dex", "dex_scale"),
                                      ("int", "int_scale"), ("fai", "fai_scale"),
                                      ("arc", "arc_scale")]),
@@ -535,13 +562,15 @@ def build_armor(kv, sections, id_set, alias, wt=""):
     return prune({
         "kind": "Armor",
         "slot": (clean_field(kv.get("type")) or "").capitalize() or None,
-        "weight": coerce_number(kv.get("weight")),
+        "weight": coerce_float(kv.get("weight")),
         "defense": struct(kv, [("physical", "physical"), ("magic", "magic"),
-                               ("fire", "fire"), ("lightning", "lightning"), ("holy", "holy")]),
+                               ("fire", "fire"), ("lightning", "lightning"), ("holy", "holy")],
+                          float_keys=True),
         "resistance": struct(kv, [("slash", "vs_slash"), ("strike", "vs_strike"),
                                   ("pierce", "vs_pierce"), ("immunity", "immunity"),
                                   ("robustness", "robustness"), ("focus", "focus"),
-                                  ("vitality", "vitality"), ("poise", "poise")]),
+                                  ("vitality", "vitality"), ("poise", "poise")],
+                             float_keys={"slash", "strike", "pierce"}),
         "has_altered": True if kv.get("altered") else None,
         "passive_effects": list_field(kv.get("effects")),
     })
@@ -579,7 +608,7 @@ def build_item(kv, sections, id_set, alias, wt=""):
         "fp_cost": coerce_number(kv.get("fp_cost")),
         "slots_used": coerce_number(kv.get("slots_used")),
         "spell_reqs": struct(kv, [("int", "int_req"), ("fai", "fai_req"), ("arc", "arc_req")]),
-        "weight": coerce_number(kv.get("weight")),
+        "weight": coerce_float(kv.get("weight")),
         "required_items": refs_from(kv.get("required_items", ""), id_set, alias) or None,
         "buy_price": coerce_number(kv.get("buy_price")),
         "sell_price": coerce_number(kv.get("sell_price")),

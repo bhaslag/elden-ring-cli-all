@@ -124,9 +124,26 @@ but don't overdo it. He needs to learn how think low-level as well.
 2. Get data in — (a) ✅ build-time Python **extractor** (`tools/extract.py`, see
    `tools/README.md`): Fandom API → `data/entities.json` (3,380 entities: 1388
    Item / 680 Armor / 484 Weapon / 385 Location / 377 Character / 66 nil-lore;
-   raw-page cache in `tools/cache/` makes `--normalize-only` re-runs offline);
-   (b) Odin side: load + parse that bundled dataset into the model — `#load`,
-   `core:encoding/json`, then the §7a two-pass id→handle resolve. ← **next**
+   raw-page cache in `tools/cache/` makes `--normalize-only` re-runs offline).
+   Data-quality fixes done since: graces via screenshot-filename extraction
+   (176/385 locations); weapon_class casing canonicalized (42 classes); item
+   categories canonicalized (10); numeric fields now ONE JSON type per field —
+   floats: all weights, armor defense.*, weapon guard.*, resistance
+   slash/strike/pierce; ints: weapon attack.*/requirements.*, item
+   fp_cost/slots_used/spell_reqs.*, resistance immunity/robustness/focus/
+   vitality/poise. Email removed from UA (privacy plugin blocks it hardcoded).
+   (b) Odin side: load + parse into the model — in progress. ← **currently here**
+   Done: `app/helpers.odin` (`unpack :: proc(json.Value, $T) -> (T, bool)` —
+   Bill's first parapoly proc; `unpack_string_array`, `unpack_ref_array`);
+   Armor arm (slot via `reflect.enum_from_name`, weight, defense loop);
+   Weapon arm (class with space/hyphen→underscore via `strings`, attack,
+   guard, scaling w/ "-"→None, requirements); Item + Character arms ← next.
+   Bill's declared next pass: fix Float-vs-Integer asserts against the new
+   data contract (several currently discard `ok` with `_`, so failures
+   silently zero the fields — attack stats are all 0 until fixed), and decide
+   ResistanceType's slash/strike/pierce (declared int, data is float).
+   Then: 66 null variants stay nil (legal lore pages), Entity assembly +
+   §7a two-pass id→handle resolve (`required_items` holds kebab-case ids).
 3. Matching — resolve a query string to an entity (exact first, fuzzy later).
 4. Rendering — print a formatted card, spoiler-gated, ANSI color by type.
 5. CLI plumbing — args, flags, exit codes.

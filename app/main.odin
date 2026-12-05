@@ -194,7 +194,6 @@ ItemData :: struct {
 	weight:                f32,
 	required_items:        []Ref,
 	buy_price, sell_price: int,
-	tiers:                 []Tier,
 }
 
 Tier :: struct {
@@ -763,18 +762,6 @@ main :: proc() {
 				}
 
 			case "Item":
-				// ItemData :: struct {
-				// 	category:              ItemCategory,
-				// 	effect:                string,
-				// 	fp_cost:               int,
-				// 	slots_used:            int,
-				// 	spell_reqs:            Requirements,
-				// 	weight:                f32,
-				// 	required_items:        []Ref,
-				// 	buy_price, sell_price: int,
-				// 	tiers:                 []Tier,
-				// }
-
 				category: ItemCategory
 				cat_exists := "category" in obj_variant_values
 				if cat_exists {
@@ -856,8 +843,200 @@ main :: proc() {
 						}
 					}
 				}
-			// variant = ItemData {category, effect, fp_cost, slots_used, spell_reqs, weight, required_items, buy_price, sell_price, tiers}
+
+				weight: f32
+				weight_exists := "weight" in obj_variant_values
+
+				if weight_exists {
+					weight_val, weight_ok := unpack(obj_variant_values["weight"], json.Float)
+
+					if !weight_ok {
+						continue
+					}
+
+					weight = f32(weight_val)
+				}
+
+				required_items: []Ref
+				required_items = unpack_ref_array(obj_variant_values, "required_items")
+
+				buy_price, sell_price: int
+				price_exists := "buy_price" in obj_variant_values
+				sell_exists := "sell_price" in obj_variant_values
+
+				if price_exists {
+					price_val, price_ok := unpack(obj_variant_values["buy_price"], json.Integer)
+
+					if !price_ok {
+						continue
+					}
+
+					buy_price = int(price_val)
+				}
+
+				if sell_exists {
+					sell_val, sell_ok := unpack(obj_variant_values["sell_price"], json.Integer)
+
+					if !sell_ok {
+						continue
+					}
+
+					sell_price = int(sell_val)
+				}
+
+				variant = ItemData {
+					category,
+					effect,
+					fp_cost,
+					slots_used,
+					spell_reqs,
+					weight,
+					required_items,
+					buy_price,
+					sell_price,
+				}
+
 			case "Character":
+				// CharacterData :: struct {
+				// 	title:                             string,
+				// 	aka:                               []string,
+				// 	role:                              string,
+				// 	race, affiliation, classification: string,
+				// 	voice:                             string,
+				// 	relations:                         []Ref,
+				// 	combat_facet:                      Maybe(Combat),
+				// 	quest_facet:                       Maybe(Quest),
+				// }
+				title, role, race, affiliation, classification, voice: string
+
+				title = unpack_string(obj_variant_values, "title")
+
+				role = unpack_string(obj_variant_values, "role")
+
+				race = unpack_string(obj_variant_values, "race")
+
+				affiliation = unpack_string(obj_variant_values, "affiliation")
+
+				voice = unpack_string(obj_variant_values, "voice")
+
+				aka: [dynamic]string
+				aka = unpack_string_array(obj_variant_values, "aka")
+
+				relations: []Ref
+				relations = unpack_ref_array(obj_variant_values, "relations")
+
+				combat_facet: Combat
+				combat_exists := "combat" in obj_variant_values
+
+				if combat_exists {
+					// Combat :: struct {
+					// 	hp:          int,
+					// 	poise:       int,
+					// 	resistances: Resistances,
+					// 	weaknesses:  []string,
+					// 	phases:      int,
+					// 	moveset:     []string,
+					// 	drops:       []Ref,
+					// 	runes:       int,
+					// 	stats:       struct {
+					// 		str, dex, int_stat, fai, arc, vig, mnd, end: int,
+					// 		class:                                       string,
+					// 	},
+					// }
+					combat_obj, _ := unpack(obj_variant_values["combat"], json.Object)
+
+					hp, poise, phases, runes: int
+					hp = unpack_int(combat_obj, "hp")
+
+					poise = unpack_int(combat_obj, "poise")
+
+					phases = unpack_int(combat_obj, "phases")
+
+					runes = unpack_int(combat_obj, "runes")
+
+					resistances: Resistances
+
+					res_object, res_object_ok := unpack(combat_obj["resistances"], json.Object)
+
+					if res_object_ok {
+						res_standard, res_slash, res_strike, res_pierce, res_magic, res_fire, res_lightning, res_holy, res_poison, res_rot, res_frost, res_bleed, res_sleep, res_madness, res_death: f32
+
+						for key, value in res_object {
+							switch key {
+							case "standard":
+								res_standard = unpack_f32(res_object, key)
+							case "slash":
+								res_slash = unpack_f32(res_object, key)
+							case "strike":
+								res_strike = unpack_f32(res_object, key)
+							case "pierce":
+								res_pierce = unpack_f32(res_object, key)
+							case "magic":
+								res_magic = unpack_f32(res_object, key)
+							case "fire":
+								res_fire = unpack_f32(res_object, key)
+							case "lightning":
+								res_lightning = unpack_f32(res_object, key)
+							case "holy":
+								res_holy = unpack_f32(res_object, key)
+							case "poison":
+								res_poison = unpack_f32(res_object, key)
+							case "rot":
+								res_rot = unpack_f32(res_object, key)
+							case "frost":
+								res_frost = unpack_f32(res_object, key)
+							case "bleed":
+								res_bleed = unpack_f32(res_object, key)
+							case "sleep":
+								res_sleep = unpack_f32(res_object, key)
+							case "madness":
+								res_madness = unpack_f32(res_object, key)
+							case "death":
+								res_death = unpack_f32(res_object, key)
+							}
+						}
+
+						resistances = Resistances {
+							res_standard,
+							res_slash,
+							res_strike,
+							res_pierce,
+							res_magic,
+							res_fire,
+							res_lightning,
+							res_holy,
+							res_poison,
+							res_rot,
+							res_frost,
+							res_bleed,
+							res_sleep,
+							res_madness,
+							res_death,
+						}
+					}
+
+					weaknesses: [dynamic]string
+					weaknesses = unpack_string_array(combat_obj, "weaknesses")
+
+					moveset: [dynamic]string
+					moveset = unpack_string_array(combat_obj, "moveset")
+
+					drops: []Ref
+					drops = unpack_ref_array(combat_obj, "drops")
+				}
+
+			// variant = CharacterData {
+			// 	title,
+			// 	aka,
+			// 	role,
+			// 	race,
+			// 	affiliation,
+			// 	classification,
+			// 	voice,
+			// 	relations,
+			// 	combat_facet,
+			// 	quest_facet,
+			// }
 			}
 
 

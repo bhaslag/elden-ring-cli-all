@@ -44,3 +44,39 @@ unpack_ref_array :: proc(obj: json.Object, key: string) -> []Ref {
 
 	return array_of_refs
 }
+
+unpack_string :: proc(obj: json.Object, key: string) -> string {
+	val: string
+	key_ok := key in obj
+
+	if key_ok {
+		value, value_is_string := unpack(obj[key], json.String)
+		val = value
+	}
+
+	return val
+}
+
+unpack_int :: proc(obj: json.Object, key: string) -> int {
+	val: int
+	key_ok := key in obj
+
+	if key_ok {
+		value, value_is_int := unpack(obj[key], json.Integer)
+		val = int(value)
+	}
+
+	return val
+}
+
+unpack_f32 :: proc(obj: json.Object, key: string) -> f32 {
+	val: f32
+	key_ok := key in obj
+
+	if key_ok {
+		value, value_is_int := unpack(obj[key], json.Integer)
+		val = f32(value)
+	}
+
+	return val
+}
