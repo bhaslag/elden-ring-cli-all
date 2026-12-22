@@ -4,7 +4,16 @@ A command-line tool that autocompletes on Elden Ring places, names, and objects
 (bosses, weapons, locations, NPCs…) and returns info, lore, and locations.
 Written in **Odin**.
 
-## ⚠️ TEACHING MODE — READ FIRST (overrides default behavior)
+## ⚠️ TEACHING MODE ENDED (2026-12-22) — READ FIRST
+
+Bill: "I'm getting tired of this project and I want to move on to something
+else, so you're going to be having a heavier hand in coding." **Claude now
+writes the Odin code directly** when asked, builds it, and verifies it against
+the real data. Keep to Bill's existing structure and policies (loud failure on
+bad data, helper procs in `app/helpers.odin`); keep explanations short and
+plain. The teaching rules below are kept for history only and no longer apply.
+
+### (Historical) Original teaching mode
 
 This is Bill's **learn-by-doing** project. Bill writes **every line** of the
 project's Odin code himself.
@@ -135,7 +144,68 @@ but don't overdo it. He needs to learn how think low-level as well.
    slash/strike/pierce; ints: weapon attack.*/requirements.*, item
    fp_cost/slots_used/spell_reqs.*, resistance immunity/robustness/focus/
    vitality/poise. Email removed from UA (privacy plugin blocks it hardcoded).
-   (b) Odin side: load + parse into the model — in progress. ← **currently here**
+   Reference cleanup (2026-12-22): regular enemies (`Infobox Enemy`) are now
+   Character entities; factions/lore/object/armor-set pages are nil-variant lore
+   entities; evergaols are Locations → 3,729 entities. `clean_refs()` second
+   pass: display names/aliases/site-of-grace names → entity ids, method labels
+   ("Loot", "Craftable", classes), markup, hub/list pages and Nightreign refs
+   dropped, item families and other real text kept as text. 95.9% of refs are
+   entity ids. §7a resolve done (`app/resolve.odin`): all 12,309 id refs
+   become `EntityHandle`s, 527 stay text; checked against the JSON.
+   Boss marker: Character variants carry required `is_boss` (boss categories
+   or Infobox Boss). "Bosses" list pages skipped.
+   Nightreign (spin-off) removed: `is_nightreign_only()` skips pages with a
+   Nightreign marker/category and no base-game one (95 pages) → 3,632 entities,
+   162 bosses. Pages in both games (Godrick, Tree Sentinel) are kept.
+   Result card done (`app/card.odin`, step 4): header colored by kind, facts
+   block, Basic sections; Lore/LateGame sections, relations and questline are
+   listed as "Hidden (spoilers)". Color only on a terminal, honors NO_COLOR.
+   Boss HP/runes: `find_hp()` reads every infobox, "HP:" lines and HP tables
+   (total > phases summed > first encounter); `find_runes()` likewise.
+   `HP_OVERRIDES` fills 7 blanks from wiki.gg/Fextralife. Boss rule ignores
+   "Nightreign bosses" and cut content → 148 bosses, 145 with HP (Logur,
+   Madding Hand: no wiki has HP; Stray Mimic Tear copies the player).
+   Card prints counts with thousands commas.
+   Spoiler gate done: `--spoilers` / `-s` (any position) raises max_tier to
+   LateGame; default Basic. Unknown `-` options exit 1. Data only uses
+   Basic + Lore tiers.
+   CLI plumbing done (step 5): `USAGE` const, `--help`/`-h`; exit 0 found,
+   1 nothing found, 2 bad usage; messages on stderr. Exit code is set in a
+   variable and applied at the end of main (os.exit before defers won't compile).
+   Cleanup done: `my_levenshtein`, `utf8` import and `Tier` struct deleted;
+   builds clean with `-vet`. Unknown/non-string variant kind now exits loudly.
+   Autocomplete (v2) done:
+   - `app/match.odin`: `Search_Index` (punctuation-free keys for names+aliases,
+     reference counts as popularity); `rank_matches` orders by match kind
+     (exact > prefix > word prefix > contains > typo), name before alias, more
+     referenced, shorter. `print_completions` for `--complete WORD` (true
+     prefixes only, so shells never shorten what was typed).
+   - `app/interactive.odin`: `eldr` with no name in a terminal = picker, raw
+     mode via core:sys/posix, always restored. Enter prints card and exits
+     (Bill's choice), Esc/Ctrl-D exit 1, Ctrl-C exit 130.
+   - `completions/` (bash, zsh `_eldr`, fish): need `eldr` on PATH. fish does
+     its own matching, so punctuation-free typing doesn't complete there.
+   Cross-platform (Linux, macOS, Windows):
+   - Platform code only in `app/platform_posix.odin` (termios) and
+     `app/platform_windows.odin` (console key events via ReadConsoleInputW,
+     works in every Windows console; `command_line()` via GetCommandLineW
+     because os.args on Windows is ANSI-codepage, not UTF-8). The picker loop
+     in interactive.odin is shared. Windows hint quoting: double quotes.
+   - `completions/eldr.ps1` for PowerShell; `completions/README.md` = install.
+   - Verified: Linux fully; Windows build under Wine (picker suite 27/27,
+     lookups, accents, cmd.exe hints) — linked by hand with -no-crt against
+     Wine's import libs since there's no Windows SDK here; macOS type-checks
+     only (arm64 + amd64). eldr.ps1 tested in PowerShell 7.7 on Linux via
+     TabExpansion2 (17/17); 1,457 of 1,458 spoiler hints paste into
+     PowerShell as-is (Prattling Pate "You're beautiful" is bash-only).
+     Not yet run: real Windows, real macOS.
+   One-shot search uses the picker's matching: exact name, exact alias, then
+   `find_loose` (same name ignoring case/punctuation, unique only: "o flame"
+   -> "O, Flame!"), else "Did you mean" = top 8 of `rank_matches`. Old
+   Levenshtein suggestion code removed. All 1,156 punctuated names found
+   without punctuation; no two entities collide.
+   (b) Odin side: load + parse into the model — loader verified field-by-field
+   against the JSON (all 3,729 entities). ← **currently here**
    Done: `app/helpers.odin` (`unpack :: proc(json.Value, $T) -> (T, bool)` —
    Bill's first parapoly proc; `unpack_string_array`, `unpack_ref_array`,
    plus `unpack_string` / `unpack_int` / `unpack_f32` key-lookup wrappers

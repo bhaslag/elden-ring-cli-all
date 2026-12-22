@@ -1,0 +1,8 @@
+# build outputs: rebuilt per OS with `odin build app -out:eldr`
+/eldr
+/eldr.exe
+*.bin
+*.pdb
+
+# Python
+__pycache__/

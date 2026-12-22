@@ -5,12 +5,7 @@ import "core:fmt"
 import "core:os"
 import "core:reflect"
 import "core:strings"
-import "core:unicode/utf8"
-
-Test :: struct {
-	name:  string,
-	blurb: string,
-}
+import "core:terminal"
 
 EntityHandle :: distinct int
 
@@ -71,11 +66,15 @@ WeaponClass :: enum {
 }
 
 AttackType :: enum {
-	None,
 	Standard,
+	Strike,
 	Slash,
 	Pierce,
 }
+
+// A weapon can deal several damage types ("Standard/Pierce"); the empty set
+// means no physical damage.
+AttackTypes :: bit_set[AttackType]
 
 ArmorSlot :: enum {
 	Head,
@@ -97,6 +96,20 @@ ItemCategory :: enum {
 	Ammo,
 }
 
+RelationKind :: enum {
+	Ancestors,
+	Affiliation,
+	Allegiance,
+	Relatives,
+	Children,
+	Parents,
+	Siblings,
+	Successors,
+	Predecessors,
+	Descendants,
+	Partners,
+}
+
 LocationData :: struct {
 	region:            Ref,
 	sub_regions:       []Ref,
@@ -111,7 +124,7 @@ LocationData :: struct {
 
 WeaponData :: struct {
 	class:           WeaponClass,
-	attack_type:     AttackType,
+	attack_type:     AttackTypes,
 	weight:          f32,
 	attack:          Attack,
 	guard:           Guard,
@@ -130,15 +143,15 @@ Section :: struct {
 Entity :: struct {
 	id:          string,
 	name:        string,
-	image:       string,
 	description: string,
 	sections:    []Section,
 	found_at:    []Ref,
 	variant:     Variant,
+	aliases:     []string,
 }
 
 Attack :: struct {
-	physical, magic, fire, lightning, holy, critical: f32,
+	physical, magic, fire, lightning, holy, critical: int,
 }
 
 Guard :: struct {
@@ -173,7 +186,8 @@ DefenseType :: struct {
 }
 
 ResistanceType :: struct {
-	slash, strike, pierce, immunity, robustness, focus, vitality, poise: int,
+	immunity, robustness, focus, vitality, poise: int,
+	slash, strike, pierce:                        f32,
 }
 
 ArmorData :: struct {
@@ -196,10 +210,6 @@ ItemData :: struct {
 	buy_price, sell_price: int,
 }
 
-Tier :: struct {
-	label, detail: string,
-}
-
 Resistances :: struct {
 	res_standard,
 	res_slash,
@@ -215,7 +225,7 @@ Resistances :: struct {
 	res_bleed,
 	res_sleep,
 	res_madness,
-	res_death: f32,
+	res_death: int,
 }
 
 Combat :: struct {
@@ -240,9 +250,15 @@ CharacterData :: struct {
 	role:                              string,
 	race, affiliation, classification: string,
 	voice:                             string,
-	relations:                         []Ref,
+	relations:                         RelationType,
 	combat_facet:                      Maybe(Combat),
 	quest_facet:                       Maybe(Quest),
+	is_boss:                           bool, // separates bosses from regular enemies; both have combat_facet
+}
+
+RelationType :: struct {
+	tier: SpoilerTier,
+	kind: [RelationKind][]Ref,
 }
 
 Variant :: union {
@@ -253,10 +269,24 @@ Variant :: union {
 	CharacterData,
 }
 
+// Exit codes: 0 found (or --help), 1 nothing found, 2 bad usage.
+USAGE :: `Usage: eldr [options] <name>
+
+Look up anything in Elden Ring: bosses, weapons, armor, items, places, lore.
+Case and punctuation don't matter: "malenias armor" finds Malenia's Armor.
+
+Run eldr with no name to search as you type.
+
+Options:
+  -s, --spoilers     Show lore and story sections (hidden by default)
+  -h, --help         Show this help
+  --complete WORD    Print the names starting with WORD (for shell completion)
+`
+
 main :: proc() {
-	args := os.args
+	args := command_line() // platform_posix.odin / platform_windows.odin
 	eldr_file := #load("../data/entities.json")
-	json_data, err := json.parse(eldr_file)
+	json_data, err := json.parse(eldr_file, parse_integers = true)
 
 	if err != .None {
 		fmt.eprintln("Failed to parse the json file.")
@@ -277,7 +307,7 @@ main :: proc() {
 	entities: [dynamic]Entity
 	defer delete(entities)
 
-	for obj in json_array {
+	for obj, position in json_array {
 		obj, obj_ok := obj.(json.Object)
 
 		if !obj_ok {
@@ -285,8 +315,10 @@ main :: proc() {
 			os.exit(1)
 		}
 
+		id := unpack_required_string(obj, "id", fmt.tprintf("entity #%d", position))
+
+		// not freed here: the Entity appended below keeps a slice of it
 		sections: [dynamic]Section
-		defer delete(sections)
 
 		sections_ok := "sections" in obj
 		if sections_ok {
@@ -304,20 +336,12 @@ main :: proc() {
 					os.exit(1)
 				}
 
-				what_tier: SpoilerTier
-				switch tier_string := obj_section["tier"].(string); tier_string {
-				case "Lore":
-					what_tier = SpoilerTier.Lore
-				case "Basic":
-					what_tier = SpoilerTier.Basic
-				case "LateGame":
-					what_tier = SpoilerTier.LateGame
-				}
+				what_tier := unpack_tier(obj_section, "tier", id)
 
 				section := Section {
-					obj_section["heading"].(string),
+					unpack_required_string(obj_section, "heading", id),
 					what_tier,
-					obj_section["body"].(string),
+					unpack_required_string(obj_section, "body", id),
 				}
 
 				append(&sections, section)
@@ -348,13 +372,10 @@ main :: proc() {
 		}
 
 		variant: Variant
+		// a null variant is a lore page: keep the entity, leave variant nil
 		variant_ok := "variant" in obj
-		if variant_ok {
-			_, obj_variant_value_is_null := obj["variant"].(json.Null)
-			if obj_variant_value_is_null {
-				continue
-			}
-
+		_, variant_is_null := obj["variant"].(json.Null)
+		if variant_ok && !variant_is_null {
 			obj_variant_values, obj_variant_values_is_json_obj_ok := obj["variant"].(json.Object)
 			if !obj_variant_values_is_json_obj_ok {
 				fmt.println("variant is not an object. Assuming bad data.")
@@ -367,7 +388,11 @@ main :: proc() {
 				os.exit(1)
 			}
 
-			variant_kind, variant_kind_value_ok := variant_kind_value.(json.String)
+			variant_kind, variant_kind_is_string := variant_kind_value.(json.String)
+			if !variant_kind_is_string {
+				fmt.printf("%v: variant kind is %v, not a string. Fix it.\n", id, variant_kind_value)
+				os.exit(1)
+			}
 
 			switch variant_kind {
 			case "Armor":
@@ -382,7 +407,8 @@ main :: proc() {
 
 					e_slot, e_slot_ok := reflect.enum_from_name(ArmorSlot, slot_value)
 					if !e_slot_ok {
-						continue
+						fmt.printf("%v: unknown armor slot %q. Fix it.\n", id, slot_value)
+						os.exit(1)
 					}
 
 					slot = e_slot
@@ -403,12 +429,12 @@ main :: proc() {
 				defense: DefenseType
 				defense_exists := "defense" in obj_variant_values
 				if defense_exists {
-					defense_object, defense_is_object := unpack(
+					defense_object, _ := unpack(
 						obj_variant_values["defense"],
 						json.Object,
 					)
 
-					for key, value in defense_object {
+					for key in defense_object {
 						d_val, _ := unpack(defense_object[key], json.Float)
 
 						if key == "physical" {
@@ -439,39 +465,37 @@ main :: proc() {
 				if res_exists {
 					res_obj, _ := unpack(obj_variant_values["resistance"], json.Object)
 
-					for key, value in res_obj {
-						res_val, _ := unpack(res_obj[key], json.Float)
-
+					for key in res_obj {
 						if key == "slash" {
-							resistance.slash = int(res_val)
+							resistance.slash = unpack_f32(res_obj, "slash")
 						}
 
 						if key == "strike" {
-							resistance.strike = int(res_val)
+							resistance.strike = unpack_f32(res_obj, "strike")
 						}
 
 						if key == "pierce" {
-							resistance.pierce = int(res_val)
+							resistance.pierce = unpack_f32(res_obj, "pierce")
 						}
 
 						if key == "immunity" {
-							resistance.immunity = int(res_val)
+							resistance.immunity = unpack_int(res_obj, "immunity")
 						}
 
 						if key == "robustness" {
-							resistance.robustness = int(res_val)
+							resistance.robustness = unpack_int(res_obj, "robustness")
 						}
 
 						if key == "focus" {
-							resistance.focus = int(res_val)
+							resistance.focus = unpack_int(res_obj, "focus")
 						}
 
 						if key == "vitality" {
-							resistance.vitality = int(res_val)
+							resistance.vitality = unpack_int(res_obj, "vitality")
 						}
 
 						if key == "poise" {
-							resistance.poise = int(res_val)
+							resistance.poise = unpack_int(res_obj, "poise")
 						}
 					}
 				}
@@ -562,26 +586,35 @@ main :: proc() {
 				class_exists := "weapon_class" in obj_variant_values
 				if class_exists {
 					wep_val, _ := unpack(obj_variant_values["weapon_class"], string)
+					wep_enum_name := to_enum_name(wep_val)
+					defer delete(wep_enum_name)
 
-					e_wep_class, e_wep_class_ok := reflect.enum_from_name(WeaponClass, wep_val)
+					e_wep_class, e_wep_class_ok := reflect.enum_from_name(WeaponClass, wep_enum_name)
 					if !e_wep_class_ok {
-						continue
+						fmt.printf("unknown weapon class %q. Fix it.\n", wep_val)
+						os.exit(1)
 					}
 
 					class = e_wep_class
 				}
 
-				attack_type: AttackType
+				attack_type: AttackTypes
 				attack_t_exists := "attack_type" in obj_variant_values
 				if attack_t_exists {
 					attack_t_val, _ := unpack(obj_variant_values["attack_type"], string)
 
-					e_attack_t, e_attack_t_ok := reflect.enum_from_name(AttackType, attack_t_val)
-					if !e_attack_t_ok {
-						continue
+					// "None" leaves the set empty
+					if attack_t_val != "None" {
+						remaining := attack_t_val
+						for part in strings.split_iterator(&remaining, "/") {
+							e_attack_t, e_attack_t_ok := reflect.enum_from_name(AttackType, part)
+							if !e_attack_t_ok {
+								fmt.printf("unknown attack type %q in %q. Fix it.\n", part, attack_t_val)
+								os.exit(1)
+							}
+							attack_type += {e_attack_t}
+						}
 					}
-
-					attack_type = e_attack_t
 				}
 
 				weight: f32
@@ -596,31 +629,29 @@ main :: proc() {
 				if attack_exists {
 					attack_obj, _ := unpack(obj_variant_values["attack"], json.Object)
 
-					for key, value in attack_obj {
-						attack_val, _ := unpack(attack_obj[key], json.Float)
-
+					for key in attack_obj {
 						if key == "physical" {
-							attack.physical = f32(attack_val)
+							attack.physical = unpack_int(attack_obj, "physical")
 						}
 
 						if key == "magic" {
-							attack.magic = f32(attack_val)
+							attack.magic = unpack_int(attack_obj, "magic")
 						}
 
 						if key == "fire" {
-							attack.fire = f32(attack_val)
+							attack.fire = unpack_int(attack_obj, "fire")
 						}
 
 						if key == "lightning" {
-							attack.lightning = f32(attack_val)
+							attack.lightning = unpack_int(attack_obj, "lightning")
 						}
 
 						if key == "holy" {
-							attack.holy = f32(attack_val)
+							attack.holy = unpack_int(attack_obj, "holy")
 						}
 
 						if key == "critical" {
-							attack.critical = f32(attack_val)
+							attack.critical = unpack_int(attack_obj, "critical")
 						}
 					}
 				}
@@ -664,21 +695,17 @@ main :: proc() {
 
 				if scaling_exists {
 					scaling_obj, _ := unpack(obj_variant_values["scaling"], json.Object)
-					grade: Grade
-
 					for key, value in scaling_obj {
 						scaling_val, _ := unpack(value, string)
 
-						if scaling_val == "-" {
-							grade = Grade.None
-						} else {
-							grade, grade_ok := reflect.enum_from_name(Grade, scaling_val)
-
+						grade: Grade // "-" (no scaling) stays Grade.None
+						if scaling_val != "-" {
+							e_grade, grade_ok := reflect.enum_from_name(Grade, scaling_val)
 							if !grade_ok {
-								fmt.println(
-									"Something's wrong with the grade in scaling. Check it",
-								)
+								fmt.printf("unknown scaling grade %q. Fix it.\n", scaling_val)
+								os.exit(1)
 							}
+							grade = e_grade
 						}
 
 						if key == "str" {
@@ -709,27 +736,25 @@ main :: proc() {
 				if req_exists {
 					req_obj, _ := unpack(obj_variant_values["requirements"], json.Object)
 
-					for key, value in req_obj {
-						req_val, _ := unpack(value, json.Float)
-
+					for key in req_obj {
 						if key == "str" {
-							requirements.str = int(req_val)
+							requirements.str = unpack_int(req_obj, "str")
 						}
 
 						if key == "dex" {
-							requirements.dex = int(req_val)
+							requirements.dex = unpack_int(req_obj, "dex")
 						}
 
 						if key == "int" {
-							requirements.int_req = int(req_val)
+							requirements.int_req = unpack_int(req_obj, "int")
 						}
 
 						if key == "fai" {
-							requirements.fai = int(req_val)
+							requirements.fai = unpack_int(req_obj, "fai")
 						}
 
 						if key == "arc" {
-							requirements.arc = int(req_val)
+							requirements.arc = unpack_int(req_obj, "arc")
 						}
 					}
 				}
@@ -762,10 +787,13 @@ main :: proc() {
 				cat_exists := "category" in obj_variant_values
 				if cat_exists {
 					cat_val, _ := unpack(obj_variant_values["category"], string)
+					cat_enum_name := to_enum_name(cat_val)
+					defer delete(cat_enum_name)
 
-					e_cat, e_cat_ok := reflect.enum_from_name(ItemCategory, cat_val)
+					e_cat, e_cat_ok := reflect.enum_from_name(ItemCategory, cat_enum_name)
 					if !e_cat_ok {
-						continue
+						fmt.printf("unknown item category %q. Fix it.\n", cat_val)
+						os.exit(1)
 					}
 
 					category = e_cat
@@ -775,39 +803,14 @@ main :: proc() {
 				effect_exists := "effect" in obj_variant_values
 
 				if effect_exists {
-					eff_val, eff_val_ok := unpack(obj_variant_values["effect"], json.String)
-
-					if !eff_val_ok {
-						continue
-					}
-
+					eff_val, _ := unpack(obj_variant_values["effect"], json.String)
 					effect = eff_val
 				}
 
 				fp_cost, slots_used: int
-				fp_exists := "fp_cost" in obj_variant_values
 
-				if fp_exists {
-					fp_val, fp_ok := unpack(obj_variant_values["fp_cost"], json.Float)
-
-					if !fp_ok {
-						continue
-					}
-
-					fp_cost = int(fp_val)
-				}
-
-				slots_u_exists := "slots_used" in obj_variant_values
-
-				if slots_u_exists {
-					slots_u_val, slots_ok := unpack(obj_variant_values["slots_used"], json.Float)
-
-					if !slots_ok {
-						continue
-					}
-
-					slots_used = int(slots_u_val)
-				}
+				fp_cost = unpack_int(obj_variant_values, "fp_cost")
+				slots_used = unpack_int(obj_variant_values, "slots_used")
 
 				spell_reqs: Requirements
 				spell_r_exists := "spell_reqs" in obj_variant_values
@@ -815,27 +818,25 @@ main :: proc() {
 				if spell_r_exists {
 					spell_r_obj, _ := unpack(obj_variant_values["spell_reqs"], json.Object)
 
-					for key, value in spell_r_obj {
-						req_val, _ := unpack(value, json.Float)
-
+					for key in spell_r_obj {
 						if key == "str" {
-							spell_reqs.str = int(req_val)
+							spell_reqs.str = unpack_int(spell_r_obj, "str")
 						}
 
 						if key == "dex" {
-							spell_reqs.dex = int(req_val)
+							spell_reqs.dex = unpack_int(spell_r_obj, "dex")
 						}
 
 						if key == "int" {
-							spell_reqs.int_req = int(req_val)
+							spell_reqs.int_req = unpack_int(spell_r_obj, "int")
 						}
 
 						if key == "fai" {
-							spell_reqs.fai = int(req_val)
+							spell_reqs.fai = unpack_int(spell_r_obj, "fai")
 						}
 
 						if key == "arc" {
-							spell_reqs.arc = int(req_val)
+							spell_reqs.arc = unpack_int(spell_r_obj, "arc")
 						}
 					}
 				}
@@ -844,12 +845,7 @@ main :: proc() {
 				weight_exists := "weight" in obj_variant_values
 
 				if weight_exists {
-					weight_val, weight_ok := unpack(obj_variant_values["weight"], json.Float)
-
-					if !weight_ok {
-						continue
-					}
-
+					weight_val, _ := unpack(obj_variant_values["weight"], json.Float)
 					weight = f32(weight_val)
 				}
 
@@ -861,22 +857,12 @@ main :: proc() {
 				sell_exists := "sell_price" in obj_variant_values
 
 				if price_exists {
-					price_val, price_ok := unpack(obj_variant_values["buy_price"], json.Integer)
-
-					if !price_ok {
-						continue
-					}
-
+					price_val, _ := unpack(obj_variant_values["buy_price"], json.Integer)
 					buy_price = int(price_val)
 				}
 
 				if sell_exists {
-					sell_val, sell_ok := unpack(obj_variant_values["sell_price"], json.Integer)
-
-					if !sell_ok {
-						continue
-					}
-
+					sell_val, _ := unpack(obj_variant_values["sell_price"], json.Integer)
 					sell_price = int(sell_val)
 				}
 
@@ -893,16 +879,6 @@ main :: proc() {
 				}
 
 			case "Character":
-				// CharacterData :: struct {
-				// 	title:                             string,
-				// 	aka:                               []string,
-				// 	role:                              string,
-				// 	race, affiliation, classification: string,
-				// 	voice:                             string,
-				// 	relations:                         []Ref,
-				// 	combat_facet:                      Maybe(Combat),
-				// 	quest_facet:                       Maybe(Quest),
-				// }
 				title, role, race, affiliation, classification, voice: string
 
 				title = unpack_string(obj_variant_values, "title")
@@ -913,27 +889,44 @@ main :: proc() {
 
 				affiliation = unpack_string(obj_variant_values, "affiliation")
 
+				classification = unpack_string(obj_variant_values, "classification")
+
 				voice = unpack_string(obj_variant_values, "voice")
 
 				aka: [dynamic]string
 				aka = unpack_string_array(obj_variant_values, "aka")
 
-				relations: []Ref
-				relations = unpack_ref_array(obj_variant_values, "relations")
+				relations: RelationType
+				rel_exists := "relations" in obj_variant_values
 
-				combat_facet: Combat
+				if rel_exists {
+					relations_obj, _ := unpack(obj_variant_values["relations"], json.Object)
+
+					for key in relations_obj {
+						if key == "tier" {
+							relations.tier = unpack_tier(relations_obj, "tier", id)
+						} else {
+							upper_case_key := strings.to_pascal_case(key)
+							defer delete(upper_case_key)
+							rel_type, rel_type_ok := reflect.enum_from_name(
+								RelationKind,
+								upper_case_key,
+							)
+
+							if !rel_type_ok {
+								fmt.printf("%v: unknown relation kind %q. Fix it.\n", id, key)
+								os.exit(1)
+							}
+
+							relations.kind[rel_type] = unpack_ref_array(relations_obj, key)
+						}
+					}
+				}
+
+				// nil unless the JSON has a combat block: facet presence = can be fought
+				combat_facet: Maybe(Combat)
 				combat_exists := "combat" in obj_variant_values
 				if combat_exists {
-					// Combat :: struct {
-					// 	hp:          int,
-					// 	poise:       int,
-					// 	resistances: Resistances,
-					// 	weaknesses:  []string,
-					// 	phases:      int,
-					// 	moveset:     []string,
-					// 	drops:       []Ref,
-					// 	runes:       int,
-					// }
 					combat_obj, _ := unpack(obj_variant_values["combat"], json.Object)
 
 					hp, poise, phases, runes: int
@@ -946,63 +939,66 @@ main :: proc() {
 					runes = unpack_int(combat_obj, "runes")
 
 					resistances: Resistances
+					res_exists := "resistances" in combat_obj
 
-					res_object, res_object_ok := unpack(combat_obj["resistances"], json.Object)
+					if res_exists {
+						res_object, res_object_ok := unpack(combat_obj["resistances"], json.Object)
 
-					if res_object_ok {
-						res_standard, res_slash, res_strike, res_pierce, res_magic, res_fire, res_lightning, res_holy, res_poison, res_rot, res_frost, res_bleed, res_sleep, res_madness, res_death: f32
+						if res_object_ok {
+							res_standard, res_slash, res_strike, res_pierce, res_magic, res_fire, res_lightning, res_holy, res_poison, res_rot, res_frost, res_bleed, res_sleep, res_madness, res_death: int
 
-						for key, value in res_object {
-							switch key {
-							case "standard":
-								res_standard = unpack_f32(res_object, key)
-							case "slash":
-								res_slash = unpack_f32(res_object, key)
-							case "strike":
-								res_strike = unpack_f32(res_object, key)
-							case "pierce":
-								res_pierce = unpack_f32(res_object, key)
-							case "magic":
-								res_magic = unpack_f32(res_object, key)
-							case "fire":
-								res_fire = unpack_f32(res_object, key)
-							case "lightning":
-								res_lightning = unpack_f32(res_object, key)
-							case "holy":
-								res_holy = unpack_f32(res_object, key)
-							case "poison":
-								res_poison = unpack_f32(res_object, key)
-							case "rot":
-								res_rot = unpack_f32(res_object, key)
-							case "frost":
-								res_frost = unpack_f32(res_object, key)
-							case "bleed":
-								res_bleed = unpack_f32(res_object, key)
-							case "sleep":
-								res_sleep = unpack_f32(res_object, key)
-							case "madness":
-								res_madness = unpack_f32(res_object, key)
-							case "death":
-								res_death = unpack_f32(res_object, key)
+							for key in res_object {
+								switch key {
+								case "standard":
+									res_standard = unpack_int(res_object, key)
+								case "slash":
+									res_slash = unpack_int(res_object, key)
+								case "strike":
+									res_strike = unpack_int(res_object, key)
+								case "pierce":
+									res_pierce = unpack_int(res_object, key)
+								case "magic":
+									res_magic = unpack_int(res_object, key)
+								case "fire":
+									res_fire = unpack_int(res_object, key)
+								case "lightning":
+									res_lightning = unpack_int(res_object, key)
+								case "holy":
+									res_holy = unpack_int(res_object, key)
+								case "poison":
+									res_poison = unpack_int(res_object, key)
+								case "rot":
+									res_rot = unpack_int(res_object, key)
+								case "frost":
+									res_frost = unpack_int(res_object, key)
+								case "bleed":
+									res_bleed = unpack_int(res_object, key)
+								case "sleep":
+									res_sleep = unpack_int(res_object, key)
+								case "madness":
+									res_madness = unpack_int(res_object, key)
+								case "death":
+									res_death = unpack_int(res_object, key)
+								}
 							}
-						}
 
-						resistances = Resistances {
-							res_standard,
-							res_slash,
-							res_strike,
-							res_pierce,
-							res_magic,
-							res_fire,
-							res_lightning,
-							res_holy,
-							res_poison,
-							res_rot,
-							res_frost,
-							res_bleed,
-							res_sleep,
-							res_madness,
-							res_death,
+							resistances = Resistances {
+								res_standard,
+								res_slash,
+								res_strike,
+								res_pierce,
+								res_magic,
+								res_fire,
+								res_lightning,
+								res_holy,
+								res_poison,
+								res_rot,
+								res_frost,
+								res_bleed,
+								res_sleep,
+								res_madness,
+								res_death,
+							}
 						}
 					}
 
@@ -1027,26 +1023,23 @@ main :: proc() {
 					}
 				}
 
-				quest_facet: Quest
+				// nil unless the JSON has a quest block
+				quest_facet: Maybe(Quest)
 
 				quest_exists := "quest" in obj_variant_values
 
 				if quest_exists {
 					quest_obj, _ := unpack(obj_variant_values["quest"], json.Object)
 
-					questline_exists := "questline" in quest_obj
-					shop_exists := "shop" in quest_obj
-
-					if questline_exists {
-						quests: [dynamic]string
-						quests = unpack_string_array(quest_obj, "questline")
-					}
-
-					if shop_exists {
-						shop: []Ref
-						shop = unpack_ref_array(quest_obj, "shop")
+					// both helpers return empty when the key is absent
+					questline := unpack_string_array(quest_obj, "questline")
+					quest_facet = Quest {
+						questline = questline[:],
+						shop      = unpack_ref_array(quest_obj, "shop"),
 					}
 				}
+				is_boss := unpack_required_bool(obj_variant_values, "is_boss", id)
+
 				variant = CharacterData {
 					title,
 					aka[:],
@@ -1058,101 +1051,132 @@ main :: proc() {
 					relations,
 					combat_facet,
 					quest_facet,
+					is_boss,
 				}
+			case:
+				fmt.printf("%v: unknown variant kind %q. Fix it.\n", id, variant_kind)
+				os.exit(1)
 			}
-
-
-			// fmt.println(found_at_value)
-
 		}
-		// fmt.println(entities)
-		// eldr_entity := Entity {
-		// obj["id"].(string),
-		// obj["name"].(string),
-		// obj["image"].(string),
-		// obj["description"].(string),
-		// sections[:],
-		// found_at[:],
-		// variant,
-		// }
 
-		// append(&entities, eldr_entity)
+		aliases: [dynamic]string
+		aliases = unpack_string_array(obj, "aliases")
+
+		eldr_entity := Entity {
+			id,
+			unpack_required_string(obj, "name", id),
+			unpack_required_string(obj, "description", id),
+			sections[:],
+			found_at[:],
+			variant,
+			aliases[:],
+		}
+
+		append(&entities, eldr_entity)
 	}
 
 
-	if len(args) > 1 {
-		query := strings.join(args[1:], " ")
-		defer delete(query)
+	// second pass: reference strings that name an entity become handles
+	id_index := build_id_index(entities[:])
+	defer delete(id_index)
+	resolve_refs(entities[:], id_index)
 
-		answer := ""
-		if answer == "" {
-			recommendations: [dynamic]string
-			defer delete(recommendations)
-			str_build := strings.builder_make()
-			defer strings.builder_destroy(&str_build)
-
-			lower_query := strings.to_lower(query)
-			defer delete(lower_query)
-
-			// for result in results {
-			// 	lower_result_name := strings.to_lower(result.name)
-			// 	defer delete(lower_result_name)
-			//
-			// 	my_lev_dist := my_levenshtein(lower_result_name, lower_query)
-			//
-			// 	if my_lev_dist < 4 {
-			// 		append(&recommendations, result.name)
-			// 	}
-			// }
-
-			if len(recommendations) > 0 {
-				strings.write_string(&str_build, "No results. Did you mean:")
-
-				for rec in recommendations {
-					strings.write_string(&str_build, "\n")
-					strings.write_string(&str_build, rec)
-				}
-
-				final := strings.to_string(str_build)
-				fmt.println(final)
-			} else {
-				fmt.println("No results")
+	// flags start with "-"; every other argument is part of the query
+	max_tier := SpoilerTier.Basic
+	query_words: [dynamic]string
+	defer delete(query_words)
+	for arg, i in args[1:] {
+		switch arg {
+		case "--complete":
+			// used by the shell completion scripts: everything after it is
+			// the word being completed, even if it starts with "-"
+			word := strings.join(args[i + 2:], " ", context.temp_allocator)
+			print_completions(entities[:], word)
+			os.exit(0)
+		case "--spoilers", "-s":
+			max_tier = .LateGame // show every tier
+		case "--help", "-h":
+			fmt.print(USAGE)
+			os.exit(0)
+		case:
+			if strings.has_prefix(arg, "-") {
+				fmt.eprintf("Unknown option %q.\n\n%s", arg, USAGE)
+				os.exit(2)
 			}
+			append(&query_words, arg)
+		}
+	}
+
+	exit_code := 0 // set below; exiting early would skip the deferred cleanup
+	if len(query_words) > 0 {
+		joined := strings.join(query_words[:], " ")
+		defer delete(joined)
+		query := strings.trim_space(joined) // "Malenia, " from a half-finished Tab
+
+		answer := -1 // index of the matched entity
+		str_build := strings.builder_make()
+		defer strings.builder_destroy(&str_build)
+
+		for entity, i in entities {
+			if strings.equal_fold(query, entity.name) {
+				answer = i
+				break
+			}
+		}
+
+		// an alias finds the entity too
+		if answer == -1 {
+			alias_search: for entity, i in entities {
+				for alias in entity.aliases {
+					if strings.equal_fold(alias, query) {
+						answer = i
+						break alias_search
+					}
+				}
+			}
+		}
+
+		// the same, ignoring punctuation: "O, Flame" finds "O, Flame!"
+		index := build_search_index(entities[:])
+		defer destroy_search_index(index)
+		if answer == -1 {
+			answer, _ = find_loose(entities[:], index, query)
+		}
+
+		if answer == -1 {
+			// the best matches, ranked the same way as the picker
+			suggestions := rank_matches(entities[:], index, query, SUGGESTIONS)
+			if len(suggestions) > 0 {
+				strings.write_string(&str_build, "No results. Did you mean:")
+				for i in suggestions {
+					strings.write_string(&str_build, "\n")
+					strings.write_string(&str_build, entities[i].name)
+				}
+				fmt.eprintln(strings.to_string(str_build))
+			} else {
+				fmt.eprintln("No results")
+			}
+			exit_code = 1
 		} else {
-			fmt.println(answer)
+			print_card(entities[:], entities[answer], max_tier)
+		}
+	} else if terminal.is_terminal(os.stdin) && terminal.is_terminal(os.stdout) {
+		// no name in a terminal: search as you type
+		chosen, result := run_picker(entities[:])
+		switch result {
+		case .Chosen:
+			print_card(entities[:], entities[chosen], max_tier)
+		case .Cancelled:
+			exit_code = 1
+		case .Interrupted:
+			exit_code = 130 // the shell convention for Ctrl-C
 		}
 	} else {
-		fmt.println("Requires one argument")
-		os.exit(1)
-	}
-}
-
-my_levenshtein :: proc(a, b: string) -> (res: int) {
-	// If either string is empty, the cost is inserting all runes
-	// from the other
-	rune_1, rune_2 := utf8.rune_count_in_string(a), utf8.rune_count_in_string(b)
-
-	costs_a, costs_b, costs_c: int
-	len_a := len(a)
-	len_b := len(b)
-
-	if (rune_1 == 0) {
-		return rune_2
+		fmt.eprint(USAGE)
+		exit_code = 2
 	}
 
-	if (rune_2 == 0) {
-		return rune_1
+	if exit_code != 0 {
+		os.exit(exit_code)
 	}
-
-	// If last letters are the same, the cost is whatever is
-	// required to edit the rest of the strings
-	if (a[len_a - 1] == b[len_b - 1]) {
-		return my_levenshtein(a[0:len_a - 1], b[0:len_b - 1])
-	}
-
-	costs_a = my_levenshtein(a[0:len_a - 1], b[0:len_b - 1]) // substitute
-	costs_b = my_levenshtein(a[0:len_a - 1], b) // delete last letter a
-	costs_c = my_levenshtein(a, b[0:len_b - 1]) // delete last letter
-
-	return 1 + min(costs_a, costs_b, costs_c)
 }

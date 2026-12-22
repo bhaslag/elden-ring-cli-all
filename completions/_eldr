@@ -1,0 +1,13 @@
+#compdef eldr
+# zsh completion for eldr: Tab completes names and options.
+# Install: put this file (named _eldr) in a directory listed in $fpath,
+#          before `compinit` runs in ~/.zshrc, e.g.
+#            fpath=(~/.zsh/completions $fpath)
+#            autoload -U compinit && compinit
+local -a names
+# ${(Q)PREFIX}: the word without the shell's quoting ("Malenia\,\ " -> "Malenia, ")
+names=(${(f)"$(eldr --complete "${(Q)PREFIX}" 2>/dev/null)"})
+# -U: eldr already matched ignoring case and punctuation, so don't let zsh
+# filter again by exact prefix. compadd quotes spaces and apostrophes itself;
+# -d shows the plain names in the list instead of the quoted ones.
+(( ${#names} )) && compadd -U -d names -- "${names[@]}"
