@@ -131,8 +131,14 @@ LIST_PAGES = {"Bestiary", "Bosses", "Bosses (Shadow of the Erdtree)"}
 # bosses the wiki forgot to categorize (Golden Hippopotamus, Moonrithyll).
 # "Minibosses" alone isn't enough: it includes ordinary enemies.
 BOSS_CATEGORIES = {"bosses", "shadow of the erdtree bosses", "remembrance bosses"}
-# in a boss category but never fought on their own
-NOT_BOSSES = {"Miquella of the Haligtree"}
+# in a boss category but not one boss fight of their own
+NOT_BOSSES = {
+    "Miquella of the Haligtree",
+    "Great Red Bear",            # the species; the bosses are Ralva and Rugalea
+    "Golden Hippopotamus",       # the enemy type; the boss is "Golden Hippopotamus (boss)"
+    "Gurranq, Beast Clergyman",  # the NPC; his boss fight is Maliketh, the Black Blade
+    "Lionel the Lionhearted",    # a summon in the Radahn fight; no runes
+}
 
 def is_boss(title: str, templates: list[str], categories: set[str]) -> bool:
     if title in NOT_BOSSES or "unused content" in categories:   # cut from the game
@@ -146,12 +152,32 @@ def is_boss(title: str, templates: list[str], categories: set[str]) -> bool:
 HP_OVERRIDES = {
     "Crucible Knight Devonia": 11051,     # eldenring.wiki.gg
     "Draconic Tree Sentinel": 8398,       # eldenring.wiki.gg (RankedBoost agrees)
-    "Golden Hippopotamus": 33866,         # eldenring.wiki.gg (Fextralife agrees)
     "Scadutree Avatar": 34776,            # eldenring.wiki.gg: 7,560 + 13,608 + 13,608
     "Godefroy the Grafted": 12419,        # Fextralife
     "Godskin Duo": 26350,                 # Fextralife: the shared health bar
-    "Great Red Bear": 29606,              # Fextralife: Ralva, the Great Red Bear
 }
+
+# Boss runes no Fandom page gives (checked on eldenring.wiki.gg 2026-12-22).
+# Draconic Tree Sentinel: the Capital Outskirts fight, like its HP above.
+# Logur and Madding Hand: no wiki publishes their runes.
+RUNES_OVERRIDES = {
+    "Crucible Knight Devonia": 16289,
+    "Draconic Tree Sentinel": 50000,
+}
+
+# Runes from the wiki's boss list pages ({{Boss table|row}}), by boss title.
+# Filled in main() from the cache; used when a boss's own page has none.
+BOSS_TABLE_RUNES: dict[str, int] = {}
+
+def boss_table_runes(pages: dict) -> dict[str, int]:
+    found = {}
+    for page in pages.values():
+        for row in re.findall(r"\{\{Boss table\|row(.*?)\}\}", page["wikitext"], re.S):
+            name = re.search(r"\|\s*name\s*=\s*\[\[([^\]|]+)", row)
+            runes = re.search(r"\|\s*runes\s*=\s*([\d,]+)", row)
+            if name and runes:
+                found.setdefault(name.group(1).strip(), int(runes.group(1).replace(",", "")))
+    return found
 
 # ── HTTP ─────────────────────────────────────────────────────────────────────
 def api_get(params: dict) -> dict:
@@ -477,6 +503,64 @@ def grace_names_from(text: str):
             names.append(n)
     return names or None
 
+SUBHEAD = "\x01"  # marks a "===Sub-heading===" line, followed by its depth
+TAB = "\x02"      # marks a <tabber> tab name
+
+TAB_LEVEL = 10
+
+def mark_subheads(raw: str) -> str:
+    """Turns "===Name===" into a marked line carrying its level, for
+    drop_empty_labels: the depth (2 for ==x==), or below the tab names
+    when it sits inside a <tabber>, since it then belongs to a tab."""
+    out, inside = [], False
+    for part in re.split(r"(</?tabber>)", raw):
+        if part in ("<tabber>", "</tabber>"):
+            inside = part == "<tabber>"
+            out.append(part)
+            continue
+        offset = TAB_LEVEL if inside else 0
+        out.append(re.sub(r"(?m)^(={2,})\s*(.*?)\s*\1\s*$",
+                          lambda m: f"{SUBHEAD}{len(m.group(1)) + offset:02d}{m.group(2)}=", part))
+    return "".join(out)
+
+def drop_empty_labels(body: str) -> str:
+    """Removes labels left with nothing under them, usually a table's
+    caption once the table is stripped ("Moveset:", "Equipment:"). A label is
+    kept when text follows before the next label at its level or above:
+    sub-headings outside tabs, then tab names, then sub-headings inside a
+    tab, then plain labels like "EN:". The level markers are removed."""
+    lines = body.split("\n")
+
+    def level(line: str) -> int | None:
+        if line.startswith(SUBHEAD):
+            return int(line[1:3])
+        if line.startswith(TAB):
+            return TAB_LEVEL
+        if re.fullmatch(r"[^.!?:\n]{1,60}:", line.strip()):
+            return 99
+        return None
+
+    keep = []
+    for i, line in enumerate(lines):
+        lv = level(line)
+        if lv is not None:
+            has_text = False
+            for later in lines[i + 1:]:
+                if not later.strip():
+                    continue
+                later_lv = level(later)
+                if later_lv is None:
+                    has_text = True
+                    break
+                if later_lv <= lv:
+                    break
+            if not has_text:
+                continue
+            line = re.sub(r"^\x01\d\d|^\x02", "", line)
+        keep.append(line)
+    text = "\n".join(keep)
+    return re.sub(r"\n{3,}", "\n\n", text).strip()
+
 def body_to_text(raw: str) -> str:
     return clean_text(raw)
 
@@ -501,6 +585,10 @@ def aka_field(raw: str | None):
             out.append(p)
     return out or None
 
+# column headers of an equipment table, which some pages put under "Moveset"
+EQUIPMENT_HEADERS = {"armaments", "armor", "spells", "right hand", "left hand",
+                     "items", "talismans", "ammo", "spirit ashes"}
+
 def moveset_names(raw: str) -> list[str]:
     """Attack names from a moveset table: the first header cell of each row
     ("!Upward Slash and Overhead Strike" / "! Axe Swing !! Phase 1 & 2").
@@ -514,7 +602,7 @@ def moveset_names(raw: str) -> list[str]:
         cell = cell.split("|")[-1] if "colspan" in cell or "style=" in cell else cell
         name = body_to_text(cell).strip()
         if (not name or re.match(r"(?i)phase\b|moveset|attack$|name$|description$", name)
-                or name in names):
+                or name.lower() in EQUIPMENT_HEADERS or name in names):
             continue
         names.append(name)
     return names
@@ -583,18 +671,26 @@ def find_runes(wt: str) -> int | None:
         values = hp_values(m.group(1))
         if values:
             return values[0][1]
-    return None
+    # "|drops = 26,000 [[runes]]<br/>..." in any infobox
+    for m in re.finditer(r"\|\s*drops\s*=(.*?)(?=\n\s*\||\|\s*\w+\s*=|\}\})", flat, re.S):
+        rm = re.search(r"(\d[\d,]*)\s*(?:\[\[\s*)?runes?\b", m.group(1), re.I)
+        if rm:
+            return int(rm.group(1).replace(",", ""))
+    return table_number(wt, "runes")
 
 def table_hp(wt: str) -> int | None:
-    """HP from a wiki table with an HP column ("!Location !HP !Runes"):
+    return table_number(wt, "hp")
+
+def table_number(wt: str, column: str) -> int | None:
+    """A number from a wiki table with that column ("!Location !HP !Runes"):
     the first row that has a number there."""
     for table in re.findall(r"\{\|.*?\|\}", wt, re.S):
         rows = re.split(r"\n\|-[^\n]*", table)
         header = [c.strip().lower() for c in re.split(r"!!|\n!|^!", rows[0].split("\n", 1)[-1]) if c.strip()]
         header = [re.sub(r".*\|", "", c).strip() for c in header]
-        if "hp" not in header:
+        if column not in header:
             continue
-        col = header.index("hp")
+        col = header.index(column)
         for row in rows[1:]:
             cells = [c.strip() for c in re.split(r"\|\||\n\|", "\n" + row.strip()) if c.strip()]
             if col < len(cells):
@@ -819,8 +915,17 @@ def build_item(kv, sections, id_set, alias, wt=""):
         "weight": coerce_float(kv.get("weight")),
         "required_items": refs_from(kv.get("required_items", ""), id_set, alias) or None,
         "buy_price": coerce_number(kv.get("buy_price")),
+        "buy_currency": price_currency(kv.get("buy_price")),
         "sell_price": coerce_number(kv.get("sell_price")),
     })
+
+def price_currency(raw: str | None) -> str | None:
+    """The item a price is paid in when it isn't runes: "1 [[Dragon Heart]]"
+    -> "Dragon Heart". None for runes, the usual case."""
+    m = re.search(r"\d\s*\[\[([^\]|]+)", raw or "")
+    if not m or m.group(1).strip().lower().startswith("rune"):
+        return None
+    return re.sub(r"(?<!s)s$", "", m.group(1).strip())  # "Dragon Hearts" -> "Dragon Heart"
 
 BUILDERS = {
     "Character": build_character, "Location": build_location,
@@ -1049,9 +1154,11 @@ def normalize(page: dict, id_set: set[str], alias: dict[str, str]) -> dict | Non
         hl = h.lower()
         if hl in CHROME or hl in used_headings or "nightreign" in hl:  # spin-off: out of scope
             continue
-        body = body_to_text(s["raw"])
+        body = body_to_text(mark_subheads(s["raw"]))
+        body = re.sub(r"(?m)^(?!" + SUBHEAD + r")(\S.*?)\s*=\s*$", TAB + r"\1:", body)  # <tabber> tab "Name ="
+        body = re.sub(SUBHEAD + r"(\d\d)(.*?)\s*=\s*$", SUBHEAD + r"\1\2:", body, flags=re.M)
+        body = drop_empty_labels(body)
         if body:
-            body = re.sub(r"(?m)^(\S.*?)\s*=\s*$", r"\1:", body)  # <tabber> tab label "Name ="
             sections_out.append({"heading": h, "tier": tier_for(h), "body": body})
 
     found_at = refs_from(kv.get("location", ""), id_set, alias)
@@ -1075,6 +1182,9 @@ def normalize(page: dict, id_set: set[str], alias: dict[str, str]) -> dict | Non
         entity["variant"]["is_boss"] = is_boss(title, templates, cats)
         if title in HP_OVERRIDES and not (entity["variant"].get("combat") or {}).get("hp"):
             entity["variant"].setdefault("combat", {})["hp"] = HP_OVERRIDES[title]
+        runes = BOSS_TABLE_RUNES.get(title) or RUNES_OVERRIDES.get(title)
+        if runes and not (entity["variant"].get("combat") or {}).get("runes"):
+            entity["variant"].setdefault("combat", {})["runes"] = runes
     # character aka names are search names too: fold them into aliases,
     # then add a punctuation-free spelling of every name ("malenias armor")
     names = list(entity["aliases"] or [])
@@ -1153,6 +1263,7 @@ def main():
     print(f"  {len(alias)} redirect aliases loaded")
 
     id_set = {slugify(t) for t in pages}
+    BOSS_TABLE_RUNES.update(boss_table_runes(pages))
     entities, by_kind, skipped = [], {}, set()
     for page in pages.values():
         e = normalize(page, id_set, alias)

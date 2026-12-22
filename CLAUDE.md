@@ -217,6 +217,17 @@ but don't overdo it. He needs to learn how think low-level as well.
    layout). Tab after an opening quote ('malenia, b) checked in bash, zsh,
    fish: bash escaped as if unquoted -> eldr.bash now escapes per quote type
    (27/27, each completed command run).
+   Data gaps fixed (extractor): runes also from any infobox's drops line
+   ("26,000 [[runes]]"), tables with a Runes column (`table_number`), the
+   Remembrance Bosses list page (`BOSS_TABLE_RUNES`), and `RUNES_OVERRIDES`
+   (Devonia 16,289; Draconic Tree Sentinel 50,000, wiki.gg). NOT_BOSSES +=
+   Great Red Bear (species), Golden Hippopotamus (enemy type), Gurranq (NPC;
+   fight = Maliketh), Lionel (Fia's Champions member) -> 144 bosses, only
+   Logur + Madding Hand lack runes. Prices in Dragon Hearts: `buy_currency`
+   (Odin ItemData field; card "2 Dragon Hearts"). Empty labels dropped by
+   `drop_empty_labels` (levels: subheads outside tabs > tab names > subheads
+   inside tabs > plain labels): 807 lines, 181 empty sections; no text lost.
+   Movesets skip equipment-table headers. Card: NPC with a quest = Character.
    (b) Odin side: load + parse into the model — loader verified field-by-field
    against the JSON (all 3,729 entities). ← **currently here**
    Done: `app/helpers.odin` (`unpack :: proc(json.Value, $T) -> (T, bool)` —

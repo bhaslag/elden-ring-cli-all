@@ -136,7 +136,7 @@ print_card :: proc(entities: []Entity, e: Entity, max_tier: SpoilerTier) {
 		write_field(&facts, "Requires", requirements_text(v.spell_reqs))
 		write_field(&facts, "Weight", number_text(v.weight))
 		write_field(&facts, "Made from", refs_text(entities, v.required_items))
-		write_field(&facts, "Buy price", count_text(v.buy_price))
+		write_field(&facts, "Buy price", price_text(v.buy_price, v.buy_currency))
 		write_field(&facts, "Sell price", count_text(v.sell_price))
 
 	case LocationData:
@@ -268,7 +268,7 @@ kind_of :: proc(e: Entity) -> (label: string, color: Style) {
 		if v.is_boss {
 			return "Boss", .Red
 		}
-		if v.combat_facet != nil {
+		if v.combat_facet != nil && v.quest_facet == nil { // an NPC with a quest is a character, even if it can be fought
 			return "Enemy", .Red
 		}
 		return "Character", .Magenta
@@ -456,6 +456,14 @@ one_line :: proc(s: string) -> string {
 
 // 0 means "not in the data" for these fields, so it prints nothing.
 // Thousands get commas: 33251 -> "33,251".
+// "4,500", or "2 Dragon Hearts" for a price paid in an item.
+price_text :: proc(n: int, currency: string) -> string {
+	if n == 0 || currency == "" {
+		return count_text(n)
+	}
+	return fmt.tprintf("%s %s%s", count_text(n), currency, n == 1 ? "" : "s")
+}
+
 count_text :: proc(n: int) -> string {
 	if n == 0 {
 		return ""

@@ -208,6 +208,7 @@ ItemData :: struct {
 	weight:                f32,
 	required_items:        []Ref,
 	buy_price, sell_price: int,
+	buy_currency:          string, // what buy_price is paid in when not runes: "Dragon Heart"
 }
 
 Resistances :: struct {
@@ -866,6 +867,8 @@ main :: proc() {
 					sell_price = int(sell_val)
 				}
 
+				buy_currency := unpack_string(obj_variant_values, "buy_currency")
+
 				variant = ItemData {
 					category,
 					effect,
@@ -876,6 +879,7 @@ main :: proc() {
 					required_items,
 					buy_price,
 					sell_price,
+					buy_currency,
 				}
 
 			case "Character":
