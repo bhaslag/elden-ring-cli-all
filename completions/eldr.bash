@@ -3,15 +3,29 @@
 #      or: add `source /path/to/eldr.bash` to ~/.bashrc
 _eldr() {
     local cur="${COMP_WORDS[COMP_CWORD]}"
-    # the word as the shell holds it may be escaped ("Malenia\,\ ") or start
-    # with a quote; eldr needs the plain text
-    cur="${cur//\\/}"
+    # the word as the shell holds it may start with a quote ('malenia, b) or
+    # be escaped (Malenia\,\ B); eldr needs the plain text
+    local quote=""
+    case $cur in
+        \'*) quote="'" ;;
+        \"*) quote='"' ;;
+    esac
     cur="${cur#[\"\']}"
+    cur="${cur//\\/}"
     local IFS=$'\n'
     local name
     COMPREPLY=()
     for name in $(eldr --complete "$cur" 2>/dev/null); do
-        COMPREPLY+=("$(printf '%q' "$name")")   # escape spaces, apostrophes...
+        # escape only what the quote in use needs; bash adds the closing quote
+        case $quote in
+            "'") COMPREPLY+=("${name//\'/\'\\\'\'}") ;;
+            '"') name="${name//\\/\\\\}"; name="${name//\"/\\\"}"
+                 name="${name//\$/\\\$}"; name="${name//\`/\\\`}"
+                 # a name ending in \" looks closed to bash: close it ourselves
+                 [[ $name == *'\"' ]] && name+='"'
+                 COMPREPLY+=("$name") ;;
+            *)   COMPREPLY+=("$(printf '%q' "$name")") ;;  # spaces, apostrophes...
+        esac
     done
 }
 complete -F _eldr eldr

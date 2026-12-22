@@ -213,7 +213,10 @@ but don't overdo it. He needs to learn how think low-level as well.
    with faked LOCALAPPDATA/Documents (install, rerun, profile line gives Tab
    completion, uninstall keeps user's lines, no-answer/n/Enter, no odin).
    Not tested: the real Windows user-PATH change, Windows PowerShell 5.1.
-   README.md added.
+   README.md rewritten (install, usage/flags/keys/exit codes, how it works,
+   layout). Tab after an opening quote ('malenia, b) checked in bash, zsh,
+   fish: bash escaped as if unquoted -> eldr.bash now escapes per quote type
+   (27/27, each completed command run).
    (b) Odin side: load + parse into the model — loader verified field-by-field
    against the JSON (all 3,729 entities). ← **currently here**
    Done: `app/helpers.odin` (`unpack :: proc(json.Value, $T) -> (T, bool)` —
