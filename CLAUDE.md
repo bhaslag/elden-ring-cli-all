@@ -91,7 +91,8 @@ but don't overdo it. He needs to learn how think low-level as well.
     current patch. Accepted tradeoff: item stats come from **human-entered wikitext
     infoboxes** (parse-heavy, less numerically precise) — fine for a lore/info tool,
     would be wrong for a damage calculator. `deliton/eldenring-api` (pre-flattened but
-    hand-written strings) and erdb both evaluated and dropped.
+    hand-written strings) and erdb both evaluated and dropped. The erdb submodule
+    and its `erdb-out/` output were removed from the repo on 2026-12-22.
   - **Type tagging:** an entity's variant is derived from its Fandom **categories**
     (`prop=categories`), e.g. `Category:Bosses` → `BossData`. Categories overlap
     (Margit is Bosses *and* Characters), so the extractor needs an **ordered precedence
