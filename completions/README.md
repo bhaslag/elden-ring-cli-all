@@ -1,4 +1,7 @@
-# Installing eldr
+# Installing eldr by hand
+
+The install scripts (`install.sh`, `install.ps1` in the project root) do all
+of this for you. These are the same steps, done by hand.
 
 ## 1. Build and put eldr on your PATH
 
@@ -10,7 +13,7 @@ file is all you need to copy.
 |---------------|------------------------------------|--------------------------------|
 | Linux         | `odin build app -out:eldr`         | `~/.local/bin/`                |
 | macOS         | `odin build app -out:eldr`         | `~/.local/bin/` or `/usr/local/bin/` |
-| Windows       | `odin build app -out:eldr.exe` in a "x64 Native Tools Command Prompt" (needs Visual Studio Build Tools) | a folder listed in your user `Path` |
+| Windows       | `odin build app -out:eldr.exe` (needs Visual Studio Build Tools, "Desktop development with C++") | a folder listed in your user `Path` |
 
 ## 2. Tab completion (optional)
 

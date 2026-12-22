@@ -204,6 +204,16 @@ but don't overdo it. He needs to learn how think low-level as well.
    -> "O, Flame!"), else "Did you mean" = top 8 of `rank_matches`. Old
    Levenshtein suggestion code removed. All 1,156 punctuated names found
    without punctuation; no two entities collide.
+   Install scripts: `install.sh` (POSIX sh; ~/.local/bin; fish+bash
+   completions copied, zsh lines in ~/.zshrc only after asking or --yes,
+   written through symlinks; --uninstall removes marked lines) — 36/36 in
+   throwaway homes under bash --posix and zsh sh-emulation. `install.ps1`
+   (%LOCALAPPDATA%\Programs\eldr, user PATH, profile line for both
+   PowerShell 5.1 and 7 after asking) — 14/14 under PowerShell 7.7 on Linux
+   with faked LOCALAPPDATA/Documents (install, rerun, profile line gives Tab
+   completion, uninstall keeps user's lines, no-answer/n/Enter, no odin).
+   Not tested: the real Windows user-PATH change, Windows PowerShell 5.1.
+   README.md added.
    (b) Odin side: load + parse into the model — loader verified field-by-field
    against the JSON (all 3,729 entities). ← **currently here**
    Done: `app/helpers.odin` (`unpack :: proc(json.Value, $T) -> (T, bool)` —
