@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 # PowerShell completion for eldr: Tab completes names and options.
 # Works in Windows PowerShell 5.1 and PowerShell 7 (Windows, macOS, Linux).
 # Install: add this line to your profile (open it with `notepad $PROFILE`):

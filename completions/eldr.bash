@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 # bash completion for eldr: Tab completes names and options.
 # Install: copy to ~/.local/share/bash-completion/completions/eldr
 #      or: add `source /path/to/eldr.bash` to ~/.bashrc

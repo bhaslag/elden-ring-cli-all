@@ -1,4 +1,5 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Builds eldr and installs it for the current user (Linux, macOS).
 #   ./install.sh              build, install to ~/.local/bin, set up Tab completion
 #   ./install.sh --yes        don't ask before adding the zsh lines to ~/.zshrc
@@ -22,7 +23,7 @@ for arg in "$@"; do
 	--yes | -y) yes=yes ;;
 	--uninstall) uninstall=yes ;;
 	--help | -h)
-		sed -n '2,6p' "$0" | sed 's/^# //'
+		sed -n '3,7p' "$0" | sed 's/^# //'
 		exit 0
 		;;
 	*)

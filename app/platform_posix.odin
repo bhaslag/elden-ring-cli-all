@@ -1,4 +1,5 @@
 #+build linux, darwin, freebsd, openbsd, netbsd
+// SPDX-License-Identifier: GPL-3.0-or-later
 package main
 
 import "core:os"

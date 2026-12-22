@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 package main
 
 // Maps each entity id to its position in entities. Built once, after loading.

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
 """
 Elden Ring CLI — build-time data extractor.
 
@@ -1282,9 +1283,25 @@ def main():
     with open(args.out, "w") as f:
         json.dump(entities, f, ensure_ascii=False, indent=2)
 
+    write_sources(entities, os.path.join(os.path.dirname(args.out), "SOURCES.txt"))
+
     print(f"\n  wrote {len(entities)} entities -> {args.out}")
     for k in sorted(by_kind):
         print(f"    {k:16} {by_kind[k]}")
+
+def write_sources(entities: list[dict], path: str) -> None:
+    """The wiki page each entity was built from: the attribution CC BY-SA
+    asks for. Each page's history lists its authors."""
+    with open(path, "w") as f:
+        f.write("Sources of data/entities.json\n\n"
+                "Each entry was built from the Elden Ring Wiki page below\n"
+                "(Fandom, CC BY-SA 3.0). The authors of each page are listed\n"
+                "in its history: add ?action=history to the link.\n\n")
+        for e in sorted(entities, key=lambda e: e["name"].lower()):
+            url = "https://eldenring.fandom.com/wiki/" + urllib.parse.quote(
+                e["name"].replace(" ", "_"), safe="/:,()'!*-._~")
+            f.write(f"{e['name']}\t{url}\n")
+    print(f"  wrote sources -> {path}")
 
 if __name__ == "__main__":
     main()

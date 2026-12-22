@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Builds eldr and installs it for the current user (Windows).
 #   .\install.ps1              build, install, add to PATH, set up Tab completion
 #   .\install.ps1 -Yes         don't ask before adding a line to your PowerShell profile

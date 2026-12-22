@@ -228,10 +228,27 @@ uv run --python 3.11 tools/extract.py --normalize-only  # rebuild from the saved
 
 Then rebuild eldr. See [tools/README.md](tools/README.md).
 
-## Data and licence
+## Licence
 
-The game information comes from the
-[Elden Ring Wiki on Fandom](https://eldenring.fandom.com). Its text is
-licensed under [CC BY-SA](https://creativecommons.org/licenses/by-sa/3.0/).
-Elden Ring is a trademark of FromSoftware and Bandai Namco; this project is
-not affiliated with them.
+eldr is two kinds of work with two licences:
+
+| Part | Licence |
+|------|---------|
+| The code: `app/`, `tools/`, `completions/`, the install scripts | [GNU GPL version 3 or later](LICENSE) |
+| The game data: `data/`, `tools/cache/` | [CC BY-SA 3.0](data/LICENSE), from the [Elden Ring Wiki](https://eldenring.fandom.com) |
+
+The data comes from the Elden Ring Wiki on Fandom and its authors.
+[data/SOURCES.txt](data/SOURCES.txt) links each entry to its wiki page, and
+[data/README.md](data/README.md) says what was changed. The `eldr` program has
+the data built in, so it carries both licences; `eldr --help` says so.
+
+Copyright (C) 2026 Bill
+
+This program is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option)
+any later version. It is distributed WITHOUT ANY WARRANTY; see
+[LICENSE](LICENSE) for details.
+
+Elden Ring is a trademark of FromSoftware and Bandai Namco. This project is
+not affiliated with them or with Fandom.

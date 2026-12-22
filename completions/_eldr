@@ -1,4 +1,5 @@
 #compdef eldr
+# SPDX-License-Identifier: GPL-3.0-or-later
 # zsh completion for eldr: Tab completes names and options.
 # Install: put this file (named _eldr) in a directory listed in $fpath,
 #          before `compinit` runs in ~/.zshrc, e.g.

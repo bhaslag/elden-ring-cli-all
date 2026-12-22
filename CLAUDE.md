@@ -217,6 +217,11 @@ but don't overdo it. He needs to learn how think low-level as well.
    layout). Tab after an opening quote ('malenia, b) checked in bash, zsh,
    fish: bash escaped as if unquoted -> eldr.bash now escapes per quote type
    (27/27, each completed command run).
+   Licence (Bill chose GPL 3.0 for code): LICENSE = GPL-3.0 text (from
+   /usr/share/licenses/spdx), "or later" notice in README; SPDX tag in every
+   code file. data/LICENSE = CC BY-SA 3.0; data/README.md (credit, changes);
+   data/SOURCES.txt written by extract.py (wiki link per entity, all 3,632
+   verified to exist via the API). --help carries the credit + licences.
    Data gaps fixed (extractor): runes also from any infobox's drops line
    ("26,000 [[runes]]"), tables with a Runes column (`table_number`), the
    Remembrance Bosses list page (`BOSS_TABLE_RUNES`), and `RUNES_OVERRIDES`

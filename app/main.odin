@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 package main
 
 import "core:encoding/json"
@@ -282,6 +283,10 @@ Options:
   -s, --spoilers     Show lore and story sections (hidden by default)
   -h, --help         Show this help
   --complete WORD    Print the names starting with WORD (for shell completion)
+
+Game data from the Elden Ring Wiki (eldenring.fandom.com), by its authors,
+under CC BY-SA 3.0; sources in data/SOURCES.txt. eldr itself is free
+software under the GNU GPL version 3 or later, with no warranty.
 `
 
 main :: proc() {
