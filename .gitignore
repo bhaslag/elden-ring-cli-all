@@ -6,3 +6,6 @@
 
 # Python
 __pycache__/
+
+# data extractor: kept locally, not published
+/tools/

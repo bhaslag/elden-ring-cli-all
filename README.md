@@ -157,10 +157,10 @@ Colors are used only in a terminal, and never when `NO_COLOR` is set.
 
 ### The data
 
-1. `tools/extract.py` downloads pages from the
+1. The data was downloaded from the
    [Elden Ring Wiki on Fandom](https://eldenring.fandom.com) through its API.
-   This happens once, when the data is updated, never when you run eldr.
-2. It reads each page's infobox and sections and turns them into one record
+   eldr never goes online.
+2. Each page's infobox and sections were turned into one record
    per thing: a weapon, a boss, a place. Each record gets a kind (weapon, armor,
    item, location, character, lore), the fields for that kind (HP, scaling,
    weight...), its sections, and links to other records (where it's found,
@@ -204,7 +204,6 @@ app/                 the program (Odin)
   helpers.odin       reading JSON values
   platform_*.odin    per-OS keyboard and command line
 data/entities.json   the data
-tools/extract.py     builds the data from the wiki
 completions/         Tab completion for bash, zsh, fish, PowerShell
 install.sh           installer for Linux, macOS
 install.ps1          installer for Windows
@@ -217,25 +216,14 @@ odin build app -out:eldr          # Linux, macOS
 odin build app -out:eldr.exe      # Windows
 ```
 
-### Updating the data
-
-Needs [uv](https://docs.astral.sh/uv/). From the project folder:
-
-```
-uv run --python 3.11 tools/extract.py                   # download and rebuild
-uv run --python 3.11 tools/extract.py --normalize-only  # rebuild from the saved pages
-```
-
-Then rebuild eldr. See [tools/README.md](tools/README.md).
-
 ## Licence
 
 eldr is two kinds of work with two licences:
 
 | Part | Licence |
 |------|---------|
-| The code: `app/`, `tools/`, `completions/`, the install scripts | [GNU GPL version 3 or later](LICENSE) |
-| The game data: `data/`, `tools/cache/` | [CC BY-SA 3.0](data/LICENSE), from the [Elden Ring Wiki](https://eldenring.fandom.com) |
+| The code: `app/`, `completions/`, the install scripts | [GNU GPL version 3 or later](LICENSE) |
+| The game data: `data/` | [CC BY-SA 3.0](data/LICENSE), from the [Elden Ring Wiki](https://eldenring.fandom.com) |
 
 The data comes from the Elden Ring Wiki on Fandom and its authors.
 [data/SOURCES.txt](data/SOURCES.txt) links each entry to its wiki page, and

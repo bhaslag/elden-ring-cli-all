@@ -287,3 +287,8 @@ but don't overdo it. He needs to learn how think low-level as well.
 - Host: CachyOS (Arch-based), fish shell. Python tooling uses `uv`, not pip/pipx.
 - Also worked on from a Mac: `~/Documents/Projects/elden-ring-cli-all`,
   `odin version` → `dev-2026-09`, zsh. Same repo.
+
+**2026-12-23: `tools/` is no longer published.** Bill dropped it from the repo
+(untracked, in `.gitignore`); the extractor and its 15 MB page cache stay on
+this machine only, so rebuilding the data still works here. README and
+data/README no longer mention it. Old commits still contain it.
